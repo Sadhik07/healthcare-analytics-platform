@@ -1,0 +1,2501 @@
+patient_id,age,gender,specialty,physician_group,payer_type,ambulatory_visits_last_12m,prior_admissions_last_12m,chronic_conditions,length_of_stay_days,lab_abnormality_score,missed_followups_last_6m,total_cost,readmitted_30d
+P100000,24,F,Cardiology,Metro Clinics,Medicare,1,3,1,5,65.2,1,8979.48,0
+P100001,73,F,Orthopedics,Unity Physicians,Commercial,2,1,1,2,22.1,0,6035.25,1
+P100002,65,M,Family Medicine,Prime Health,Medicare,5,0,2,4,46.6,0,6574.67,1
+P100003,49,M,Cardiology,North Care,Commercial,5,0,1,1,54.6,0,5135.18,0
+P100004,49,M,Orthopedics,Prime Health,Commercial,7,1,4,2,36.8,1,7574.42,0
+P100005,79,F,Internal Medicine,Metro Clinics,Medicaid,2,0,1,1,20.1,3,4949.33,1
+P100006,24,M,Endocrinology,North Care,Commercial,7,2,2,1,26.8,0,5829.88,0
+P100007,68,F,Cardiology,Unity Physicians,Commercial,4,0,1,2,77.0,1,6212.78,0
+P100008,32,F,Orthopedics,Metro Clinics,Medicare,4,1,3,0,28.6,1,5932.92,0
+P100009,24,M,Cardiology,Prime Health,Medicare,1,2,0,3,50.9,1,6693.28,0
+P100010,55,F,Orthopedics,Metro Clinics,Commercial,5,0,1,2,47.2,0,6352.08,0
+P100011,88,M,Endocrinology,Metro Clinics,Medicare,4,2,1,3,47.2,3,8063.32,1
+P100012,70,F,Internal Medicine,Metro Clinics,Medicare,4,3,6,0,44.2,1,8082.15,1
+P100013,72,M,Cardiology,Unity Physicians,Medicaid,2,0,2,4,64.2,1,7562.02,1
+P100014,69,F,Orthopedics,Unity Physicians,Commercial,2,2,2,5,50.6,1,10075.55,0
+P100015,74,M,Cardiology,North Care,Commercial,2,0,0,5,38.7,3,7558.37,1
+P100016,54,M,Cardiology,North Care,Medicaid,5,1,1,6,50.9,2,8702.11,0
+P100017,27,M,Family Medicine,Metro Clinics,Medicare,7,0,3,2,27.0,1,4862.26,0
+P100018,78,F,Cardiology,Unity Physicians,Medicare,4,0,5,2,58.6,1,8393.46,1
+P100019,50,F,Family Medicine,Metro Clinics,Medicare,6,0,3,3,37.7,1,6142.12,0
+P100020,54,M,Family Medicine,Unity Physicians,Commercial,4,1,2,2,38.8,1,5578.32,0
+P100021,44,F,Cardiology,Prime Health,Medicaid,2,0,3,0,59.2,1,5538.55,1
+P100022,31,M,Internal Medicine,Metro Clinics,Medicare,4,1,2,4,42.7,1,6533.16,1
+P100023,84,M,Cardiology,North Care,Medicaid,2,1,5,2,43.7,1,8307.96,1
+P100024,74,M,Orthopedics,North Care,Medicare,2,0,2,0,71.0,1,6534.25,0
+P100025,64,F,Internal Medicine,Unity Physicians,Medicaid,2,1,1,1,32.5,1,5273.42,1
+P100026,46,M,Endocrinology,Unity Physicians,Commercial,5,0,3,2,59.0,1,6634.34,0
+P100027,77,F,Family Medicine,Unity Physicians,Commercial,4,0,0,2,67.1,1,4777.7,0
+P100028,57,F,Endocrinology,Unity Physicians,Commercial,4,0,1,2,71.0,1,5287.52,0
+P100029,49,F,Internal Medicine,Prime Health,Medicaid,2,0,3,5,89.2,2,8306.49,1
+P100030,50,F,Cardiology,North Care,Medicare,3,0,2,0,38.4,0,3759.47,0
+P100031,34,M,Family Medicine,Metro Clinics,Medicare,5,0,5,2,34.4,0,5546.88,0
+P100032,24,F,Endocrinology,Prime Health,Commercial,3,0,2,1,64.7,4,5440.75,0
+P100033,57,M,Endocrinology,North Care,Medicare,3,1,3,5,66.9,3,8993.8,1
+P100034,81,F,Cardiology,North Care,Medicare,9,0,1,1,35.8,0,4886.6,0
+P100035,22,M,Endocrinology,Metro Clinics,Medicare,7,1,0,2,58.7,2,4912.0,0
+P100036,79,F,Cardiology,Metro Clinics,Medicare,1,1,0,4,99.0,1,7814.25,1
+P100037,77,M,Family Medicine,Metro Clinics,Commercial,4,2,1,5,51.9,1,8248.75,1
+P100038,37,F,Family Medicine,Metro Clinics,Medicare,3,0,2,5,66.6,4,7090.85,0
+P100039,63,M,Cardiology,North Care,Commercial,4,2,1,0,78.4,0,6312.33,0
+P100040,29,F,Orthopedics,North Care,Commercial,1,1,0,3,95.1,0,6895.3,1
+P100041,72,F,Family Medicine,Unity Physicians,Commercial,5,1,2,3,54.4,1,6843.56,0
+P100042,68,M,Internal Medicine,Unity Physicians,Medicaid,5,1,3,2,72.6,0,6933.76,1
+P100043,43,M,Cardiology,North Care,Commercial,5,1,2,2,35.8,2,6848.64,1
+P100044,22,M,Endocrinology,Metro Clinics,Commercial,4,4,2,5,50.4,3,9491.81,1
+P100045,87,M,Orthopedics,Unity Physicians,Medicare,4,1,2,4,42.0,3,9324.73,1
+P100046,50,F,Cardiology,Unity Physicians,Commercial,3,2,6,4,16.1,1,9164.44,1
+P100047,82,M,Internal Medicine,Unity Physicians,Medicaid,5,1,1,3,21.1,0,6604.18,1
+P100048,66,M,Family Medicine,Metro Clinics,Medicare,3,2,3,6,57.7,1,9335.54,1
+P100049,74,F,Internal Medicine,Metro Clinics,Medicare,4,1,1,2,58.1,2,6269.65,0
+P100050,72,F,Internal Medicine,Unity Physicians,Commercial,8,1,1,0,31.3,3,5705.58,0
+P100051,32,M,Internal Medicine,Unity Physicians,Commercial,7,2,4,2,78.0,1,8439.08,1
+P100052,44,F,Family Medicine,Metro Clinics,Commercial,3,3,2,2,30.0,1,6133.99,1
+P100053,51,M,Cardiology,Prime Health,Medicare,4,0,2,5,54.6,0,7924.88,1
+P100054,53,F,Internal Medicine,Metro Clinics,Commercial,3,1,2,1,42.5,1,5838.6,0
+P100055,21,F,Cardiology,North Care,Medicaid,5,2,2,3,51.9,3,7757.9,1
+P100056,57,F,Cardiology,North Care,Medicaid,3,0,4,0,66.2,3,6510.76,1
+P100057,29,M,Orthopedics,North Care,Medicare,3,2,3,4,63.6,1,8853.37,0
+P100058,71,M,Cardiology,Prime Health,Commercial,7,0,3,2,62.7,5,8302.88,1
+P100059,67,F,Cardiology,Unity Physicians,Medicare,3,1,0,2,60.4,2,5325.22,1
+P100060,84,M,Orthopedics,Metro Clinics,Commercial,3,1,2,6,27.1,1,10105.16,1
+P100061,71,M,Orthopedics,Metro Clinics,Medicaid,3,0,2,4,70.4,3,7887.89,0
+P100062,44,F,Orthopedics,North Care,Commercial,11,2,5,0,30.9,1,8148.79,0
+P100063,87,F,Cardiology,Metro Clinics,Medicare,0,1,3,2,48.1,2,7177.62,1
+P100064,47,M,Family Medicine,North Care,Commercial,6,0,2,7,43.7,2,8439.0,0
+P100065,41,M,Endocrinology,Prime Health,Medicare,7,2,1,6,56.3,0,8631.98,1
+P100066,83,F,Endocrinology,Metro Clinics,Commercial,5,2,1,4,41.3,1,7962.76,0
+P100067,44,M,Cardiology,Metro Clinics,Commercial,2,1,4,0,47.1,1,6465.27,1
+P100068,23,M,Internal Medicine,Metro Clinics,Commercial,5,0,1,5,79.1,1,6896.05,0
+P100069,51,M,Internal Medicine,North Care,Commercial,5,1,0,1,26.7,2,4624.95,1
+P100070,75,F,Family Medicine,North Care,Commercial,3,2,0,5,50.0,2,7293.52,0
+P100071,31,F,Internal Medicine,Metro Clinics,Medicaid,5,2,1,1,29.9,2,5066.3,0
+P100072,51,M,Family Medicine,North Care,Commercial,2,0,1,3,62.1,1,5543.23,1
+P100073,27,M,Family Medicine,North Care,Medicare,3,0,0,1,36.9,2,3236.37,0
+P100074,67,M,Orthopedics,Unity Physicians,Commercial,3,1,3,2,50.7,1,7753.76,0
+P100075,52,M,Orthopedics,North Care,Medicare,3,1,0,3,26.2,0,6567.29,1
+P100076,41,F,Endocrinology,Unity Physicians,Medicaid,7,1,2,0,73.2,0,4526.94,1
+P100077,34,M,Cardiology,Metro Clinics,Commercial,4,1,2,7,51.3,2,9187.79,1
+P100078,58,M,Orthopedics,Prime Health,Medicaid,2,1,4,0,52.5,0,6454.81,0
+P100079,66,F,Internal Medicine,Prime Health,Medicare,6,1,3,0,64.9,2,6559.35,0
+P100080,85,F,Cardiology,Metro Clinics,Medicare,3,1,1,3,27.5,1,6532.36,0
+P100081,49,M,Internal Medicine,Metro Clinics,Commercial,3,1,4,5,38.9,0,8510.26,0
+P100082,29,F,Endocrinology,North Care,Medicaid,3,0,2,2,53.1,0,5606.97,0
+P100083,77,M,Cardiology,Unity Physicians,Medicaid,4,0,1,0,18.3,1,3917.96,0
+P100084,63,F,Internal Medicine,North Care,Commercial,4,0,3,1,20.2,2,5253.06,0
+P100085,68,M,Cardiology,North Care,Commercial,9,2,2,0,35.2,4,7556.14,1
+P100086,25,M,Family Medicine,Unity Physicians,Commercial,2,2,1,3,29.5,1,5923.22,0
+P100087,40,F,Endocrinology,North Care,Commercial,6,2,4,2,43.8,0,6539.79,0
+P100088,73,F,Family Medicine,North Care,Commercial,8,1,1,3,59.4,2,6931.85,0
+P100089,77,M,Family Medicine,Prime Health,Medicaid,4,3,1,3,63.5,1,7710.5,1
+P100090,49,M,Orthopedics,Prime Health,Medicaid,7,1,7,4,82.6,1,10609.89,1
+P100091,75,F,Internal Medicine,Unity Physicians,Commercial,4,1,0,2,49.6,1,6592.82,0
+P100092,78,M,Family Medicine,Metro Clinics,Commercial,4,1,3,1,52.8,2,6021.38,0
+P100093,45,M,Family Medicine,Prime Health,Medicare,2,0,2,3,49.6,2,5495.14,0
+P100094,82,F,Endocrinology,Prime Health,Medicaid,3,0,3,2,55.8,2,6527.47,1
+P100095,38,M,Endocrinology,North Care,Medicare,5,0,2,3,57.2,1,6086.89,0
+P100096,35,F,Cardiology,Metro Clinics,Medicaid,3,1,2,1,66.6,0,6030.25,1
+P100097,67,F,Orthopedics,North Care,Medicare,8,3,2,3,66.5,1,10251.34,1
+P100098,63,F,Family Medicine,North Care,Medicare,6,1,1,0,59.3,1,4314.81,1
+P100099,28,F,Orthopedics,Unity Physicians,Commercial,3,0,4,2,77.2,0,6881.45,0
+P100100,77,M,Family Medicine,Unity Physicians,Medicaid,1,2,4,4,50.5,2,8597.18,1
+P100101,32,M,Family Medicine,North Care,Medicare,2,1,4,0,39.0,0,3784.78,0
+P100102,75,M,Cardiology,Unity Physicians,Medicare,6,1,0,4,41.9,1,7171.33,0
+P100103,18,F,Family Medicine,Prime Health,Medicare,5,1,2,0,48.1,0,4167.57,1
+P100104,75,F,Family Medicine,Metro Clinics,Commercial,3,1,2,0,30.5,1,4421.35,0
+P100105,74,M,Orthopedics,North Care,Commercial,4,0,3,0,39.0,3,7324.8,0
+P100106,74,F,Orthopedics,Metro Clinics,Medicaid,5,0,2,3,29.5,1,7591.23,1
+P100107,65,F,Family Medicine,Metro Clinics,Commercial,6,0,3,4,56.2,0,6905.14,0
+P100108,51,F,Orthopedics,Unity Physicians,Commercial,4,2,1,5,56.4,1,9748.96,1
+P100109,68,F,Orthopedics,Unity Physicians,Medicare,2,2,2,4,18.2,1,8951.49,0
+P100110,37,F,Orthopedics,Unity Physicians,Commercial,6,2,0,4,38.2,0,7838.09,1
+P100111,74,M,Internal Medicine,North Care,Medicare,7,0,1,1,82.9,0,4821.13,1
+P100112,58,F,Internal Medicine,Metro Clinics,Medicare,7,0,3,1,61.3,1,6025.73,0
+P100113,51,M,Orthopedics,Metro Clinics,Medicare,2,2,0,4,58.2,2,8775.09,0
+P100114,54,F,Family Medicine,Metro Clinics,Medicaid,3,1,3,5,38.0,1,7210.85,1
+P100115,58,F,Family Medicine,Prime Health,Commercial,3,2,0,0,55.2,1,3805.99,0
+P100116,20,M,Internal Medicine,North Care,Medicaid,5,1,2,5,49.7,1,6848.69,0
+P100117,28,F,Cardiology,Unity Physicians,Medicare,7,0,0,0,35.7,1,4526.01,0
+P100118,35,F,Internal Medicine,Unity Physicians,Medicaid,8,0,0,3,41.1,0,5025.28,0
+P100119,26,M,Internal Medicine,Prime Health,Medicaid,8,1,2,2,41.5,0,6329.91,0
+P100120,49,F,Family Medicine,Metro Clinics,Commercial,5,1,1,2,23.2,2,5118.02,0
+P100121,66,M,Family Medicine,Prime Health,Medicare,3,1,2,2,26.2,2,5453.79,0
+P100122,65,M,Family Medicine,Metro Clinics,Commercial,3,1,0,1,46.4,2,5420.64,0
+P100123,51,M,Cardiology,Metro Clinics,Medicare,2,3,1,3,34.7,0,7595.75,1
+P100124,79,M,Cardiology,North Care,Commercial,3,3,1,2,44.6,1,7967.57,0
+P100125,58,M,Family Medicine,North Care,Commercial,1,0,4,4,21.1,1,6451.44,0
+P100126,23,M,Cardiology,Prime Health,Medicaid,1,1,4,5,64.4,3,8710.76,1
+P100127,73,F,Orthopedics,Unity Physicians,Medicaid,4,0,3,3,87.4,2,8644.07,1
+P100128,59,F,Internal Medicine,North Care,Medicare,3,1,5,1,68.5,1,7142.37,1
+P100129,63,M,Internal Medicine,North Care,Medicare,3,0,1,0,70.3,2,4641.81,1
+P100130,58,M,Family Medicine,Metro Clinics,Medicaid,6,2,1,5,61.3,1,7762.94,0
+P100131,57,M,Family Medicine,Prime Health,Medicaid,3,0,5,5,54.8,2,7258.64,0
+P100132,24,M,Cardiology,Unity Physicians,Commercial,2,2,3,4,51.6,1,7898.32,1
+P100133,58,M,Endocrinology,Unity Physicians,Commercial,6,1,0,2,33.5,0,5088.4,0
+P100134,75,M,Cardiology,Metro Clinics,Medicaid,3,1,4,4,62.4,1,9165.85,1
+P100135,39,F,Internal Medicine,North Care,Commercial,3,1,3,5,61.4,0,7472.77,0
+P100136,61,F,Internal Medicine,Unity Physicians,Medicare,4,2,2,1,41.7,0,5582.28,0
+P100137,20,F,Family Medicine,North Care,Medicare,2,1,1,2,59.5,1,4135.36,0
+P100138,43,M,Endocrinology,North Care,Medicare,7,2,2,0,37.5,1,5929.05,0
+P100139,49,M,Orthopedics,Prime Health,Commercial,4,2,1,2,38.7,1,7521.37,0
+P100140,88,M,Family Medicine,Metro Clinics,Medicare,4,1,6,5,64.0,4,9879.34,1
+P100141,33,M,Cardiology,Prime Health,Medicare,4,0,5,4,57.7,0,7686.37,0
+P100142,37,F,Endocrinology,Unity Physicians,Medicaid,4,2,1,3,45.8,1,7011.19,1
+P100143,47,M,Family Medicine,Metro Clinics,Medicare,6,1,3,0,43.7,1,4976.6,1
+P100144,89,F,Family Medicine,North Care,Medicaid,3,1,2,1,53.1,1,6153.63,0
+P100145,79,F,Family Medicine,Unity Physicians,Commercial,2,1,1,2,17.0,2,5242.94,1
+P100146,20,M,Internal Medicine,Metro Clinics,Commercial,5,0,4,2,36.4,0,5034.22,0
+P100147,34,M,Endocrinology,Metro Clinics,Medicaid,6,3,7,2,27.2,0,9372.96,0
+P100148,77,M,Family Medicine,Unity Physicians,Commercial,2,1,1,3,50.2,1,5933.88,0
+P100149,22,F,Orthopedics,Metro Clinics,Commercial,1,0,2,1,69.6,4,5455.7,0
+P100150,79,M,Endocrinology,Unity Physicians,Commercial,3,2,1,2,58.6,2,7552.33,0
+P100151,38,F,Family Medicine,North Care,Medicare,1,3,2,2,40.8,2,7123.3,0
+P100152,84,F,Internal Medicine,Metro Clinics,Medicare,3,4,5,1,37.3,1,9212.9,1
+P100153,39,F,Cardiology,Metro Clinics,Medicaid,0,1,2,6,36.4,0,7597.09,0
+P100154,49,F,Internal Medicine,North Care,Commercial,4,0,5,1,86.0,0,6837.91,1
+P100155,65,F,Internal Medicine,Metro Clinics,Commercial,2,1,0,0,51.2,1,4475.09,0
+P100156,27,F,Cardiology,Unity Physicians,Commercial,3,2,0,6,53.6,0,8287.09,0
+P100157,58,M,Family Medicine,Prime Health,Medicaid,2,2,2,1,12.0,1,5076.41,0
+P100158,54,F,Internal Medicine,Metro Clinics,Medicare,7,0,1,4,28.7,1,6638.33,0
+P100159,74,F,Cardiology,Unity Physicians,Commercial,3,2,2,1,49.2,0,6559.01,0
+P100160,89,M,Internal Medicine,Metro Clinics,Commercial,1,0,0,3,41.0,0,4852.51,0
+P100161,65,M,Endocrinology,Prime Health,Commercial,6,1,3,2,52.4,0,7636.6,0
+P100162,47,F,Internal Medicine,Prime Health,Medicare,2,1,3,4,52.2,2,7167.43,0
+P100163,47,F,Orthopedics,North Care,Medicare,3,4,0,2,60.8,0,8629.47,1
+P100164,48,F,Orthopedics,Metro Clinics,Medicare,6,3,4,1,16.4,0,8822.17,0
+P100165,76,F,Orthopedics,Prime Health,Medicare,5,0,0,3,30.1,1,6573.27,0
+P100166,41,F,Family Medicine,North Care,Commercial,1,2,0,2,48.2,2,4873.99,1
+P100167,30,M,Orthopedics,North Care,Medicare,3,1,2,0,38.3,2,5801.51,1
+P100168,42,F,Internal Medicine,Prime Health,Medicare,4,1,0,1,44.4,1,5115.51,1
+P100169,19,M,Endocrinology,Prime Health,Commercial,5,1,0,7,52.0,0,7702.99,0
+P100170,25,F,Internal Medicine,Metro Clinics,Medicare,2,0,2,0,36.6,1,3190.62,1
+P100171,24,F,Internal Medicine,Unity Physicians,Medicaid,4,1,3,3,53.5,0,6546.43,0
+P100172,73,F,Orthopedics,Metro Clinics,Medicare,5,1,3,2,59.8,2,7687.75,1
+P100173,70,M,Family Medicine,North Care,Medicare,4,2,1,6,51.2,1,8084.93,1
+P100174,68,M,Cardiology,North Care,Medicare,2,0,0,0,63.0,1,4316.54,0
+P100175,51,F,Cardiology,North Care,Commercial,2,6,2,2,10.9,2,9733.41,1
+P100176,69,F,Family Medicine,Prime Health,Commercial,1,3,1,4,39.5,0,7005.19,0
+P100177,29,F,Orthopedics,North Care,Medicare,3,1,2,2,66.1,1,6905.09,0
+P100178,82,F,Orthopedics,Metro Clinics,Commercial,2,0,7,1,34.4,3,8467.46,1
+P100179,54,F,Cardiology,Metro Clinics,Medicare,6,2,1,2,32.0,2,7110.11,1
+P100180,85,M,Cardiology,Prime Health,Medicare,9,1,1,2,47.7,1,6489.12,1
+P100181,28,M,Cardiology,Metro Clinics,Commercial,4,1,4,2,49.7,0,6922.18,0
+P100182,53,F,Family Medicine,North Care,Medicaid,5,2,1,4,40.4,1,7754.74,0
+P100183,68,F,Family Medicine,North Care,Medicaid,1,1,2,3,83.2,1,6765.49,0
+P100184,53,F,Endocrinology,Metro Clinics,Commercial,4,1,2,3,55.2,1,6852.65,0
+P100185,50,M,Family Medicine,Metro Clinics,Medicare,4,1,1,3,33.7,2,5565.42,0
+P100186,29,M,Cardiology,Metro Clinics,Commercial,3,2,1,4,24.1,1,7552.05,1
+P100187,45,M,Internal Medicine,Metro Clinics,Medicaid,4,1,3,5,57.3,3,8510.98,0
+P100188,35,M,Internal Medicine,Unity Physicians,Medicare,6,2,3,2,33.3,1,7152.52,0
+P100189,39,F,Endocrinology,Metro Clinics,Medicare,4,2,6,4,88.7,0,9167.87,1
+P100190,67,F,Family Medicine,Metro Clinics,Medicaid,3,3,4,0,57.7,0,6836.93,1
+P100191,63,M,Orthopedics,Metro Clinics,Medicare,3,0,3,0,60.1,2,5900.72,1
+P100192,61,F,Cardiology,Metro Clinics,Medicaid,4,3,3,6,54.5,1,11060.64,1
+P100193,44,F,Orthopedics,Prime Health,Commercial,4,0,1,2,70.2,5,5996.17,1
+P100194,87,M,Internal Medicine,Metro Clinics,Commercial,6,1,5,3,6.9,2,8101.71,1
+P100195,24,M,Internal Medicine,North Care,Commercial,4,0,0,0,28.3,1,3008.58,0
+P100196,42,F,Cardiology,Prime Health,Medicaid,4,0,4,0,68.6,1,6000.69,1
+P100197,26,M,Internal Medicine,Metro Clinics,Commercial,2,0,4,1,77.0,1,5289.8,0
+P100198,42,F,Cardiology,Prime Health,Commercial,3,0,3,3,27.8,0,5385.44,1
+P100199,87,F,Internal Medicine,Metro Clinics,Medicaid,5,1,1,1,17.3,1,5770.14,0
+P100200,44,M,Family Medicine,Prime Health,Commercial,2,1,3,2,53.0,1,6341.66,1
+P100201,83,F,Endocrinology,Prime Health,Medicare,3,3,3,1,58.7,0,7522.89,0
+P100202,53,F,Endocrinology,Prime Health,Commercial,4,2,1,4,52.7,2,7676.05,1
+P100203,68,M,Orthopedics,Unity Physicians,Commercial,7,1,0,4,48.9,2,8483.42,0
+P100204,50,M,Endocrinology,North Care,Commercial,4,1,2,1,16.7,1,5563.7,0
+P100205,37,F,Orthopedics,Unity Physicians,Medicaid,5,0,2,4,43.2,4,8173.21,0
+P100206,73,F,Cardiology,North Care,Commercial,5,1,5,2,45.9,4,9160.65,1
+P100207,87,M,Orthopedics,Prime Health,Commercial,5,1,3,2,40.1,0,7324.32,0
+P100208,36,M,Internal Medicine,Prime Health,Medicare,3,0,3,2,15.5,0,4652.25,0
+P100209,74,F,Family Medicine,Unity Physicians,Commercial,6,1,2,3,60.5,2,7278.58,1
+P100210,36,F,Family Medicine,Metro Clinics,Medicare,2,0,2,1,65.6,0,3890.73,0
+P100211,69,F,Cardiology,North Care,Medicare,2,0,6,3,35.7,1,8186.76,0
+P100212,74,F,Cardiology,North Care,Medicaid,6,0,0,7,46.7,1,8490.23,1
+P100213,50,F,Family Medicine,Prime Health,Medicaid,5,1,4,3,41.1,0,6538.86,0
+P100214,71,F,Endocrinology,Metro Clinics,Commercial,3,1,2,2,41.2,0,6105.65,0
+P100215,37,F,Orthopedics,Prime Health,Medicare,4,2,4,2,58.9,4,8444.07,1
+P100216,23,F,Cardiology,Metro Clinics,Medicare,2,1,1,3,59.3,2,6166.22,1
+P100217,24,M,Internal Medicine,North Care,Commercial,3,0,1,0,69.3,1,3546.83,0
+P100218,50,F,Family Medicine,Prime Health,Medicare,5,2,1,5,69.0,1,7848.5,1
+P100219,82,F,Internal Medicine,Unity Physicians,Medicaid,5,0,2,4,46.9,1,7335.82,0
+P100220,27,F,Internal Medicine,Unity Physicians,Medicare,1,3,3,1,100.0,2,7271.93,1
+P100221,50,M,Internal Medicine,Prime Health,Medicare,3,1,1,2,77.9,0,6455.11,0
+P100222,68,M,Endocrinology,Metro Clinics,Commercial,3,1,4,1,38.2,2,7134.37,1
+P100223,32,F,Cardiology,Prime Health,Medicare,2,2,1,3,52.3,1,6872.65,0
+P100224,69,M,Cardiology,Unity Physicians,Medicare,6,0,2,2,14.3,0,5992.72,0
+P100225,40,F,Cardiology,North Care,Commercial,3,1,0,3,50.5,2,6851.14,1
+P100226,76,F,Family Medicine,Metro Clinics,Medicaid,5,1,4,0,80.1,0,5742.92,1
+P100227,59,F,Internal Medicine,Unity Physicians,Medicaid,3,1,2,1,100.0,0,5742.9,1
+P100228,57,M,Family Medicine,Prime Health,Medicaid,4,1,0,4,47.8,1,6539.34,0
+P100229,30,M,Orthopedics,Prime Health,Medicare,4,1,3,1,56.0,1,6898.55,1
+P100230,51,F,Internal Medicine,Unity Physicians,Medicare,3,2,1,0,60.9,1,5788.32,0
+P100231,79,M,Cardiology,North Care,Commercial,4,2,1,2,85.6,1,8075.37,0
+P100232,19,F,Cardiology,Prime Health,Medicaid,0,4,5,7,32.3,0,11277.64,1
+P100233,72,F,Orthopedics,Metro Clinics,Medicare,4,1,1,4,97.8,0,8072.85,0
+P100234,53,M,Family Medicine,Metro Clinics,Commercial,8,1,2,1,44.3,2,5590.34,0
+P100235,69,M,Orthopedics,Unity Physicians,Commercial,7,2,3,2,28.9,1,9011.64,1
+P100236,65,F,Orthopedics,Prime Health,Medicaid,2,2,4,4,44.3,0,9999.12,1
+P100237,49,F,Orthopedics,Unity Physicians,Commercial,3,1,5,0,35.4,0,7105.1,1
+P100238,40,M,Orthopedics,North Care,Medicare,3,3,1,1,57.5,0,7524.89,1
+P100239,63,M,Internal Medicine,Unity Physicians,Medicare,9,2,1,3,20.3,0,8002.03,1
+P100240,28,F,Family Medicine,North Care,Commercial,5,1,2,5,52.5,4,6813.31,1
+P100241,60,F,Orthopedics,Prime Health,Medicaid,3,4,1,2,62.0,2,9286.38,1
+P100242,24,M,Family Medicine,Unity Physicians,Medicaid,8,3,2,5,76.7,2,8627.69,0
+P100243,64,M,Endocrinology,North Care,Commercial,2,0,2,1,62.3,3,6090.58,1
+P100244,63,F,Orthopedics,Prime Health,Commercial,4,2,3,0,75.6,1,7380.15,1
+P100245,24,F,Family Medicine,Prime Health,Medicare,5,2,3,4,39.1,1,7654.6,1
+P100246,72,M,Endocrinology,Metro Clinics,Commercial,5,1,6,3,57.1,0,8481.46,1
+P100247,47,M,Family Medicine,Metro Clinics,Commercial,2,0,0,4,9.9,1,4672.91,1
+P100248,74,F,Internal Medicine,Prime Health,Medicaid,3,1,1,4,47.9,2,7233.39,0
+P100249,20,M,Internal Medicine,Unity Physicians,Commercial,5,2,3,3,57.0,2,7498.49,1
+P100250,30,M,Family Medicine,North Care,Medicare,3,2,4,2,58.6,1,6826.65,1
+P100251,53,M,Orthopedics,Metro Clinics,Commercial,7,0,1,2,21.7,0,6192.2,0
+P100252,31,M,Orthopedics,Prime Health,Commercial,4,1,1,1,43.0,1,5680.27,0
+P100253,41,F,Internal Medicine,Metro Clinics,Commercial,6,0,1,2,45.5,1,5320.54,0
+P100254,65,F,Orthopedics,Metro Clinics,Commercial,3,1,0,0,42.3,2,5882.73,0
+P100255,28,M,Cardiology,North Care,Medicare,3,1,2,0,63.1,1,5084.36,0
+P100256,66,M,Family Medicine,Prime Health,Medicaid,4,4,0,2,46.1,2,8075.28,1
+P100257,25,F,Orthopedics,Metro Clinics,Medicare,7,0,1,0,51.8,2,5199.67,0
+P100258,30,F,Orthopedics,North Care,Medicaid,4,0,1,0,41.2,2,4421.83,1
+P100259,60,F,Family Medicine,Unity Physicians,Commercial,4,2,2,2,69.2,0,6776.01,0
+P100260,75,F,Family Medicine,Unity Physicians,Medicare,4,4,7,2,70.5,2,10851.37,1
+P100261,30,M,Internal Medicine,Unity Physicians,Medicaid,5,2,2,2,44.4,1,6678.67,0
+P100262,39,F,Endocrinology,Unity Physicians,Medicare,1,0,1,0,100.0,1,4212.75,0
+P100263,84,M,Internal Medicine,Unity Physicians,Medicaid,2,2,1,5,36.2,2,7095.85,0
+P100264,89,F,Cardiology,Prime Health,Medicare,6,0,1,0,68.1,4,5692.26,1
+P100265,59,F,Orthopedics,Prime Health,Medicaid,3,0,1,1,32.9,1,5588.24,0
+P100266,50,M,Cardiology,Metro Clinics,Commercial,7,0,1,0,63.9,0,4381.91,0
+P100267,42,M,Family Medicine,North Care,Commercial,3,3,1,5,62.5,1,8371.55,1
+P100268,62,F,Internal Medicine,North Care,Commercial,1,1,2,3,31.8,1,6711.49,0
+P100269,60,M,Cardiology,North Care,Medicaid,3,2,3,1,47.6,2,7386.15,1
+P100270,39,M,Cardiology,Unity Physicians,Commercial,5,1,2,1,83.6,1,5719.33,0
+P100271,19,M,Cardiology,Prime Health,Commercial,5,0,3,3,35.3,0,5810.9,0
+P100272,28,F,Internal Medicine,North Care,Medicaid,3,1,3,0,57.2,1,5234.31,1
+P100273,87,F,Family Medicine,North Care,Medicare,3,1,1,3,56.0,0,6740.78,0
+P100274,48,M,Family Medicine,Prime Health,Commercial,6,1,3,1,49.2,1,4711.75,0
+P100275,52,F,Internal Medicine,North Care,Commercial,8,0,2,3,18.8,3,6303.92,1
+P100276,51,M,Orthopedics,Metro Clinics,Medicare,4,2,2,3,64.9,2,8099.8,1
+P100277,74,F,Endocrinology,North Care,Medicaid,4,1,2,1,50.2,3,6420.58,0
+P100278,22,M,Endocrinology,Metro Clinics,Medicare,4,0,0,0,69.9,3,3611.99,0
+P100279,23,F,Family Medicine,Metro Clinics,Commercial,11,0,0,2,54.2,0,5098.56,0
+P100280,37,F,Endocrinology,Metro Clinics,Medicare,6,1,4,0,51.2,3,5904.88,0
+P100281,53,M,Internal Medicine,North Care,Commercial,4,0,2,2,56.7,0,5773.92,0
+P100282,66,F,Internal Medicine,North Care,Medicaid,4,1,5,2,32.2,2,7857.98,1
+P100283,53,F,Internal Medicine,Metro Clinics,Medicare,5,1,1,1,78.0,1,5552.04,1
+P100284,49,F,Endocrinology,Unity Physicians,Medicaid,7,1,1,0,43.2,0,4757.94,0
+P100285,85,F,Internal Medicine,Unity Physicians,Commercial,5,0,0,4,43.5,0,6202.19,0
+P100286,29,F,Orthopedics,Metro Clinics,Commercial,8,1,3,1,73.3,0,6714.1,1
+P100287,59,M,Cardiology,North Care,Medicare,7,2,0,7,54.5,1,9523.89,1
+P100288,57,F,Internal Medicine,Prime Health,Medicare,5,1,1,2,45.7,1,5700.47,0
+P100289,52,F,Cardiology,North Care,Commercial,3,2,4,3,57.4,2,8429.44,1
+P100290,76,M,Orthopedics,Metro Clinics,Medicare,2,0,1,2,61.3,3,6543.44,1
+P100291,37,M,Family Medicine,North Care,Commercial,5,0,0,3,47.9,1,4422.61,0
+P100292,86,F,Family Medicine,North Care,Medicare,5,2,3,4,66.6,1,8761.93,1
+P100293,41,M,Family Medicine,Prime Health,Medicare,3,2,1,4,27.1,2,6810.67,1
+P100294,57,M,Cardiology,Unity Physicians,Commercial,4,4,3,0,54.7,2,8323.86,0
+P100295,55,M,Endocrinology,North Care,Medicare,2,2,0,4,64.4,2,7155.17,0
+P100296,79,M,Orthopedics,Metro Clinics,Commercial,4,1,2,3,61.2,0,8296.62,0
+P100297,49,F,Family Medicine,Metro Clinics,Medicare,1,1,1,2,9.7,0,4584.79,0
+P100298,38,F,Internal Medicine,Metro Clinics,Medicaid,3,2,3,5,47.7,0,8122.06,1
+P100299,19,F,Endocrinology,Prime Health,Medicaid,8,0,2,5,28.1,1,6276.15,0
+P100300,44,F,Endocrinology,Prime Health,Commercial,3,1,1,4,73.1,4,7280.69,0
+P100301,77,M,Orthopedics,Unity Physicians,Medicare,6,0,0,1,43.0,3,5899.37,0
+P100302,18,F,Cardiology,Metro Clinics,Medicare,5,1,2,0,71.1,0,5645.23,0
+P100303,82,M,Orthopedics,Unity Physicians,Medicaid,1,1,4,4,28.1,1,9260.71,1
+P100304,57,F,Orthopedics,Prime Health,Commercial,5,2,3,5,57.0,1,10108.69,0
+P100305,28,M,Internal Medicine,Unity Physicians,Medicare,4,0,0,0,50.1,1,3885.48,0
+P100306,39,F,Endocrinology,North Care,Commercial,9,0,1,4,99.8,0,6875.69,0
+P100307,57,M,Internal Medicine,Metro Clinics,Medicaid,2,0,2,2,71.2,1,6145.91,0
+P100308,40,F,Internal Medicine,Unity Physicians,Medicaid,3,2,4,0,70.0,1,6898.51,0
+P100309,25,F,Family Medicine,Prime Health,Commercial,3,1,2,3,86.5,2,6648.26,0
+P100310,65,F,Cardiology,North Care,Medicare,1,2,2,4,55.1,5,9309.66,1
+P100311,66,M,Cardiology,Prime Health,Commercial,5,2,4,2,48.2,0,8383.1,0
+P100312,26,F,Family Medicine,Unity Physicians,Commercial,4,0,2,0,46.2,0,3144.46,0
+P100313,38,F,Orthopedics,Metro Clinics,Commercial,4,0,1,5,55.9,2,8004.86,0
+P100314,35,F,Cardiology,Prime Health,Medicaid,6,3,2,1,0.1,2,6685.47,0
+P100315,65,F,Cardiology,Metro Clinics,Commercial,2,2,0,4,50.0,0,7544.82,0
+P100316,70,M,Cardiology,Unity Physicians,Medicare,3,1,2,0,54.1,0,6405.99,0
+P100317,70,F,Cardiology,Metro Clinics,Medicaid,1,2,3,3,47.2,0,8455.76,1
+P100318,85,M,Orthopedics,North Care,Commercial,5,1,3,3,22.4,1,8780.44,0
+P100319,73,M,Family Medicine,Metro Clinics,Medicare,7,0,2,4,47.3,1,6143.14,0
+P100320,41,M,Endocrinology,North Care,Medicaid,2,0,1,5,22.4,1,5903.98,0
+P100321,25,M,Internal Medicine,Prime Health,Medicaid,4,1,3,1,81.9,1,5976.33,1
+P100322,62,M,Orthopedics,Prime Health,Commercial,2,0,1,3,45.4,2,6674.21,0
+P100323,83,M,Family Medicine,Unity Physicians,Commercial,2,1,3,0,12.9,1,4338.66,0
+P100324,88,M,Orthopedics,Unity Physicians,Medicare,3,0,1,0,46.3,2,5913.5,0
+P100325,34,M,Family Medicine,Prime Health,Commercial,1,0,2,1,66.1,1,4396.17,0
+P100326,35,F,Orthopedics,North Care,Medicare,4,0,4,3,53.2,1,7344.26,0
+P100327,20,M,Family Medicine,Unity Physicians,Commercial,2,1,2,5,33.6,2,6791.49,0
+P100328,28,F,Orthopedics,Prime Health,Medicaid,5,0,1,6,37.8,1,8559.24,1
+P100329,57,M,Internal Medicine,Metro Clinics,Commercial,6,1,1,2,44.8,2,6713.73,0
+P100330,57,F,Family Medicine,Unity Physicians,Commercial,4,0,2,3,42.1,0,5204.96,0
+P100331,44,M,Family Medicine,Prime Health,Medicare,6,1,1,4,27.3,2,5818.19,0
+P100332,40,F,Family Medicine,North Care,Commercial,3,0,1,4,48.8,3,5727.66,0
+P100333,77,F,Family Medicine,Unity Physicians,Medicare,2,1,2,2,26.0,1,6536.79,1
+P100334,51,F,Cardiology,Metro Clinics,Medicaid,2,3,1,2,67.1,0,8118.42,1
+P100335,76,M,Orthopedics,Metro Clinics,Medicare,6,2,0,2,69.3,0,7737.16,0
+P100336,87,M,Family Medicine,Prime Health,Commercial,5,2,2,2,31.9,0,7283.7,0
+P100337,40,M,Cardiology,North Care,Medicaid,1,1,2,2,37.1,1,6542.68,0
+P100338,32,M,Endocrinology,North Care,Commercial,4,1,2,2,42.4,0,4845.03,0
+P100339,86,F,Endocrinology,Unity Physicians,Commercial,5,0,2,2,49.4,2,6795.45,0
+P100340,63,F,Cardiology,Prime Health,Commercial,4,2,1,0,54.6,1,6236.7,1
+P100341,38,F,Internal Medicine,Metro Clinics,Medicare,1,5,1,4,58.3,2,9026.97,1
+P100342,62,F,Family Medicine,Unity Physicians,Commercial,4,0,3,3,57.9,0,5997.3,0
+P100343,55,F,Orthopedics,North Care,Commercial,4,1,1,6,78.0,1,9491.71,0
+P100344,83,M,Internal Medicine,Unity Physicians,Commercial,4,0,1,3,51.1,0,5679.55,0
+P100345,36,F,Internal Medicine,Prime Health,Commercial,9,1,3,2,26.6,0,6169.24,0
+P100346,89,F,Endocrinology,Metro Clinics,Medicare,2,2,0,1,21.0,4,6091.68,1
+P100347,85,M,Internal Medicine,North Care,Medicare,2,1,2,2,79.4,0,7040.9,0
+P100348,31,F,Orthopedics,Prime Health,Medicare,6,1,4,3,59.2,1,8217.84,0
+P100349,29,M,Endocrinology,North Care,Commercial,3,0,0,2,53.7,4,4096.43,0
+P100350,56,F,Orthopedics,Unity Physicians,Medicaid,4,1,4,0,58.1,1,6766.2,0
+P100351,21,M,Internal Medicine,Prime Health,Commercial,3,1,4,1,52.9,0,5174.26,0
+P100352,39,F,Cardiology,Unity Physicians,Commercial,8,0,4,2,57.8,1,6477.99,0
+P100353,49,M,Family Medicine,Unity Physicians,Commercial,4,1,2,4,43.3,0,6893.75,1
+P100354,87,M,Cardiology,Metro Clinics,Medicaid,3,2,6,0,69.0,1,8925.43,1
+P100355,89,M,Internal Medicine,Prime Health,Medicare,4,0,4,3,40.6,2,7052.42,0
+P100356,28,M,Internal Medicine,Unity Physicians,Commercial,5,1,2,3,33.7,1,5620.65,0
+P100357,82,M,Family Medicine,Unity Physicians,Commercial,5,0,3,1,19.6,1,4970.14,1
+P100358,24,F,Internal Medicine,Metro Clinics,Medicare,7,1,0,1,45.7,2,4151.01,0
+P100359,71,M,Internal Medicine,North Care,Commercial,5,0,6,1,72.8,1,6994.76,0
+P100360,78,F,Internal Medicine,Unity Physicians,Medicare,3,4,3,3,41.8,3,9773.81,1
+P100361,82,F,Endocrinology,Metro Clinics,Commercial,4,1,2,4,25.2,1,7680.19,0
+P100362,34,M,Internal Medicine,Prime Health,Commercial,3,1,3,4,55.1,2,7539.25,0
+P100363,82,F,Endocrinology,Prime Health,Medicare,8,0,1,0,38.3,0,4323.31,0
+P100364,26,M,Endocrinology,Prime Health,Medicare,2,0,1,2,77.9,1,4851.02,1
+P100365,55,F,Endocrinology,Unity Physicians,Commercial,4,1,2,0,69.3,1,5913.82,0
+P100366,51,F,Orthopedics,Unity Physicians,Commercial,7,3,2,2,27.1,1,7654.36,0
+P100367,40,M,Orthopedics,North Care,Medicaid,2,0,1,3,46.9,2,6443.08,0
+P100368,19,M,Cardiology,North Care,Medicaid,5,2,5,5,36.4,2,9227.47,0
+P100369,73,F,Internal Medicine,Metro Clinics,Medicare,5,1,1,0,29.1,1,5414.76,1
+P100370,42,F,Endocrinology,Unity Physicians,Medicaid,5,1,1,0,49.0,1,4960.8,0
+P100371,65,M,Endocrinology,Unity Physicians,Commercial,3,0,2,3,64.7,0,6540.46,0
+P100372,47,F,Cardiology,Prime Health,Commercial,3,1,3,0,48.5,2,5616.65,1
+P100373,44,M,Orthopedics,Metro Clinics,Commercial,2,0,2,3,40.7,0,6475.93,0
+P100374,81,F,Orthopedics,Metro Clinics,Commercial,5,3,1,3,10.3,2,9131.67,0
+P100375,24,M,Orthopedics,Prime Health,Medicaid,5,1,3,0,38.0,1,4889.52,0
+P100376,71,F,Internal Medicine,Prime Health,Commercial,3,1,1,3,59.9,2,6875.4,1
+P100377,71,F,Family Medicine,Metro Clinics,Medicare,6,1,1,0,25.8,1,4612.91,0
+P100378,45,M,Family Medicine,Prime Health,Commercial,3,1,3,5,73.1,0,6981.58,1
+P100379,36,M,Internal Medicine,Prime Health,Medicaid,2,0,3,3,39.5,3,6312.79,0
+P100380,18,F,Internal Medicine,Metro Clinics,Medicaid,6,1,3,1,53.5,1,5595.86,1
+P100381,85,M,Cardiology,North Care,Medicare,2,2,0,0,42.8,2,6596.11,0
+P100382,86,F,Orthopedics,Unity Physicians,Commercial,6,3,3,3,28.8,3,10138.36,1
+P100383,35,M,Family Medicine,Unity Physicians,Medicaid,2,2,3,5,57.9,0,7865.86,1
+P100384,20,F,Family Medicine,Prime Health,Medicaid,0,0,0,1,39.2,1,2676.91,0
+P100385,26,M,Internal Medicine,North Care,Medicare,4,0,1,2,35.0,0,3104.98,0
+P100386,22,F,Orthopedics,Metro Clinics,Medicare,1,1,2,1,7.2,0,4940.57,0
+P100387,77,F,Orthopedics,Metro Clinics,Commercial,4,2,4,5,73.4,0,10831.32,1
+P100388,82,F,Family Medicine,Metro Clinics,Medicare,1,0,3,0,50.1,3,3844.6,0
+P100389,29,M,Internal Medicine,Prime Health,Medicaid,4,2,1,5,69.9,0,8020.49,1
+P100390,71,M,Internal Medicine,Metro Clinics,Commercial,8,0,2,2,61.2,2,6446.75,1
+P100391,30,F,Family Medicine,Metro Clinics,Commercial,1,0,3,2,69.9,2,5060.89,0
+P100392,44,F,Orthopedics,North Care,Commercial,4,1,1,2,39.8,2,6918.08,0
+P100393,61,F,Orthopedics,Prime Health,Medicaid,3,0,3,3,25.3,1,6957.27,0
+P100394,69,F,Cardiology,Prime Health,Medicare,4,0,2,1,63.7,0,5793.73,0
+P100395,80,F,Internal Medicine,Unity Physicians,Medicaid,4,0,2,4,52.3,2,7553.63,1
+P100396,21,F,Internal Medicine,North Care,Medicare,3,1,2,4,41.6,0,6329.39,0
+P100397,32,F,Internal Medicine,Unity Physicians,Commercial,2,2,3,1,63.4,0,5369.29,1
+P100398,38,M,Family Medicine,Prime Health,Medicare,3,2,3,4,55.5,0,7380.62,0
+P100399,40,F,Family Medicine,Unity Physicians,Commercial,5,1,2,2,61.5,1,5653.57,0
+P100400,89,F,Orthopedics,Unity Physicians,Commercial,7,1,2,2,31.6,2,8351.43,0
+P100401,73,F,Internal Medicine,Unity Physicians,Commercial,1,0,4,5,67.6,1,8007.91,1
+P100402,41,M,Internal Medicine,Metro Clinics,Medicare,3,1,2,1,49.9,0,4725.61,1
+P100403,87,F,Family Medicine,Unity Physicians,Commercial,1,0,2,4,69.5,0,6060.12,1
+P100404,53,F,Orthopedics,Unity Physicians,Medicare,3,4,3,3,67.4,1,10859.85,1
+P100405,54,F,Orthopedics,Unity Physicians,Medicaid,4,2,3,2,62.4,0,8336.5,1
+P100406,49,F,Orthopedics,Unity Physicians,Commercial,8,2,0,3,48.0,2,8604.61,0
+P100407,28,M,Family Medicine,Metro Clinics,Medicaid,2,3,1,3,62.8,0,7182.1,0
+P100408,85,M,Internal Medicine,Prime Health,Medicare,2,2,4,0,70.0,2,6992.58,0
+P100409,19,M,Endocrinology,Prime Health,Medicare,3,4,1,1,60.9,1,6504.81,0
+P100410,30,F,Orthopedics,Prime Health,Commercial,5,1,2,0,53.6,2,5862.12,0
+P100411,34,M,Internal Medicine,North Care,Commercial,4,2,1,2,62.8,0,6351.36,1
+P100412,38,M,Cardiology,Unity Physicians,Medicare,5,0,1,5,40.5,3,6769.37,0
+P100413,27,M,Cardiology,Unity Physicians,Medicaid,1,1,2,3,77.3,3,7375.56,1
+P100414,19,M,Family Medicine,Prime Health,Medicare,5,0,2,0,19.7,0,2950.1,0
+P100415,66,M,Family Medicine,Unity Physicians,Commercial,2,0,1,2,50.6,1,4165.04,0
+P100416,87,F,Cardiology,Prime Health,Medicare,1,5,2,3,42.7,0,9742.26,1
+P100417,26,F,Cardiology,Metro Clinics,Medicaid,1,0,1,4,38.5,0,5877.8,1
+P100418,39,M,Family Medicine,Metro Clinics,Medicare,8,0,3,1,55.5,5,6407.21,0
+P100419,54,M,Internal Medicine,Metro Clinics,Commercial,2,0,1,0,29.7,3,3750.46,0
+P100420,84,M,Internal Medicine,Metro Clinics,Commercial,3,1,3,2,88.7,2,7738.3,0
+P100421,67,F,Family Medicine,Metro Clinics,Medicaid,5,2,1,3,25.7,1,6312.4,0
+P100422,73,M,Cardiology,Unity Physicians,Commercial,4,5,5,3,32.9,0,11313.4,1
+P100423,59,F,Cardiology,Unity Physicians,Commercial,2,1,0,1,31.2,0,4716.25,0
+P100424,48,F,Internal Medicine,Prime Health,Medicare,1,1,0,5,53.6,1,6603.63,0
+P100425,32,M,Internal Medicine,Metro Clinics,Medicare,4,0,3,2,68.3,1,6635.24,0
+P100426,80,M,Cardiology,Prime Health,Commercial,5,0,1,3,59.5,0,6776.83,1
+P100427,75,F,Cardiology,Prime Health,Medicare,4,0,2,1,76.5,1,5572.33,0
+P100428,19,F,Cardiology,Metro Clinics,Medicaid,2,0,1,4,35.1,0,5880.34,0
+P100429,69,F,Endocrinology,North Care,Medicaid,4,0,3,3,61.9,0,7186.53,1
+P100430,24,F,Orthopedics,North Care,Commercial,7,1,0,3,44.5,1,6876.2,0
+P100431,71,M,Cardiology,Metro Clinics,Medicaid,5,2,3,0,54.1,1,7106.49,1
+P100432,77,M,Family Medicine,Unity Physicians,Medicare,3,1,3,4,70.0,0,7169.06,0
+P100433,27,M,Internal Medicine,Metro Clinics,Commercial,2,0,2,4,19.5,0,5002.89,0
+P100434,49,M,Orthopedics,Prime Health,Commercial,4,4,2,4,85.8,0,10455.7,1
+P100435,26,F,Internal Medicine,North Care,Medicaid,6,1,1,2,47.4,2,5430.07,1
+P100436,58,M,Cardiology,Prime Health,Commercial,3,0,2,2,21.1,1,5463.91,0
+P100437,84,M,Internal Medicine,Metro Clinics,Commercial,4,0,1,2,37.5,4,6428.13,0
+P100438,23,M,Cardiology,Unity Physicians,Medicare,5,2,4,6,51.8,1,10334.07,0
+P100439,46,M,Cardiology,Metro Clinics,Medicare,5,0,3,1,37.5,1,6184.8,0
+P100440,88,F,Internal Medicine,North Care,Commercial,3,0,2,0,13.1,0,3955.85,1
+P100441,39,M,Family Medicine,Prime Health,Medicare,3,1,2,2,51.7,2,5104.08,0
+P100442,27,F,Cardiology,Unity Physicians,Medicare,3,1,1,1,37.0,0,4960.95,0
+P100443,53,F,Internal Medicine,North Care,Medicaid,5,0,1,5,61.7,1,7100.39,0
+P100444,54,M,Orthopedics,Prime Health,Medicare,3,0,5,0,30.8,0,6040.21,0
+P100445,65,M,Internal Medicine,Metro Clinics,Commercial,5,1,2,1,90.7,1,6517.14,1
+P100446,40,F,Cardiology,North Care,Medicaid,3,1,0,3,59.2,0,6784.42,0
+P100447,86,M,Family Medicine,North Care,Medicare,5,1,3,5,53.5,1,8302.64,1
+P100448,55,M,Cardiology,Unity Physicians,Commercial,6,1,2,4,61.2,0,8347.26,1
+P100449,38,M,Orthopedics,North Care,Commercial,11,1,0,5,17.2,2,8357.59,1
+P100450,87,F,Internal Medicine,North Care,Medicare,3,4,2,3,41.1,3,9557.33,1
+P100451,84,F,Cardiology,Unity Physicians,Commercial,6,1,0,2,82.1,1,7401.61,1
+P100452,53,F,Orthopedics,Unity Physicians,Medicare,3,0,2,4,44.2,1,7067.22,0
+P100453,19,M,Orthopedics,Metro Clinics,Commercial,8,2,3,0,48.9,0,6301.17,0
+P100454,60,M,Endocrinology,North Care,Medicare,8,4,4,0,41.6,1,8552.35,1
+P100455,57,F,Internal Medicine,Metro Clinics,Commercial,4,0,2,4,76.4,1,6267.59,1
+P100456,28,F,Family Medicine,Unity Physicians,Medicare,1,3,3,3,45.6,2,7555.82,1
+P100457,63,M,Orthopedics,Unity Physicians,Medicare,3,0,0,4,27.5,3,6462.73,0
+P100458,78,M,Family Medicine,North Care,Commercial,4,0,3,1,96.4,0,6217.97,0
+P100459,25,M,Orthopedics,Metro Clinics,Medicaid,4,0,0,5,25.2,1,6363.89,0
+P100460,70,F,Family Medicine,North Care,Medicare,4,1,1,4,48.2,1,7219.69,0
+P100461,28,M,Orthopedics,Unity Physicians,Medicare,5,0,4,2,34.8,2,6727.27,0
+P100462,71,F,Cardiology,North Care,Commercial,6,1,4,3,37.4,2,8455.38,1
+P100463,48,F,Orthopedics,Unity Physicians,Medicare,8,0,1,3,30.9,0,6831.17,0
+P100464,18,M,Orthopedics,Prime Health,Medicaid,3,1,3,1,40.3,1,6244.79,0
+P100465,87,F,Endocrinology,North Care,Commercial,4,3,1,2,67.7,1,8051.72,1
+P100466,29,F,Orthopedics,North Care,Medicaid,4,2,3,3,15.8,0,7599.96,1
+P100467,60,M,Endocrinology,Prime Health,Commercial,8,1,4,2,72.7,1,7594.58,1
+P100468,31,M,Family Medicine,Prime Health,Medicaid,2,0,1,0,69.6,0,3896.21,0
+P100469,85,M,Family Medicine,Prime Health,Medicare,6,2,2,3,59.2,0,6920.28,1
+P100470,71,M,Orthopedics,Prime Health,Commercial,3,2,1,4,52.3,0,8174.59,1
+P100471,75,M,Endocrinology,North Care,Medicare,2,0,5,4,55.0,2,8680.75,1
+P100472,49,M,Family Medicine,Prime Health,Commercial,5,3,3,3,75.6,0,8569.95,1
+P100473,51,F,Family Medicine,Prime Health,Medicaid,3,1,7,4,18.6,0,7602.2,1
+P100474,63,F,Orthopedics,Prime Health,Medicaid,8,1,6,4,63.1,1,9750.23,0
+P100475,74,F,Cardiology,North Care,Medicare,2,3,1,2,36.6,0,8140.13,1
+P100476,78,M,Endocrinology,North Care,Commercial,4,0,0,0,64.9,1,3884.08,0
+P100477,19,F,Family Medicine,North Care,Medicaid,5,1,3,4,39.0,2,6423.56,0
+P100478,65,M,Orthopedics,Unity Physicians,Medicaid,2,0,4,1,62.7,0,6710.85,1
+P100479,25,M,Internal Medicine,Unity Physicians,Medicare,5,0,1,0,22.1,1,2776.16,0
+P100480,38,F,Family Medicine,Metro Clinics,Commercial,2,1,0,0,19.5,2,3487.77,0
+P100481,77,F,Cardiology,North Care,Medicare,2,0,2,7,48.0,2,9180.37,1
+P100482,36,M,Family Medicine,Prime Health,Commercial,3,0,1,3,75.8,1,4664.79,0
+P100483,75,F,Endocrinology,North Care,Medicaid,5,1,0,0,59.7,1,4658.83,1
+P100484,51,F,Family Medicine,Metro Clinics,Commercial,3,2,3,1,59.5,2,6830.79,1
+P100485,34,F,Family Medicine,Metro Clinics,Commercial,5,1,1,2,65.5,3,5396.5,0
+P100486,42,F,Internal Medicine,North Care,Commercial,2,1,0,3,42.9,2,5866.59,0
+P100487,56,M,Family Medicine,Metro Clinics,Commercial,4,0,2,3,61.0,3,5986.01,0
+P100488,73,F,Orthopedics,Metro Clinics,Medicare,4,1,2,1,39.6,0,5957.38,0
+P100489,61,M,Endocrinology,Unity Physicians,Medicaid,2,1,4,3,44.3,3,8058.34,1
+P100490,85,F,Cardiology,Metro Clinics,Medicaid,4,1,1,1,46.6,1,6768.74,0
+P100491,80,F,Family Medicine,North Care,Commercial,1,2,3,4,40.2,1,8649.37,1
+P100492,72,M,Endocrinology,Prime Health,Commercial,4,4,2,2,48.8,0,7741.37,1
+P100493,61,M,Family Medicine,Unity Physicians,Commercial,3,1,1,1,45.4,0,3279.42,1
+P100494,38,F,Family Medicine,Unity Physicians,Medicaid,14,0,0,4,37.3,0,5847.23,1
+P100495,47,M,Orthopedics,Unity Physicians,Medicaid,10,3,1,3,47.5,1,8866.27,1
+P100496,26,M,Orthopedics,Metro Clinics,Commercial,5,0,2,1,52.8,1,4949.6,0
+P100497,44,F,Cardiology,North Care,Commercial,3,1,4,4,30.2,1,8147.41,0
+P100498,84,M,Family Medicine,Metro Clinics,Medicaid,4,2,3,3,57.5,2,7892.28,1
+P100499,48,F,Family Medicine,North Care,Medicare,3,2,0,4,41.1,1,5876.72,0
+P100500,26,M,Orthopedics,Prime Health,Commercial,3,3,0,4,53.6,3,8628.08,0
+P100501,64,F,Internal Medicine,Prime Health,Commercial,4,0,1,2,38.0,0,5174.6,0
+P100502,87,F,Cardiology,Metro Clinics,Commercial,1,0,2,0,68.9,0,5412.77,1
+P100503,80,M,Family Medicine,Prime Health,Commercial,10,0,5,3,67.2,0,7769.4,1
+P100504,37,F,Family Medicine,Metro Clinics,Medicare,4,0,1,3,31.1,0,4606.57,0
+P100505,50,F,Internal Medicine,North Care,Medicare,6,1,2,2,59.4,0,5536.25,0
+P100506,56,F,Orthopedics,Metro Clinics,Commercial,3,0,1,0,76.0,1,5209.48,0
+P100507,35,M,Internal Medicine,North Care,Medicare,1,2,3,4,32.9,2,7770.78,1
+P100508,37,F,Cardiology,Unity Physicians,Commercial,6,1,2,1,34.4,2,5897.62,1
+P100509,35,M,Cardiology,Prime Health,Commercial,2,2,3,4,63.2,2,8396.63,1
+P100510,89,F,Internal Medicine,North Care,Commercial,1,0,2,5,26.5,3,7201.53,0
+P100511,71,M,Cardiology,Unity Physicians,Commercial,6,1,3,2,36.0,2,7492.64,1
+P100512,78,M,Internal Medicine,Metro Clinics,Medicaid,2,2,1,3,31.7,1,7420.15,1
+P100513,76,M,Cardiology,Unity Physicians,Commercial,6,2,1,2,63.5,0,8260.89,1
+P100514,87,F,Family Medicine,Unity Physicians,Commercial,2,2,2,3,37.5,2,7855.38,1
+P100515,25,F,Internal Medicine,Metro Clinics,Medicare,5,0,1,2,44.9,4,4434.5,0
+P100516,81,M,Family Medicine,Prime Health,Commercial,4,0,3,1,36.5,1,4730.27,0
+P100517,22,M,Orthopedics,North Care,Commercial,2,2,4,1,70.7,1,7817.39,0
+P100518,52,F,Orthopedics,Unity Physicians,Commercial,8,2,0,5,34.5,2,9560.29,1
+P100519,60,F,Internal Medicine,Metro Clinics,Commercial,3,2,3,3,24.7,2,7269.68,1
+P100520,43,F,Internal Medicine,North Care,Commercial,4,3,0,4,24.0,1,7455.31,1
+P100521,28,F,Endocrinology,Prime Health,Medicare,3,0,0,3,62.5,0,4321.26,0
+P100522,31,F,Internal Medicine,Prime Health,Commercial,5,3,2,4,63.8,1,8604.2,0
+P100523,77,M,Endocrinology,Metro Clinics,Commercial,4,0,1,1,72.5,1,5048.62,0
+P100524,40,M,Family Medicine,Metro Clinics,Medicare,3,0,2,2,27.3,1,4410.77,0
+P100525,40,F,Cardiology,Unity Physicians,Commercial,2,3,2,3,45.8,1,7734.88,1
+P100526,84,F,Internal Medicine,Prime Health,Commercial,5,1,0,5,93.7,6,8342.85,1
+P100527,28,M,Orthopedics,Unity Physicians,Commercial,6,1,3,7,44.6,3,11488.51,0
+P100528,83,M,Family Medicine,Prime Health,Commercial,5,1,1,3,39.9,0,6180.54,0
+P100529,84,M,Endocrinology,Unity Physicians,Medicare,3,0,4,1,49.6,2,7221.08,0
+P100530,61,M,Endocrinology,Metro Clinics,Commercial,8,0,3,0,59.5,1,6035.62,0
+P100531,29,M,Family Medicine,Unity Physicians,Commercial,5,1,4,1,59.2,3,5278.16,1
+P100532,29,F,Internal Medicine,Metro Clinics,Medicare,5,1,2,1,38.9,4,5733.51,0
+P100533,38,M,Family Medicine,Unity Physicians,Medicaid,4,0,1,0,39.5,0,2380.21,0
+P100534,59,M,Cardiology,Prime Health,Medicare,4,0,3,1,44.7,0,5629.92,0
+P100535,29,M,Family Medicine,North Care,Commercial,4,1,1,4,36.9,0,4850.84,0
+P100536,50,M,Cardiology,Metro Clinics,Commercial,1,0,1,2,27.8,0,4273.91,0
+P100537,26,F,Orthopedics,Prime Health,Commercial,3,1,1,2,82.5,0,6066.08,0
+P100538,56,M,Endocrinology,Metro Clinics,Commercial,2,1,1,0,42.7,0,4162.1,0
+P100539,19,M,Cardiology,Metro Clinics,Commercial,6,1,4,4,43.7,1,8101.93,0
+P100540,69,M,Endocrinology,Unity Physicians,Medicare,5,1,0,3,44.3,1,5919.12,1
+P100541,21,F,Endocrinology,Unity Physicians,Medicaid,3,2,0,2,48.6,0,5390.92,0
+P100542,32,M,Endocrinology,Prime Health,Medicaid,2,1,2,0,57.8,3,5443.91,0
+P100543,30,F,Internal Medicine,North Care,Commercial,3,2,5,1,41.6,2,7088.76,1
+P100544,77,M,Family Medicine,Metro Clinics,Medicare,2,4,2,3,70.5,0,8595.07,1
+P100545,21,F,Family Medicine,Metro Clinics,Commercial,1,1,5,2,60.8,3,6514.25,1
+P100546,48,F,Internal Medicine,Unity Physicians,Medicaid,3,0,4,3,46.6,3,6269.21,0
+P100547,60,F,Family Medicine,Metro Clinics,Medicare,4,2,3,4,38.0,0,8016.8,1
+P100548,55,M,Internal Medicine,North Care,Medicare,6,1,0,3,69.5,1,5894.95,0
+P100549,67,F,Orthopedics,Unity Physicians,Commercial,2,0,4,3,47.1,0,8241.95,0
+P100550,75,M,Orthopedics,North Care,Medicare,2,2,1,1,27.6,2,7319.5,0
+P100551,46,M,Internal Medicine,Unity Physicians,Medicare,4,0,2,0,68.4,1,4651.42,1
+P100552,77,M,Internal Medicine,Metro Clinics,Medicare,3,1,2,3,36.9,0,6948.84,0
+P100553,40,M,Internal Medicine,Prime Health,Medicare,3,1,1,4,65.6,0,6556.44,0
+P100554,88,M,Orthopedics,Prime Health,Commercial,3,1,7,3,4.7,1,9265.85,0
+P100555,54,M,Cardiology,Unity Physicians,Medicare,2,0,1,3,43.4,1,5586.09,1
+P100556,70,F,Endocrinology,Prime Health,Commercial,3,1,2,2,70.9,2,7561.36,0
+P100557,81,M,Orthopedics,Metro Clinics,Commercial,9,2,1,3,50.1,1,9000.52,0
+P100558,75,M,Internal Medicine,Prime Health,Medicare,3,0,5,3,60.8,3,7433.63,0
+P100559,79,M,Endocrinology,Prime Health,Commercial,5,1,4,3,33.8,1,8114.28,0
+P100560,56,M,Family Medicine,Prime Health,Commercial,4,2,1,7,56.3,0,8810.75,1
+P100561,21,M,Internal Medicine,Prime Health,Commercial,8,1,4,1,50.1,0,5837.46,0
+P100562,53,M,Orthopedics,Prime Health,Medicare,7,2,2,8,54.4,2,11257.59,1
+P100563,31,M,Family Medicine,Metro Clinics,Medicaid,5,2,3,0,86.7,2,6202.62,0
+P100564,82,F,Cardiology,Unity Physicians,Medicare,3,1,3,3,73.5,0,8596.42,1
+P100565,35,F,Family Medicine,Prime Health,Medicare,4,1,2,0,64.3,1,4510.56,0
+P100566,34,F,Family Medicine,North Care,Commercial,4,1,0,3,64.5,0,5124.62,1
+P100567,35,F,Family Medicine,Metro Clinics,Commercial,4,0,3,4,33.6,0,5420.24,1
+P100568,64,M,Internal Medicine,North Care,Commercial,3,1,2,2,41.5,1,6331.94,0
+P100569,59,F,Family Medicine,Prime Health,Commercial,4,1,1,4,22.4,4,6356.92,0
+P100570,86,M,Internal Medicine,Unity Physicians,Medicaid,6,0,3,2,27.1,1,5804.21,0
+P100571,47,F,Family Medicine,North Care,Commercial,9,0,3,0,34.0,2,4974.24,0
+P100572,38,M,Internal Medicine,Prime Health,Commercial,9,1,2,3,49.5,3,6766.04,1
+P100573,21,M,Family Medicine,Metro Clinics,Medicare,7,0,1,2,27.9,2,3384.03,1
+P100574,18,F,Orthopedics,North Care,Medicare,1,2,2,1,49.3,1,6899.21,0
+P100575,44,M,Cardiology,North Care,Medicare,6,0,3,2,47.2,1,5700.62,0
+P100576,84,M,Cardiology,North Care,Commercial,3,2,1,3,29.6,0,7511.3,1
+P100577,55,M,Endocrinology,Unity Physicians,Medicaid,4,0,2,1,77.5,1,4911.75,0
+P100578,82,F,Internal Medicine,North Care,Commercial,3,0,2,3,26.2,1,5840.88,0
+P100579,25,F,Internal Medicine,North Care,Commercial,3,1,0,4,70.1,2,7170.83,1
+P100580,24,M,Family Medicine,Prime Health,Medicaid,5,1,3,6,9.4,0,7094.17,0
+P100581,78,M,Family Medicine,Unity Physicians,Medicaid,1,0,3,5,47.4,1,7256.76,0
+P100582,25,F,Cardiology,Metro Clinics,Medicaid,8,0,1,3,28.4,1,6117.0,0
+P100583,21,F,Endocrinology,North Care,Medicare,6,0,3,3,38.2,5,6307.67,0
+P100584,47,M,Cardiology,Unity Physicians,Medicaid,3,1,1,2,82.6,0,6817.26,0
+P100585,84,F,Orthopedics,Metro Clinics,Commercial,2,1,4,1,43.8,1,7798.0,0
+P100586,67,M,Endocrinology,Unity Physicians,Medicaid,5,3,3,4,30.1,2,9678.72,1
+P100587,25,M,Cardiology,Metro Clinics,Medicare,2,1,4,2,58.8,0,6465.69,1
+P100588,78,F,Endocrinology,North Care,Commercial,2,2,0,3,43.6,1,7094.8,1
+P100589,78,F,Family Medicine,North Care,Commercial,4,1,3,1,52.7,2,6102.82,1
+P100590,75,M,Orthopedics,Unity Physicians,Medicare,4,1,2,5,33.5,0,9273.9,0
+P100591,82,M,Endocrinology,Prime Health,Commercial,2,0,1,2,34.4,1,5092.67,1
+P100592,35,M,Internal Medicine,Unity Physicians,Medicaid,4,2,1,4,35.8,2,8032.49,0
+P100593,88,F,Family Medicine,Unity Physicians,Medicaid,0,2,0,1,64.4,2,5762.29,0
+P100594,41,M,Family Medicine,Prime Health,Medicare,2,1,1,1,45.9,1,4208.71,0
+P100595,75,M,Endocrinology,Metro Clinics,Commercial,4,0,1,5,31.1,0,6716.32,1
+P100596,59,M,Family Medicine,Metro Clinics,Medicare,3,1,0,1,52.9,2,4534.06,0
+P100597,74,M,Orthopedics,Prime Health,Medicare,1,1,0,0,51.4,2,5307.34,0
+P100598,63,M,Internal Medicine,North Care,Commercial,8,0,2,0,60.3,4,5744.29,1
+P100599,64,M,Orthopedics,Metro Clinics,Commercial,2,0,4,4,41.3,1,8202.83,0
+P100600,62,M,Internal Medicine,Metro Clinics,Medicare,3,2,4,4,48.6,1,9526.64,0
+P100601,74,M,Cardiology,Metro Clinics,Commercial,3,0,3,1,57.6,1,6069.87,0
+P100602,71,F,Internal Medicine,North Care,Commercial,1,1,1,1,31.8,1,4991.34,0
+P100603,27,M,Orthopedics,Unity Physicians,Commercial,8,2,4,4,66.0,1,9604.28,1
+P100604,77,M,Endocrinology,Metro Clinics,Commercial,8,1,1,5,50.3,0,8887.22,1
+P100605,56,M,Internal Medicine,Prime Health,Medicare,4,0,4,2,30.2,0,5272.11,0
+P100606,41,M,Orthopedics,Metro Clinics,Commercial,4,1,4,3,30.0,0,7865.46,1
+P100607,55,M,Internal Medicine,Unity Physicians,Medicare,4,1,0,4,48.2,2,6773.59,0
+P100608,87,M,Internal Medicine,Prime Health,Medicaid,1,0,4,6,40.1,1,8165.99,0
+P100609,79,M,Cardiology,Unity Physicians,Medicare,7,1,2,0,63.6,1,7592.47,0
+P100610,78,F,Family Medicine,Unity Physicians,Medicare,3,2,1,1,44.8,3,5649.37,0
+P100611,51,F,Family Medicine,Unity Physicians,Commercial,4,1,0,1,55.5,1,4367.41,0
+P100612,74,F,Cardiology,North Care,Commercial,4,0,1,4,34.7,2,7782.01,0
+P100613,45,M,Cardiology,Prime Health,Medicare,8,0,5,2,49.6,3,7555.17,1
+P100614,67,M,Internal Medicine,Unity Physicians,Medicaid,2,1,3,3,73.7,1,7477.85,1
+P100615,64,F,Internal Medicine,Unity Physicians,Medicaid,5,2,1,3,47.3,2,7281.69,1
+P100616,35,F,Family Medicine,Prime Health,Medicare,3,0,4,2,40.0,1,5138.69,0
+P100617,37,F,Family Medicine,Metro Clinics,Commercial,1,0,1,2,34.5,2,4402.58,0
+P100618,22,F,Cardiology,Prime Health,Medicare,2,1,2,4,49.7,0,6763.77,1
+P100619,28,M,Cardiology,Prime Health,Medicaid,8,1,1,1,75.4,1,4957.02,0
+P100620,49,F,Family Medicine,Prime Health,Medicaid,2,1,5,2,25.5,2,6374.82,0
+P100621,52,M,Endocrinology,Unity Physicians,Medicaid,6,1,1,0,49.1,4,5410.37,0
+P100622,29,F,Family Medicine,Unity Physicians,Commercial,5,2,1,3,19.2,0,5710.58,0
+P100623,48,M,Family Medicine,Prime Health,Medicaid,3,0,4,2,42.6,2,5511.88,0
+P100624,61,F,Orthopedics,Metro Clinics,Commercial,2,1,2,4,54.7,1,7909.38,0
+P100625,34,M,Endocrinology,North Care,Commercial,3,0,2,2,21.6,0,4503.14,1
+P100626,42,M,Internal Medicine,Metro Clinics,Medicare,2,2,2,2,42.0,2,7226.08,1
+P100627,44,F,Orthopedics,North Care,Commercial,5,2,3,2,55.2,1,8187.58,0
+P100628,54,M,Family Medicine,Prime Health,Commercial,3,0,3,5,52.4,0,7021.96,0
+P100629,44,M,Family Medicine,Prime Health,Commercial,5,1,3,0,56.1,1,4501.71,1
+P100630,71,F,Endocrinology,Prime Health,Commercial,5,0,6,1,32.5,1,6591.43,1
+P100631,41,M,Internal Medicine,Unity Physicians,Commercial,6,0,0,2,55.2,2,4460.15,0
+P100632,49,M,Orthopedics,Metro Clinics,Medicare,2,1,4,1,39.2,1,7479.87,1
+P100633,45,F,Cardiology,Metro Clinics,Commercial,3,0,2,3,62.9,2,6042.49,0
+P100634,31,M,Internal Medicine,Unity Physicians,Medicare,0,0,3,2,8.4,1,4707.76,0
+P100635,67,M,Cardiology,North Care,Medicare,0,0,1,3,44.8,2,6329.9,0
+P100636,34,M,Endocrinology,Metro Clinics,Commercial,3,3,1,3,51.8,2,7663.98,0
+P100637,39,F,Internal Medicine,Prime Health,Medicaid,3,0,3,2,74.3,0,4665.65,1
+P100638,75,M,Internal Medicine,Unity Physicians,Commercial,2,4,3,0,51.6,2,7100.02,1
+P100639,86,M,Orthopedics,Metro Clinics,Medicaid,7,1,3,3,53.4,2,9175.62,1
+P100640,66,M,Cardiology,Unity Physicians,Medicaid,2,1,3,0,56.8,1,5780.35,0
+P100641,83,F,Cardiology,North Care,Medicaid,4,2,2,1,72.6,0,7278.06,1
+P100642,79,M,Family Medicine,Prime Health,Medicare,3,0,1,3,43.1,1,5229.38,0
+P100643,52,F,Internal Medicine,Metro Clinics,Medicare,6,4,2,4,24.7,0,8611.21,0
+P100644,73,F,Cardiology,Metro Clinics,Commercial,3,1,4,7,21.3,2,9839.48,1
+P100645,41,M,Internal Medicine,Unity Physicians,Medicaid,4,2,2,2,62.0,1,6761.98,1
+P100646,51,M,Internal Medicine,Prime Health,Commercial,5,0,2,1,54.0,2,4383.57,0
+P100647,56,F,Internal Medicine,Metro Clinics,Medicare,2,0,0,3,45.4,3,5160.48,0
+P100648,87,F,Endocrinology,Unity Physicians,Medicare,7,0,0,6,39.5,2,7623.03,1
+P100649,79,F,Internal Medicine,Unity Physicians,Medicare,4,3,3,5,53.3,3,10382.13,1
+P100650,53,F,Family Medicine,Metro Clinics,Medicare,5,0,2,0,53.8,1,4924.47,0
+P100651,64,F,Internal Medicine,Metro Clinics,Commercial,5,1,0,2,58.6,2,5532.42,0
+P100652,32,M,Orthopedics,Metro Clinics,Commercial,1,0,1,4,30.0,0,6268.55,0
+P100653,75,M,Endocrinology,Unity Physicians,Medicare,3,0,4,4,18.2,1,7406.72,0
+P100654,57,M,Internal Medicine,North Care,Medicaid,4,2,3,3,33.6,1,7863.16,0
+P100655,56,F,Endocrinology,Prime Health,Commercial,3,0,4,1,25.7,2,5491.08,0
+P100656,73,M,Internal Medicine,North Care,Medicare,4,2,1,3,24.7,2,7796.98,1
+P100657,63,M,Cardiology,Metro Clinics,Medicare,4,0,2,4,78.3,1,7927.72,0
+P100658,23,M,Internal Medicine,Prime Health,Commercial,6,0,4,1,9.2,1,5074.88,0
+P100659,38,F,Family Medicine,North Care,Commercial,3,2,2,5,58.5,2,7320.3,0
+P100660,30,F,Internal Medicine,Unity Physicians,Medicare,4,1,2,4,66.3,1,7054.14,0
+P100661,70,M,Internal Medicine,Unity Physicians,Commercial,2,1,5,1,67.8,1,6859.66,1
+P100662,20,M,Endocrinology,North Care,Medicaid,4,0,1,4,55.0,0,5215.35,0
+P100663,32,M,Orthopedics,Prime Health,Commercial,2,4,1,4,73.8,1,9431.01,1
+P100664,61,M,Orthopedics,Prime Health,Medicare,0,1,2,4,82.1,1,8380.83,0
+P100665,68,M,Family Medicine,Metro Clinics,Commercial,5,1,6,5,44.6,0,9121.91,1
+P100666,54,F,Family Medicine,North Care,Medicare,5,2,0,2,58.1,0,6011.84,1
+P100667,79,F,Family Medicine,Metro Clinics,Commercial,3,0,3,3,73.0,1,6891.88,0
+P100668,84,F,Internal Medicine,North Care,Commercial,4,0,4,0,34.5,1,5583.08,1
+P100669,27,F,Endocrinology,Metro Clinics,Medicare,3,1,0,4,45.6,0,5825.45,1
+P100670,86,F,Cardiology,North Care,Medicare,4,1,1,4,38.7,3,8102.61,0
+P100671,62,M,Orthopedics,North Care,Medicare,8,1,0,5,58.3,1,8546.56,1
+P100672,63,F,Internal Medicine,Prime Health,Commercial,4,1,5,1,15.8,2,6341.48,0
+P100673,24,F,Internal Medicine,Metro Clinics,Commercial,3,0,0,4,75.9,2,5461.42,0
+P100674,62,F,Internal Medicine,Prime Health,Commercial,7,1,2,4,59.6,1,7922.73,0
+P100675,70,F,Orthopedics,Metro Clinics,Commercial,6,1,3,1,60.6,3,8513.34,0
+P100676,59,M,Internal Medicine,Prime Health,Commercial,3,0,1,4,7.5,1,5602.11,0
+P100677,24,M,Family Medicine,Prime Health,Commercial,4,4,4,3,31.3,1,7974.53,1
+P100678,55,F,Internal Medicine,Unity Physicians,Medicare,4,3,0,0,76.8,0,6259.3,0
+P100679,85,F,Family Medicine,North Care,Commercial,3,2,1,3,46.8,0,5990.63,0
+P100680,70,M,Family Medicine,North Care,Commercial,2,0,0,1,19.0,1,3795.26,0
+P100681,27,F,Orthopedics,Prime Health,Medicare,3,2,2,0,54.0,2,5810.86,1
+P100682,87,F,Internal Medicine,Metro Clinics,Medicare,0,1,0,3,62.2,0,6425.26,1
+P100683,87,F,Internal Medicine,North Care,Medicare,2,2,0,2,59.6,3,6750.76,0
+P100684,30,M,Cardiology,Metro Clinics,Commercial,7,1,1,5,47.3,3,8275.96,1
+P100685,75,F,Family Medicine,Unity Physicians,Medicare,4,1,0,3,70.4,0,6738.06,0
+P100686,47,F,Orthopedics,Prime Health,Commercial,5,1,2,4,37.4,2,7889.69,0
+P100687,60,M,Internal Medicine,North Care,Medicare,5,1,1,3,59.7,0,6076.18,0
+P100688,50,F,Orthopedics,Unity Physicians,Medicaid,2,2,1,4,52.4,2,8540.08,1
+P100689,74,F,Cardiology,Prime Health,Medicare,3,0,4,1,47.6,2,7273.33,1
+P100690,89,M,Orthopedics,North Care,Medicaid,1,1,2,3,43.2,0,7892.07,0
+P100691,75,F,Endocrinology,Unity Physicians,Commercial,6,1,0,2,43.8,0,5833.45,0
+P100692,85,F,Orthopedics,Metro Clinics,Commercial,5,1,2,3,50.6,4,8904.83,0
+P100693,86,F,Family Medicine,Prime Health,Commercial,6,1,1,3,44.7,1,6112.53,0
+P100694,24,M,Endocrinology,Prime Health,Commercial,5,1,2,1,63.2,1,5482.09,0
+P100695,36,F,Cardiology,Metro Clinics,Commercial,2,1,0,2,40.4,0,5055.67,0
+P100696,69,F,Internal Medicine,Prime Health,Medicaid,3,3,3,5,78.2,1,10629.38,1
+P100697,60,M,Endocrinology,North Care,Medicare,5,2,2,0,39.5,0,6083.2,1
+P100698,21,F,Cardiology,Metro Clinics,Medicaid,3,1,2,4,66.6,1,6837.71,1
+P100699,24,M,Endocrinology,Unity Physicians,Medicaid,2,1,2,5,67.3,1,7276.35,1
+P100700,55,F,Internal Medicine,Metro Clinics,Medicare,4,1,3,3,53.0,2,7507.19,0
+P100701,62,M,Internal Medicine,Metro Clinics,Medicaid,5,1,0,6,51.4,0,7290.19,1
+P100702,30,F,Family Medicine,Metro Clinics,Commercial,2,2,3,4,36.9,1,6631.09,1
+P100703,30,M,Cardiology,Prime Health,Medicaid,4,0,2,3,40.7,0,5713.61,0
+P100704,27,F,Family Medicine,Unity Physicians,Medicare,1,2,1,1,54.0,0,4691.78,0
+P100705,58,F,Orthopedics,Prime Health,Medicare,4,1,1,3,49.2,2,7959.26,1
+P100706,18,M,Cardiology,Metro Clinics,Medicare,7,2,3,4,71.3,0,8742.43,1
+P100707,59,F,Internal Medicine,Metro Clinics,Medicaid,6,0,2,2,41.8,1,6608.53,0
+P100708,52,M,Cardiology,Unity Physicians,Medicaid,5,1,0,1,42.9,1,5140.1,0
+P100709,51,M,Family Medicine,Prime Health,Commercial,0,2,6,0,20.0,3,6614.14,0
+P100710,66,F,Endocrinology,Metro Clinics,Commercial,1,1,3,3,61.6,4,7303.56,1
+P100711,55,M,Orthopedics,Metro Clinics,Commercial,2,0,5,0,60.0,2,7254.39,0
+P100712,70,F,Internal Medicine,North Care,Medicaid,8,1,1,1,67.6,4,7104.96,0
+P100713,73,F,Cardiology,Metro Clinics,Commercial,4,0,0,0,68.6,0,4881.8,0
+P100714,84,M,Cardiology,Prime Health,Medicare,3,2,3,4,64.2,0,8697.87,1
+P100715,75,M,Internal Medicine,Prime Health,Commercial,5,1,2,4,65.0,1,8180.9,0
+P100716,55,M,Family Medicine,Prime Health,Medicaid,2,0,3,2,61.0,2,5134.35,0
+P100717,53,M,Orthopedics,Metro Clinics,Medicaid,6,1,2,6,63.8,3,10181.05,0
+P100718,34,M,Internal Medicine,Prime Health,Medicare,3,2,3,5,16.8,1,7451.74,0
+P100719,61,M,Endocrinology,Unity Physicians,Commercial,5,1,1,3,30.2,3,6828.39,0
+P100720,28,F,Family Medicine,Prime Health,Medicaid,4,0,3,2,27.3,2,4610.18,0
+P100721,85,M,Orthopedics,Metro Clinics,Commercial,7,2,2,2,72.9,4,9123.51,1
+P100722,78,F,Orthopedics,North Care,Medicare,2,1,6,3,35.9,1,9541.84,0
+P100723,26,M,Orthopedics,Unity Physicians,Medicaid,2,2,3,2,38.8,2,7553.08,0
+P100724,74,M,Internal Medicine,Prime Health,Medicare,4,2,1,3,50.1,1,7301.22,1
+P100725,26,F,Internal Medicine,Metro Clinics,Medicaid,2,0,2,3,27.6,2,5504.08,0
+P100726,69,M,Internal Medicine,Metro Clinics,Commercial,4,1,5,2,56.8,0,8245.18,0
+P100727,24,F,Internal Medicine,Prime Health,Medicare,4,0,1,4,11.7,2,5442.67,0
+P100728,53,F,Family Medicine,Metro Clinics,Medicaid,5,0,4,2,28.8,0,4647.21,0
+P100729,65,M,Orthopedics,Unity Physicians,Medicare,2,1,3,2,53.6,1,6969.89,0
+P100730,70,F,Family Medicine,North Care,Medicaid,5,1,3,1,27.7,0,5459.97,1
+P100731,48,M,Internal Medicine,Metro Clinics,Medicaid,4,0,2,2,73.4,3,6355.39,0
+P100732,84,F,Internal Medicine,Unity Physicians,Commercial,4,1,2,6,50.8,1,8955.48,1
+P100733,73,M,Family Medicine,Metro Clinics,Commercial,6,1,2,1,70.4,2,6233.43,0
+P100734,32,F,Internal Medicine,Prime Health,Medicare,4,1,3,3,56.4,0,6579.27,0
+P100735,66,F,Cardiology,Prime Health,Medicaid,5,1,5,1,49.8,0,7870.44,1
+P100736,70,M,Cardiology,North Care,Medicaid,5,1,2,0,32.1,0,5901.84,0
+P100737,42,F,Orthopedics,North Care,Commercial,2,0,2,3,66.7,0,6238.57,0
+P100738,71,M,Internal Medicine,Unity Physicians,Medicare,8,1,2,1,57.9,2,6701.92,1
+P100739,82,M,Orthopedics,Metro Clinics,Medicare,2,2,2,3,87.5,2,8718.95,1
+P100740,76,M,Family Medicine,Unity Physicians,Commercial,4,2,3,4,64.9,2,8746.01,1
+P100741,72,F,Endocrinology,Unity Physicians,Medicare,6,0,1,3,42.8,0,5866.6,0
+P100742,63,F,Orthopedics,North Care,Medicaid,4,1,2,3,55.2,3,8310.68,0
+P100743,37,M,Orthopedics,North Care,Medicare,4,0,0,1,57.6,1,5056.81,0
+P100744,75,F,Cardiology,Prime Health,Commercial,7,0,2,4,70.9,0,8003.45,0
+P100745,44,F,Internal Medicine,Unity Physicians,Medicare,4,0,1,2,73.8,1,5744.59,0
+P100746,56,F,Cardiology,Prime Health,Commercial,3,0,3,0,47.1,1,5256.83,0
+P100747,40,M,Family Medicine,Metro Clinics,Medicare,3,0,2,4,28.1,2,5682.77,0
+P100748,40,F,Cardiology,Prime Health,Medicaid,2,3,1,4,16.6,1,8571.13,1
+P100749,29,F,Family Medicine,Metro Clinics,Medicare,3,0,2,5,29.5,0,6414.72,1
+P100750,87,F,Internal Medicine,Prime Health,Medicaid,5,1,2,6,39.3,2,9060.52,1
+P100751,28,M,Orthopedics,Prime Health,Medicare,4,1,1,4,77.1,0,7364.37,0
+P100752,24,F,Orthopedics,Prime Health,Commercial,3,1,0,3,77.4,1,6455.79,0
+P100753,85,F,Endocrinology,Metro Clinics,Medicare,2,3,3,4,67.3,3,10217.89,0
+P100754,57,F,Endocrinology,Prime Health,Medicare,5,2,3,1,72.1,2,7269.84,1
+P100755,49,M,Cardiology,Prime Health,Commercial,4,2,3,0,37.3,1,5789.9,1
+P100756,71,F,Cardiology,North Care,Commercial,2,1,5,1,22.7,2,7749.62,1
+P100757,45,F,Internal Medicine,Prime Health,Medicare,5,1,4,5,31.9,3,8918.96,1
+P100758,27,F,Orthopedics,North Care,Commercial,3,1,1,1,13.4,2,5825.46,1
+P100759,70,M,Cardiology,Metro Clinics,Commercial,5,2,1,3,29.9,0,8136.45,1
+P100760,30,M,Internal Medicine,Metro Clinics,Medicare,7,1,0,3,40.9,2,5907.05,0
+P100761,57,M,Endocrinology,Prime Health,Medicaid,1,0,3,3,53.0,1,6406.22,0
+P100762,86,F,Internal Medicine,Metro Clinics,Commercial,3,1,0,0,52.4,1,5209.46,0
+P100763,85,F,Orthopedics,Prime Health,Medicare,5,3,2,3,37.6,0,8955.18,1
+P100764,43,F,Orthopedics,Metro Clinics,Commercial,3,1,1,2,60.2,1,6465.41,0
+P100765,74,F,Cardiology,North Care,Commercial,5,3,2,5,37.9,1,10083.07,1
+P100766,62,M,Family Medicine,Metro Clinics,Commercial,4,0,1,4,50.2,1,6187.17,0
+P100767,52,M,Cardiology,North Care,Commercial,3,2,2,2,30.0,1,6870.56,1
+P100768,28,M,Family Medicine,Prime Health,Commercial,2,4,4,5,69.6,1,9464.34,1
+P100769,45,M,Orthopedics,Prime Health,Commercial,4,1,0,3,50.4,0,6452.41,0
+P100770,64,M,Cardiology,North Care,Medicare,3,1,2,0,62.2,1,6076.25,1
+P100771,89,F,Orthopedics,Metro Clinics,Commercial,5,1,3,2,28.1,2,8121.89,1
+P100772,18,M,Orthopedics,Prime Health,Commercial,4,0,1,5,53.1,1,6530.91,0
+P100773,69,F,Family Medicine,Prime Health,Commercial,3,0,5,1,60.3,1,5344.17,0
+P100774,78,F,Internal Medicine,North Care,Medicaid,5,1,0,2,13.2,2,5687.04,0
+P100775,86,M,Internal Medicine,Unity Physicians,Commercial,8,0,0,0,71.0,1,4847.96,0
+P100776,48,F,Internal Medicine,North Care,Medicare,1,0,2,0,27.5,1,3715.03,0
+P100777,26,M,Cardiology,Prime Health,Medicare,3,0,3,1,53.8,0,4985.32,0
+P100778,37,M,Cardiology,Metro Clinics,Commercial,6,2,1,0,82.2,0,6387.46,0
+P100779,79,M,Cardiology,Metro Clinics,Commercial,4,0,3,1,67.2,6,7485.99,1
+P100780,81,M,Family Medicine,North Care,Medicare,5,0,1,5,23.2,0,6450.36,1
+P100781,63,F,Cardiology,Unity Physicians,Medicaid,5,0,1,2,46.8,1,6033.76,0
+P100782,26,F,Internal Medicine,Unity Physicians,Medicaid,4,0,1,4,72.2,2,6733.37,1
+P100783,26,F,Family Medicine,Metro Clinics,Commercial,1,0,3,4,35.3,1,5071.89,1
+P100784,52,M,Cardiology,North Care,Commercial,8,0,2,0,43.5,4,5509.57,0
+P100785,60,F,Internal Medicine,Prime Health,Commercial,3,0,1,1,43.0,2,4481.46,0
+P100786,20,M,Cardiology,North Care,Commercial,2,1,1,4,60.3,0,7146.67,0
+P100787,67,F,Cardiology,Unity Physicians,Medicaid,0,3,1,1,22.3,1,6614.1,0
+P100788,57,F,Internal Medicine,Unity Physicians,Commercial,6,4,2,4,61.3,1,9404.62,1
+P100789,18,M,Cardiology,North Care,Commercial,5,2,1,5,38.8,0,7827.28,1
+P100790,24,M,Family Medicine,North Care,Commercial,4,0,3,0,49.8,1,3731.43,0
+P100791,50,F,Cardiology,North Care,Medicaid,1,1,4,2,46.0,0,7440.55,0
+P100792,70,F,Internal Medicine,North Care,Medicare,1,1,1,2,60.8,0,5607.73,0
+P100793,77,F,Endocrinology,Unity Physicians,Commercial,4,1,1,1,49.6,1,5456.22,0
+P100794,49,M,Family Medicine,North Care,Commercial,3,2,3,1,75.9,1,5948.86,0
+P100795,39,F,Internal Medicine,Metro Clinics,Commercial,5,0,0,1,67.8,0,3877.89,0
+P100796,87,F,Orthopedics,Unity Physicians,Commercial,7,0,4,2,35.7,3,9249.86,0
+P100797,51,F,Endocrinology,North Care,Medicaid,2,0,2,3,74.6,0,6156.17,0
+P100798,40,M,Family Medicine,Metro Clinics,Medicare,1,0,2,4,55.7,1,5837.71,0
+P100799,49,M,Internal Medicine,Unity Physicians,Medicare,2,1,0,2,53.1,1,5159.08,0
+P100800,18,M,Cardiology,Metro Clinics,Medicare,2,0,2,4,65.3,1,6562.55,0
+P100801,39,M,Internal Medicine,Unity Physicians,Medicare,5,1,3,1,31.3,1,5892.2,1
+P100802,55,F,Family Medicine,Unity Physicians,Medicare,2,0,1,0,25.2,0,3077.47,0
+P100803,84,M,Orthopedics,Prime Health,Commercial,2,1,2,2,50.4,1,7656.46,0
+P100804,71,M,Orthopedics,Unity Physicians,Medicare,3,2,2,3,39.1,2,8653.65,0
+P100805,74,F,Cardiology,Metro Clinics,Medicare,4,2,1,4,87.3,1,8838.68,1
+P100806,57,F,Orthopedics,Metro Clinics,Commercial,4,1,1,5,36.2,1,8480.14,0
+P100807,25,M,Endocrinology,Unity Physicians,Commercial,3,2,2,3,50.7,2,7091.82,0
+P100808,46,F,Endocrinology,Metro Clinics,Medicaid,4,1,2,4,53.5,1,8103.11,0
+P100809,89,M,Orthopedics,Metro Clinics,Medicaid,2,2,1,5,72.2,1,10258.64,1
+P100810,21,M,Internal Medicine,Unity Physicians,Commercial,2,0,1,1,32.1,2,3423.49,0
+P100811,81,M,Internal Medicine,Metro Clinics,Commercial,6,1,4,2,21.0,2,6922.18,0
+P100812,67,M,Orthopedics,North Care,Medicare,5,0,2,7,75.1,1,9667.91,0
+P100813,38,F,Cardiology,Metro Clinics,Medicare,10,0,3,4,51.4,0,7207.51,0
+P100814,74,F,Endocrinology,Metro Clinics,Medicare,6,1,0,3,64.6,0,6413.88,0
+P100815,78,F,Orthopedics,Prime Health,Medicaid,2,2,0,4,65.4,2,8400.97,1
+P100816,21,F,Orthopedics,Metro Clinics,Medicaid,4,1,2,0,68.5,1,5549.19,0
+P100817,25,M,Internal Medicine,Metro Clinics,Commercial,6,0,2,1,43.2,0,4192.35,0
+P100818,65,M,Family Medicine,North Care,Commercial,4,1,1,0,38.3,1,4288.47,0
+P100819,89,M,Cardiology,Metro Clinics,Commercial,0,2,2,3,14.1,0,7598.45,1
+P100820,19,M,Orthopedics,Unity Physicians,Medicaid,4,2,2,2,32.1,0,6486.28,0
+P100821,65,F,Family Medicine,North Care,Medicare,4,2,3,2,51.1,1,7429.16,1
+P100822,27,M,Family Medicine,North Care,Medicaid,1,1,1,2,37.4,1,4526.0,0
+P100823,64,M,Orthopedics,Unity Physicians,Medicare,3,0,2,0,29.5,1,4978.21,0
+P100824,62,M,Family Medicine,Unity Physicians,Medicare,3,0,3,4,50.9,0,5982.35,1
+P100825,24,M,Family Medicine,Metro Clinics,Commercial,4,3,1,0,74.2,1,4735.51,1
+P100826,67,M,Family Medicine,Unity Physicians,Commercial,4,1,2,1,49.0,2,4867.81,1
+P100827,82,M,Family Medicine,Prime Health,Medicaid,6,0,3,0,29.6,0,4930.18,0
+P100828,80,F,Endocrinology,Prime Health,Medicare,3,1,0,1,72.9,1,5971.31,0
+P100829,20,F,Orthopedics,Unity Physicians,Medicaid,9,2,3,3,36.1,2,8379.5,1
+P100830,35,M,Cardiology,Prime Health,Commercial,5,4,2,5,76.6,0,10955.67,1
+P100831,35,M,Internal Medicine,Unity Physicians,Medicare,7,0,3,0,45.3,0,4690.31,0
+P100832,50,F,Internal Medicine,North Care,Medicare,2,0,2,1,51.9,0,4594.1,1
+P100833,28,M,Cardiology,Metro Clinics,Commercial,5,1,5,0,78.1,0,6935.98,0
+P100834,79,F,Endocrinology,North Care,Medicare,5,1,3,1,25.7,0,6417.78,1
+P100835,73,F,Family Medicine,North Care,Medicaid,2,1,4,2,31.1,1,6408.67,1
+P100836,76,M,Cardiology,Metro Clinics,Medicare,6,1,1,4,44.1,0,7721.18,0
+P100837,32,M,Family Medicine,Prime Health,Medicare,4,0,4,0,47.5,0,3983.12,0
+P100838,19,M,Internal Medicine,Unity Physicians,Medicare,3,1,1,3,97.6,1,5530.01,0
+P100839,83,F,Endocrinology,Prime Health,Medicare,4,0,7,1,34.0,0,6751.71,1
+P100840,38,F,Cardiology,Metro Clinics,Medicaid,4,2,3,0,26.5,1,6882.06,1
+P100841,65,F,Cardiology,North Care,Medicare,2,1,4,2,33.2,0,6837.42,0
+P100842,83,M,Cardiology,Prime Health,Commercial,4,0,1,3,54.2,0,5894.14,0
+P100843,20,M,Family Medicine,North Care,Medicare,1,1,3,2,58.9,3,5938.39,0
+P100844,18,M,Endocrinology,Unity Physicians,Medicaid,9,1,0,0,37.3,1,4141.05,0
+P100845,18,F,Family Medicine,Unity Physicians,Medicaid,3,2,2,2,50.4,1,5740.75,0
+P100846,29,F,Cardiology,Prime Health,Medicare,3,2,0,1,85.0,1,5958.99,1
+P100847,21,F,Family Medicine,Metro Clinics,Commercial,7,1,1,3,50.6,0,5709.5,0
+P100848,77,F,Family Medicine,Metro Clinics,Medicaid,0,0,4,4,55.8,0,7387.47,0
+P100849,61,M,Endocrinology,Metro Clinics,Commercial,5,1,3,4,84.0,1,8147.42,1
+P100850,88,F,Internal Medicine,Metro Clinics,Commercial,2,2,2,2,37.4,2,7545.95,1
+P100851,75,M,Endocrinology,Metro Clinics,Commercial,2,0,3,4,36.3,2,7673.0,0
+P100852,87,F,Family Medicine,Prime Health,Medicare,4,0,4,0,41.5,2,5032.89,0
+P100853,35,M,Family Medicine,Metro Clinics,Commercial,3,0,1,6,40.5,3,7149.83,0
+P100854,38,F,Internal Medicine,Unity Physicians,Commercial,3,0,3,0,17.2,1,4406.47,0
+P100855,79,F,Cardiology,North Care,Medicare,4,4,1,0,52.5,2,7515.2,1
+P100856,35,F,Cardiology,North Care,Medicare,0,0,1,5,53.9,3,7624.79,0
+P100857,22,M,Orthopedics,Prime Health,Commercial,5,1,1,1,46.7,0,5060.57,0
+P100858,66,F,Family Medicine,Unity Physicians,Commercial,4,0,1,3,54.5,2,5277.02,0
+P100859,75,F,Family Medicine,North Care,Medicare,5,0,2,0,54.6,0,4488.67,0
+P100860,87,F,Family Medicine,Unity Physicians,Commercial,3,1,3,7,26.3,1,9418.18,0
+P100861,84,F,Cardiology,Unity Physicians,Commercial,4,1,0,6,55.2,2,8993.87,1
+P100862,26,F,Internal Medicine,Unity Physicians,Medicaid,4,1,0,5,60.1,2,6567.25,0
+P100863,73,F,Family Medicine,Metro Clinics,Medicare,3,2,3,2,21.3,1,6535.55,1
+P100864,78,M,Cardiology,Prime Health,Commercial,2,4,6,4,76.3,3,12208.21,0
+P100865,68,M,Orthopedics,North Care,Medicare,4,0,5,2,27.8,2,8074.09,1
+P100866,77,F,Cardiology,Metro Clinics,Medicare,5,1,3,4,29.5,0,8167.65,1
+P100867,78,M,Family Medicine,Unity Physicians,Medicare,6,2,2,2,53.6,0,6586.46,0
+P100868,50,F,Internal Medicine,Unity Physicians,Medicare,1,0,2,5,59.6,3,6604.3,1
+P100869,20,F,Orthopedics,Unity Physicians,Medicare,7,2,1,1,64.0,1,6510.31,0
+P100870,50,F,Orthopedics,Prime Health,Commercial,3,1,2,2,60.1,2,7223.85,1
+P100871,32,M,Internal Medicine,North Care,Commercial,4,1,1,1,40.6,0,4101.04,0
+P100872,26,M,Family Medicine,Unity Physicians,Commercial,4,1,0,3,52.0,0,4104.11,0
+P100873,26,M,Orthopedics,Metro Clinics,Medicare,1,0,1,2,44.3,1,5621.58,0
+P100874,68,M,Family Medicine,North Care,Medicare,4,2,3,3,53.1,0,7011.03,1
+P100875,54,F,Cardiology,Prime Health,Medicaid,2,0,3,1,51.2,3,5512.67,1
+P100876,56,F,Endocrinology,Metro Clinics,Commercial,3,2,0,4,40.9,0,7596.61,1
+P100877,71,M,Internal Medicine,Prime Health,Medicare,9,0,6,5,43.8,0,9483.11,1
+P100878,57,M,Internal Medicine,North Care,Medicare,5,1,0,2,16.7,2,5706.59,0
+P100879,63,M,Orthopedics,Metro Clinics,Commercial,1,2,0,6,64.9,3,9884.88,1
+P100880,24,F,Orthopedics,North Care,Medicaid,7,1,3,4,55.4,1,8951.35,0
+P100881,79,M,Cardiology,North Care,Commercial,4,1,2,6,8.5,0,9097.36,1
+P100882,50,M,Internal Medicine,Prime Health,Medicare,3,0,1,2,64.3,2,5103.82,0
+P100883,29,F,Internal Medicine,Prime Health,Medicaid,5,0,3,0,49.0,2,4093.98,0
+P100884,76,M,Orthopedics,Prime Health,Medicare,3,0,1,1,33.1,2,5271.94,0
+P100885,70,M,Orthopedics,Metro Clinics,Medicare,3,1,1,1,31.5,1,6142.12,0
+P100886,21,M,Orthopedics,Unity Physicians,Commercial,4,2,1,1,37.6,1,5739.2,0
+P100887,31,F,Cardiology,Prime Health,Medicare,3,0,3,0,33.2,0,4147.33,0
+P100888,19,M,Cardiology,Unity Physicians,Commercial,3,1,4,4,35.7,1,7659.48,1
+P100889,37,M,Family Medicine,Unity Physicians,Medicare,2,0,2,0,80.6,1,4292.35,0
+P100890,25,M,Cardiology,Unity Physicians,Medicare,6,0,3,4,56.7,2,6826.17,0
+P100891,69,F,Cardiology,Prime Health,Commercial,5,0,3,6,86.6,1,9443.09,1
+P100892,55,F,Internal Medicine,Unity Physicians,Medicare,4,1,1,1,54.1,3,5108.63,0
+P100893,88,F,Endocrinology,Prime Health,Commercial,2,0,3,3,60.4,2,6976.26,1
+P100894,71,F,Family Medicine,Prime Health,Medicare,2,1,5,2,34.1,1,7099.14,1
+P100895,62,M,Endocrinology,North Care,Commercial,7,1,2,4,47.0,3,7710.67,1
+P100896,54,F,Cardiology,North Care,Medicare,6,2,3,0,48.5,1,6788.65,0
+P100897,21,F,Endocrinology,Metro Clinics,Commercial,4,2,7,2,61.2,1,8448.81,1
+P100898,23,M,Family Medicine,Metro Clinics,Commercial,0,2,4,4,49.1,1,7563.67,0
+P100899,62,M,Internal Medicine,Prime Health,Medicare,1,0,2,2,56.3,0,5022.44,0
+P100900,18,M,Family Medicine,Prime Health,Commercial,5,0,1,0,55.7,4,3966.71,0
+P100901,21,M,Endocrinology,Metro Clinics,Medicare,5,2,1,5,44.5,2,7633.95,0
+P100902,33,M,Cardiology,Unity Physicians,Medicaid,2,1,0,0,42.7,0,4280.14,1
+P100903,81,F,Orthopedics,North Care,Commercial,5,3,2,2,38.0,5,9548.03,1
+P100904,51,M,Family Medicine,Unity Physicians,Commercial,6,0,0,3,69.5,0,5238.36,0
+P100905,69,M,Family Medicine,Metro Clinics,Medicare,3,0,1,3,44.6,2,6208.2,0
+P100906,47,F,Orthopedics,North Care,Medicaid,2,2,3,7,55.9,1,10635.76,1
+P100907,30,F,Endocrinology,Metro Clinics,Commercial,7,0,0,4,47.2,1,5689.99,0
+P100908,44,F,Family Medicine,Metro Clinics,Commercial,8,0,2,2,69.1,0,5028.39,1
+P100909,24,M,Internal Medicine,North Care,Medicaid,5,1,1,3,14.2,1,5208.02,0
+P100910,73,F,Family Medicine,Metro Clinics,Medicare,4,0,1,3,55.5,5,5890.28,1
+P100911,31,F,Orthopedics,Unity Physicians,Medicaid,4,1,2,2,27.4,0,6299.34,1
+P100912,45,M,Orthopedics,North Care,Commercial,2,1,1,3,57.0,0,6593.21,0
+P100913,88,F,Endocrinology,Metro Clinics,Commercial,1,0,3,2,47.4,1,5944.15,1
+P100914,60,F,Endocrinology,Metro Clinics,Medicare,7,2,4,3,23.4,0,6894.6,0
+P100915,51,M,Endocrinology,Unity Physicians,Commercial,5,2,3,1,56.1,1,7445.18,0
+P100916,57,F,Endocrinology,Metro Clinics,Medicare,2,2,3,0,54.0,2,6971.52,0
+P100917,74,M,Internal Medicine,Metro Clinics,Commercial,6,2,4,4,45.8,0,9301.1,0
+P100918,36,M,Internal Medicine,Prime Health,Medicare,7,1,2,1,48.1,1,5175.65,0
+P100919,63,F,Family Medicine,North Care,Medicaid,5,2,3,3,52.9,2,7223.4,1
+P100920,80,M,Family Medicine,Metro Clinics,Medicaid,6,1,0,1,71.2,2,4778.6,0
+P100921,59,F,Family Medicine,Metro Clinics,Commercial,4,2,2,1,44.3,0,5919.26,0
+P100922,50,F,Orthopedics,Prime Health,Commercial,4,1,4,0,68.2,1,7464.52,0
+P100923,28,M,Orthopedics,Unity Physicians,Medicaid,3,2,2,4,49.3,1,8452.03,0
+P100924,35,M,Orthopedics,Unity Physicians,Medicare,5,1,4,4,73.3,0,9222.73,0
+P100925,86,F,Orthopedics,Prime Health,Medicare,5,2,1,2,45.8,2,8425.54,1
+P100926,56,M,Endocrinology,Unity Physicians,Medicaid,3,1,1,1,38.0,3,5135.65,0
+P100927,39,M,Family Medicine,Unity Physicians,Commercial,4,0,1,0,30.2,1,3368.19,0
+P100928,48,F,Internal Medicine,Metro Clinics,Commercial,6,1,1,4,49.4,1,7315.03,0
+P100929,59,F,Orthopedics,Prime Health,Medicaid,4,3,2,1,35.7,0,7364.21,1
+P100930,56,M,Internal Medicine,North Care,Medicare,1,2,1,0,75.3,2,5924.44,0
+P100931,68,F,Endocrinology,Prime Health,Medicare,6,0,0,2,34.3,0,4816.56,1
+P100932,36,M,Cardiology,North Care,Medicaid,6,0,4,2,37.6,0,6254.84,0
+P100933,64,F,Family Medicine,North Care,Commercial,3,0,1,0,60.5,1,3844.24,0
+P100934,49,M,Internal Medicine,Unity Physicians,Medicaid,2,1,0,0,71.3,1,4421.49,0
+P100935,85,F,Endocrinology,Metro Clinics,Commercial,4,2,0,3,63.2,2,7973.87,0
+P100936,29,M,Orthopedics,North Care,Medicaid,4,1,3,1,69.1,3,6741.48,1
+P100937,28,M,Cardiology,Prime Health,Commercial,3,1,0,3,48.6,1,6193.44,1
+P100938,51,M,Cardiology,North Care,Commercial,4,0,4,3,48.8,3,7149.61,1
+P100939,54,M,Orthopedics,Prime Health,Medicare,4,0,2,4,86.2,0,7754.9,0
+P100940,67,F,Internal Medicine,Unity Physicians,Medicaid,2,1,2,1,80.4,2,6135.97,0
+P100941,47,F,Endocrinology,Metro Clinics,Medicare,6,2,4,3,62.9,2,9018.82,1
+P100942,83,F,Orthopedics,Metro Clinics,Medicare,3,0,1,3,69.9,1,7296.51,0
+P100943,52,F,Endocrinology,Metro Clinics,Medicaid,6,0,1,1,65.5,2,5007.26,0
+P100944,27,M,Cardiology,Prime Health,Medicare,0,2,3,4,28.3,0,8235.97,1
+P100945,26,F,Endocrinology,Metro Clinics,Medicaid,4,1,3,0,49.3,0,4688.0,0
+P100946,88,F,Orthopedics,Prime Health,Commercial,4,1,1,1,76.9,1,6968.34,0
+P100947,27,M,Internal Medicine,North Care,Commercial,3,0,2,0,63.0,0,3021.4,0
+P100948,86,M,Endocrinology,Metro Clinics,Commercial,6,0,2,1,48.9,2,5818.05,0
+P100949,38,M,Internal Medicine,Metro Clinics,Medicaid,2,2,1,2,77.2,4,6434.53,1
+P100950,24,M,Orthopedics,North Care,Commercial,2,0,2,4,56.6,2,6970.91,0
+P100951,39,F,Internal Medicine,North Care,Commercial,4,1,0,2,63.6,2,5541.18,0
+P100952,62,F,Internal Medicine,Metro Clinics,Commercial,3,1,2,1,56.7,2,5462.36,0
+P100953,48,M,Cardiology,Prime Health,Commercial,2,0,2,0,59.7,1,4451.21,0
+P100954,74,M,Orthopedics,Metro Clinics,Medicare,3,1,5,0,61.0,0,6794.22,0
+P100955,61,M,Family Medicine,Metro Clinics,Commercial,5,1,4,3,73.4,1,7254.87,1
+P100956,46,M,Internal Medicine,Unity Physicians,Medicaid,4,1,1,4,75.7,1,6658.61,1
+P100957,63,M,Cardiology,North Care,Medicaid,4,0,2,2,41.9,2,7134.48,0
+P100958,87,F,Orthopedics,Unity Physicians,Medicare,5,3,3,4,56.4,0,11234.42,1
+P100959,47,M,Cardiology,North Care,Commercial,4,0,3,1,72.9,0,6407.54,0
+P100960,29,M,Family Medicine,Unity Physicians,Medicaid,9,0,4,2,47.6,0,5005.29,0
+P100961,47,F,Family Medicine,Unity Physicians,Medicare,2,1,2,2,26.4,2,5151.85,0
+P100962,78,F,Endocrinology,Prime Health,Commercial,7,0,2,5,33.6,2,7385.92,1
+P100963,33,F,Endocrinology,Prime Health,Commercial,2,1,2,3,34.9,1,6799.93,0
+P100964,86,M,Orthopedics,Metro Clinics,Commercial,6,1,2,0,41.8,1,7042.03,0
+P100965,60,M,Cardiology,Prime Health,Medicare,4,2,4,4,36.6,0,8678.17,1
+P100966,61,M,Internal Medicine,Metro Clinics,Commercial,4,1,2,6,68.5,0,8687.79,1
+P100967,40,F,Cardiology,Metro Clinics,Medicaid,2,0,2,2,45.0,0,4806.98,0
+P100968,84,F,Internal Medicine,Metro Clinics,Medicare,4,4,0,1,72.7,1,7699.81,1
+P100969,20,F,Family Medicine,Metro Clinics,Commercial,0,1,0,4,29.7,2,4866.17,0
+P100970,39,M,Family Medicine,Unity Physicians,Commercial,5,0,3,6,43.6,1,7571.06,0
+P100971,48,M,Orthopedics,Metro Clinics,Medicare,5,1,5,4,51.9,1,9791.94,1
+P100972,52,F,Orthopedics,Unity Physicians,Commercial,1,0,4,0,64.6,0,5829.33,1
+P100973,52,M,Internal Medicine,North Care,Commercial,5,1,4,4,70.6,0,8063.6,1
+P100974,28,M,Endocrinology,North Care,Medicare,3,2,3,3,40.3,1,5913.5,1
+P100975,34,M,Endocrinology,Unity Physicians,Commercial,3,0,0,1,67.9,0,4471.65,0
+P100976,24,F,Orthopedics,Unity Physicians,Commercial,2,3,2,5,19.7,0,8695.36,0
+P100977,59,M,Cardiology,Metro Clinics,Medicare,4,0,4,3,65.7,1,7681.26,0
+P100978,43,F,Family Medicine,Unity Physicians,Medicare,2,1,1,5,25.9,0,6998.44,0
+P100979,58,F,Internal Medicine,North Care,Commercial,2,4,1,0,58.0,0,6122.38,0
+P100980,60,M,Internal Medicine,Metro Clinics,Medicare,3,2,0,3,70.3,2,7072.11,0
+P100981,68,M,Family Medicine,Prime Health,Medicare,2,3,3,1,66.0,1,7344.74,1
+P100982,57,M,Internal Medicine,Metro Clinics,Commercial,4,0,4,3,20.5,2,7058.98,0
+P100983,64,M,Cardiology,North Care,Medicaid,3,1,1,5,41.9,1,8015.29,1
+P100984,60,M,Endocrinology,North Care,Medicare,7,1,6,0,62.9,2,7835.03,1
+P100985,64,F,Cardiology,North Care,Medicaid,3,0,2,0,62.4,1,5024.54,1
+P100986,62,M,Internal Medicine,Metro Clinics,Commercial,5,0,1,4,55.0,1,6683.41,1
+P100987,40,F,Family Medicine,North Care,Commercial,1,1,3,2,10.4,1,5200.38,1
+P100988,35,M,Family Medicine,Unity Physicians,Medicare,2,2,2,4,71.6,2,7312.76,1
+P100989,74,M,Family Medicine,Unity Physicians,Medicaid,2,1,2,1,74.8,1,5709.0,0
+P100990,42,F,Orthopedics,Metro Clinics,Medicare,1,1,1,2,52.9,0,5810.97,0
+P100991,57,F,Internal Medicine,Unity Physicians,Medicare,2,0,4,4,54.1,0,6955.74,0
+P100992,32,M,Cardiology,North Care,Medicare,4,1,3,3,59.1,1,6880.45,1
+P100993,49,F,Cardiology,North Care,Commercial,3,0,1,0,76.3,1,4530.98,0
+P100994,56,M,Family Medicine,North Care,Medicare,2,1,1,7,54.5,3,8707.27,1
+P100995,63,F,Internal Medicine,Unity Physicians,Medicare,9,0,1,3,46.6,1,6361.37,0
+P100996,55,F,Orthopedics,Prime Health,Commercial,2,1,0,0,56.9,1,5335.97,0
+P100997,43,M,Family Medicine,North Care,Commercial,2,3,2,3,49.8,0,6422.05,0
+P100998,87,F,Family Medicine,North Care,Commercial,8,1,3,3,50.0,1,7664.02,1
+P100999,54,M,Orthopedics,North Care,Commercial,5,2,5,4,18.2,1,9775.29,1
+P101000,76,F,Endocrinology,Prime Health,Commercial,5,2,5,4,59.4,1,10005.77,1
+P101001,71,M,Endocrinology,Metro Clinics,Commercial,2,2,0,2,71.1,0,6964.49,1
+P101002,58,F,Family Medicine,Metro Clinics,Medicare,4,0,1,0,68.4,3,3921.23,0
+P101003,81,F,Internal Medicine,Prime Health,Medicare,4,2,2,3,67.1,1,7966.96,1
+P101004,27,M,Family Medicine,Prime Health,Commercial,2,2,1,0,49.0,3,4881.25,0
+P101005,84,F,Cardiology,Metro Clinics,Medicare,5,0,2,4,52.6,0,7411.83,1
+P101006,79,F,Family Medicine,Metro Clinics,Commercial,2,2,4,1,71.4,3,7443.76,1
+P101007,54,M,Orthopedics,Prime Health,Medicare,3,1,2,3,65.6,2,7160.56,0
+P101008,70,F,Family Medicine,Prime Health,Medicaid,3,3,3,1,76.8,0,7118.38,0
+P101009,55,F,Cardiology,North Care,Medicare,3,0,4,1,37.9,3,6886.81,0
+P101010,37,F,Cardiology,North Care,Medicare,4,3,2,1,37.8,0,7123.77,0
+P101011,75,M,Orthopedics,Metro Clinics,Medicare,3,1,4,4,44.0,0,9427.77,1
+P101012,35,F,Internal Medicine,North Care,Commercial,5,3,2,1,33.0,0,6768.53,1
+P101013,40,M,Family Medicine,North Care,Commercial,3,1,4,4,26.2,4,7904.1,1
+P101014,55,F,Endocrinology,Prime Health,Commercial,5,1,2,1,58.4,2,5931.93,0
+P101015,78,M,Internal Medicine,Prime Health,Medicare,2,2,5,2,57.2,1,8707.31,1
+P101016,45,M,Endocrinology,North Care,Medicaid,5,0,0,2,54.4,0,5511.85,0
+P101017,53,F,Cardiology,Unity Physicians,Medicare,5,0,2,3,56.4,1,6740.27,0
+P101018,20,F,Endocrinology,Unity Physicians,Medicare,2,2,1,1,23.7,1,4386.53,0
+P101019,26,F,Cardiology,Unity Physicians,Medicare,2,0,1,4,41.4,1,5746.82,0
+P101020,22,F,Internal Medicine,Metro Clinics,Medicare,4,0,1,2,44.7,3,4939.73,1
+P101021,23,M,Internal Medicine,Metro Clinics,Medicare,1,2,4,3,50.9,0,6520.12,0
+P101022,80,F,Orthopedics,Prime Health,Medicaid,3,1,0,2,23.7,1,6149.57,1
+P101023,78,M,Family Medicine,Metro Clinics,Medicare,2,0,2,3,33.3,1,5421.69,0
+P101024,77,F,Orthopedics,Unity Physicians,Medicare,4,0,2,2,42.1,2,6975.14,1
+P101025,22,F,Family Medicine,North Care,Commercial,3,1,3,1,69.0,2,5922.6,0
+P101026,23,F,Orthopedics,Prime Health,Medicare,8,0,1,3,54.7,2,6915.53,1
+P101027,38,M,Family Medicine,North Care,Commercial,6,2,3,1,68.4,3,6169.25,1
+P101028,58,M,Family Medicine,Metro Clinics,Commercial,3,1,2,5,47.8,1,8804.64,1
+P101029,42,M,Family Medicine,Unity Physicians,Medicare,7,0,1,2,50.0,1,4619.39,0
+P101030,53,F,Internal Medicine,Metro Clinics,Medicaid,6,2,1,0,59.0,4,5449.83,1
+P101031,30,F,Orthopedics,North Care,Medicare,4,1,3,1,46.8,0,5936.25,0
+P101032,70,M,Orthopedics,Unity Physicians,Commercial,6,1,1,1,38.8,1,6142.62,0
+P101033,40,M,Cardiology,Unity Physicians,Commercial,5,2,4,4,23.2,0,8129.21,0
+P101034,22,M,Orthopedics,Unity Physicians,Commercial,9,2,1,4,39.2,2,8681.59,1
+P101035,71,M,Cardiology,Prime Health,Commercial,7,0,2,2,65.1,0,5582.43,1
+P101036,83,M,Endocrinology,North Care,Commercial,6,1,3,3,72.7,1,8549.3,1
+P101037,19,F,Orthopedics,Metro Clinics,Commercial,4,0,3,2,36.1,2,6520.96,0
+P101038,49,M,Internal Medicine,Prime Health,Commercial,5,1,0,4,18.8,1,5935.01,0
+P101039,77,F,Cardiology,Metro Clinics,Commercial,3,1,1,3,66.7,1,7812.69,0
+P101040,68,M,Endocrinology,Prime Health,Commercial,7,2,2,4,51.2,2,8311.3,0
+P101041,79,F,Family Medicine,Prime Health,Medicaid,3,2,1,2,25.8,1,5704.67,0
+P101042,47,M,Family Medicine,Prime Health,Medicaid,3,1,1,1,0.0,0,3965.82,0
+P101043,44,F,Endocrinology,North Care,Medicaid,5,0,2,3,32.7,1,5720.58,0
+P101044,69,M,Internal Medicine,Unity Physicians,Commercial,1,1,1,5,41.7,1,7072.36,1
+P101045,29,M,Cardiology,Metro Clinics,Commercial,4,3,0,4,29.3,2,7908.19,1
+P101046,35,F,Orthopedics,Prime Health,Medicare,2,4,1,5,62.5,2,10837.51,1
+P101047,61,F,Endocrinology,North Care,Medicare,5,0,3,3,35.4,2,7194.8,0
+P101048,66,F,Family Medicine,North Care,Medicare,5,0,1,1,50.2,0,4340.85,0
+P101049,26,F,Internal Medicine,North Care,Medicaid,2,2,1,1,92.7,1,5608.23,0
+P101050,54,M,Orthopedics,Prime Health,Medicare,3,1,0,5,52.1,0,8025.77,1
+P101051,44,M,Internal Medicine,Prime Health,Medicaid,3,2,0,0,47.9,0,4191.82,0
+P101052,54,F,Cardiology,Unity Physicians,Medicare,5,0,0,5,48.3,1,7479.18,0
+P101053,87,F,Internal Medicine,Prime Health,Commercial,5,2,1,1,62.0,1,7130.17,1
+P101054,23,M,Endocrinology,Prime Health,Commercial,5,1,2,6,59.8,1,8874.24,0
+P101055,89,M,Internal Medicine,North Care,Medicare,6,0,2,2,31.9,0,5563.93,0
+P101056,50,M,Internal Medicine,Unity Physicians,Commercial,5,1,2,4,42.6,1,6810.68,0
+P101057,73,M,Family Medicine,Prime Health,Commercial,8,2,0,7,38.0,3,9440.53,0
+P101058,48,M,Family Medicine,Unity Physicians,Medicare,1,1,4,2,44.9,1,5863.3,1
+P101059,40,M,Cardiology,North Care,Medicare,5,2,3,2,82.9,1,8464.53,1
+P101060,73,F,Family Medicine,Unity Physicians,Medicaid,6,1,1,1,61.1,2,6064.28,0
+P101061,67,F,Internal Medicine,Metro Clinics,Commercial,6,3,1,0,48.6,3,7470.32,1
+P101062,28,F,Internal Medicine,Unity Physicians,Medicaid,5,1,2,2,72.4,1,6066.16,1
+P101063,68,F,Cardiology,Prime Health,Commercial,3,0,0,1,53.4,0,5136.95,0
+P101064,72,M,Orthopedics,Unity Physicians,Medicaid,3,1,0,0,20.5,3,5285.22,0
+P101065,45,M,Endocrinology,Metro Clinics,Commercial,3,0,3,2,80.0,2,6286.89,1
+P101066,84,M,Cardiology,Unity Physicians,Medicare,4,0,1,3,47.2,2,6867.03,0
+P101067,64,F,Internal Medicine,Unity Physicians,Medicaid,3,2,3,1,9.4,1,6242.09,0
+P101068,42,M,Cardiology,Metro Clinics,Commercial,4,0,3,2,21.2,1,6599.97,0
+P101069,18,M,Family Medicine,Prime Health,Medicaid,2,1,4,5,70.3,3,7260.77,1
+P101070,66,M,Endocrinology,North Care,Medicare,3,3,1,0,21.5,2,6114.01,1
+P101071,33,F,Cardiology,Metro Clinics,Commercial,2,2,0,6,74.3,1,8647.11,0
+P101072,72,M,Orthopedics,Prime Health,Medicare,6,1,1,1,51.5,0,6841.32,1
+P101073,55,M,Internal Medicine,Prime Health,Commercial,2,2,1,3,62.9,1,6575.93,1
+P101074,51,M,Internal Medicine,Unity Physicians,Medicare,5,1,4,5,45.4,2,8583.21,1
+P101075,29,F,Cardiology,North Care,Commercial,3,1,2,5,59.4,5,8376.49,1
+P101076,69,M,Cardiology,Prime Health,Medicare,4,0,5,3,55.7,1,7179.64,1
+P101077,29,F,Orthopedics,Unity Physicians,Medicare,8,1,1,1,49.3,1,6588.59,0
+P101078,48,F,Family Medicine,Unity Physicians,Commercial,9,5,4,1,30.8,1,8185.63,1
+P101079,78,F,Endocrinology,North Care,Commercial,3,1,1,1,56.5,1,5100.71,0
+P101080,84,F,Internal Medicine,Metro Clinics,Medicare,0,1,0,6,17.3,2,7918.65,0
+P101081,89,M,Internal Medicine,Prime Health,Commercial,8,2,5,2,66.8,1,9049.66,1
+P101082,86,F,Internal Medicine,Metro Clinics,Medicare,2,1,3,3,53.5,1,7399.89,0
+P101083,58,F,Family Medicine,Metro Clinics,Medicaid,1,1,2,0,58.4,1,4342.31,1
+P101084,32,F,Cardiology,Unity Physicians,Commercial,2,0,2,0,2.9,2,4400.55,0
+P101085,78,F,Cardiology,Metro Clinics,Medicare,3,1,2,2,29.7,0,6469.67,0
+P101086,75,M,Orthopedics,North Care,Medicaid,1,3,5,2,40.9,0,9768.83,1
+P101087,89,M,Family Medicine,Prime Health,Medicaid,3,0,2,2,62.1,0,5020.73,0
+P101088,64,M,Cardiology,North Care,Commercial,4,0,1,0,33.0,2,4840.02,1
+P101089,28,M,Endocrinology,Prime Health,Medicaid,3,1,2,2,95.9,2,6765.88,1
+P101090,54,M,Internal Medicine,Unity Physicians,Commercial,1,0,2,5,45.3,2,7497.64,0
+P101091,50,M,Endocrinology,Unity Physicians,Medicare,6,3,4,1,31.7,5,7770.75,1
+P101092,78,F,Orthopedics,North Care,Commercial,4,1,2,4,46.6,0,8364.52,0
+P101093,46,F,Cardiology,North Care,Commercial,3,1,4,0,32.9,1,6612.15,0
+P101094,41,M,Orthopedics,Metro Clinics,Medicare,4,2,2,1,28.7,1,7181.15,1
+P101095,23,F,Cardiology,Prime Health,Commercial,1,2,1,0,68.2,3,5602.8,1
+P101096,78,F,Internal Medicine,Prime Health,Commercial,7,1,0,5,59.2,1,7855.92,0
+P101097,72,F,Family Medicine,Unity Physicians,Commercial,6,0,3,4,59.3,0,7006.41,1
+P101098,20,F,Endocrinology,North Care,Medicaid,5,1,2,0,73.0,3,5076.81,0
+P101099,49,M,Cardiology,Prime Health,Medicare,5,1,1,3,58.8,1,7246.46,0
+P101100,52,M,Cardiology,Unity Physicians,Medicare,3,2,1,4,30.8,0,7851.8,1
+P101101,51,F,Internal Medicine,North Care,Commercial,6,2,2,5,62.8,3,8655.69,0
+P101102,84,M,Internal Medicine,Metro Clinics,Medicaid,5,0,4,2,29.7,1,6402.49,0
+P101103,28,F,Internal Medicine,Unity Physicians,Medicare,5,1,1,0,41.4,1,4009.17,0
+P101104,40,M,Cardiology,Metro Clinics,Commercial,5,0,4,1,49.2,1,5988.19,0
+P101105,31,F,Orthopedics,Unity Physicians,Medicare,4,1,2,4,47.4,0,7754.75,0
+P101106,35,F,Endocrinology,Metro Clinics,Commercial,3,0,0,6,17.8,1,6245.79,1
+P101107,83,M,Orthopedics,Prime Health,Commercial,8,3,1,2,32.6,0,8397.3,1
+P101108,85,M,Cardiology,Unity Physicians,Commercial,3,1,1,1,49.6,2,6981.31,0
+P101109,21,F,Cardiology,Metro Clinics,Medicare,1,0,1,7,39.0,0,7268.02,0
+P101110,63,M,Family Medicine,Metro Clinics,Commercial,6,1,2,3,70.3,3,7693.05,0
+P101111,34,M,Family Medicine,Metro Clinics,Medicare,1,0,5,0,73.4,2,5378.87,1
+P101112,31,M,Family Medicine,Prime Health,Commercial,5,0,1,2,29.8,1,3581.92,0
+P101113,39,F,Cardiology,Unity Physicians,Commercial,0,0,0,4,51.1,0,5419.06,0
+P101114,31,M,Orthopedics,Unity Physicians,Commercial,1,0,0,2,78.5,0,5023.09,0
+P101115,53,M,Family Medicine,North Care,Commercial,4,2,1,4,47.6,0,6990.52,0
+P101116,89,M,Internal Medicine,Prime Health,Commercial,4,1,1,0,42.7,1,5504.96,0
+P101117,60,M,Family Medicine,Unity Physicians,Commercial,4,2,3,0,65.5,0,5824.77,1
+P101118,70,M,Cardiology,Unity Physicians,Commercial,8,1,1,1,45.1,1,6190.84,0
+P101119,53,F,Internal Medicine,Unity Physicians,Medicaid,6,0,1,2,72.9,1,6169.44,1
+P101120,19,F,Orthopedics,Unity Physicians,Commercial,5,2,2,3,39.3,4,8038.23,0
+P101121,24,M,Family Medicine,Unity Physicians,Commercial,3,1,1,3,41.5,4,5866.73,1
+P101122,37,F,Cardiology,Unity Physicians,Medicare,7,2,0,7,64.2,1,9561.53,0
+P101123,35,M,Internal Medicine,Unity Physicians,Medicare,4,0,0,1,51.8,3,4115.53,0
+P101124,78,M,Cardiology,Prime Health,Commercial,6,1,2,2,52.0,2,7817.5,1
+P101125,78,F,Orthopedics,North Care,Medicaid,4,2,0,1,15.6,0,7018.4,1
+P101126,79,F,Orthopedics,Unity Physicians,Medicare,2,1,3,4,43.6,0,8787.2,0
+P101127,63,M,Family Medicine,Prime Health,Medicare,3,2,1,4,65.6,1,7135.67,0
+P101128,58,F,Orthopedics,Metro Clinics,Medicare,4,1,3,1,35.9,0,7316.83,0
+P101129,64,M,Internal Medicine,Metro Clinics,Medicare,2,0,3,6,62.6,0,8220.74,0
+P101130,47,F,Orthopedics,Prime Health,Commercial,7,1,1,1,54.8,0,6331.75,0
+P101131,66,M,Family Medicine,North Care,Medicaid,1,0,3,4,46.4,2,6905.87,1
+P101132,75,F,Orthopedics,North Care,Commercial,8,0,1,5,74.4,2,9041.69,1
+P101133,72,M,Orthopedics,Unity Physicians,Medicare,3,2,1,0,43.9,1,7515.58,0
+P101134,62,F,Family Medicine,Metro Clinics,Commercial,4,1,0,3,45.1,0,5367.94,0
+P101135,22,M,Cardiology,Metro Clinics,Medicare,3,1,1,0,46.2,0,4860.26,0
+P101136,70,M,Cardiology,Metro Clinics,Medicaid,3,1,1,4,51.4,2,8023.6,1
+P101137,44,F,Internal Medicine,North Care,Medicare,4,2,0,0,63.8,0,4993.07,0
+P101138,71,M,Internal Medicine,North Care,Commercial,6,1,5,3,23.5,1,7865.17,1
+P101139,56,M,Internal Medicine,Metro Clinics,Medicare,1,1,2,4,65.6,1,7062.35,1
+P101140,81,F,Family Medicine,Unity Physicians,Medicaid,3,0,1,4,51.2,0,6121.05,0
+P101141,42,F,Cardiology,Metro Clinics,Commercial,7,0,2,4,60.0,1,6978.7,0
+P101142,85,F,Orthopedics,Metro Clinics,Commercial,3,0,2,2,93.1,1,7206.98,0
+P101143,78,M,Cardiology,Unity Physicians,Medicare,2,2,0,2,40.8,2,6999.72,1
+P101144,41,M,Cardiology,Prime Health,Medicare,1,2,3,2,28.0,0,7400.15,0
+P101145,52,F,Cardiology,Unity Physicians,Commercial,6,1,6,0,53.5,2,7550.21,0
+P101146,56,F,Orthopedics,Unity Physicians,Commercial,11,0,0,2,56.3,0,6299.48,0
+P101147,73,M,Internal Medicine,Metro Clinics,Medicare,6,1,0,2,65.7,1,5678.95,1
+P101148,67,M,Cardiology,Metro Clinics,Medicare,2,0,6,1,40.3,0,7477.87,0
+P101149,79,M,Cardiology,North Care,Commercial,7,3,1,0,35.1,1,7656.05,1
+P101150,44,M,Internal Medicine,Metro Clinics,Medicare,4,5,1,0,22.4,1,7448.68,1
+P101151,54,F,Orthopedics,Unity Physicians,Medicaid,7,2,1,0,25.4,0,5605.74,0
+P101152,49,F,Family Medicine,Unity Physicians,Commercial,7,2,1,2,42.5,2,6362.62,0
+P101153,83,M,Internal Medicine,Prime Health,Commercial,5,0,3,3,47.9,1,6593.5,0
+P101154,39,M,Internal Medicine,Prime Health,Commercial,3,0,5,0,87.2,3,6207.05,0
+P101155,60,M,Cardiology,Metro Clinics,Medicare,5,1,2,3,19.5,1,7262.68,1
+P101156,26,F,Family Medicine,North Care,Medicare,3,0,0,2,56.0,0,3717.53,0
+P101157,79,F,Internal Medicine,Unity Physicians,Medicaid,7,1,1,0,36.9,1,4948.16,0
+P101158,45,F,Endocrinology,Metro Clinics,Medicare,3,2,2,2,54.0,3,6652.06,1
+P101159,42,F,Cardiology,Metro Clinics,Commercial,0,0,2,4,40.0,1,6199.71,0
+P101160,59,F,Cardiology,North Care,Commercial,1,2,2,1,68.6,1,7068.32,0
+P101161,53,F,Family Medicine,North Care,Commercial,8,0,1,2,68.5,0,4879.11,0
+P101162,79,F,Endocrinology,Unity Physicians,Medicare,7,3,0,3,48.0,1,8239.26,1
+P101163,56,F,Family Medicine,North Care,Medicaid,0,2,2,1,75.9,0,5219.21,0
+P101164,55,F,Endocrinology,Metro Clinics,Medicare,3,4,0,4,63.7,2,8941.79,1
+P101165,25,M,Orthopedics,Metro Clinics,Medicare,4,1,7,3,75.1,2,10099.24,1
+P101166,19,F,Orthopedics,Metro Clinics,Commercial,1,1,2,2,49.2,1,6375.33,0
+P101167,46,F,Internal Medicine,Prime Health,Medicare,4,0,3,7,67.1,2,8961.16,0
+P101168,89,M,Orthopedics,Prime Health,Medicare,5,1,1,4,36.2,2,8747.56,1
+P101169,84,M,Endocrinology,Unity Physicians,Medicare,2,1,6,0,34.3,1,6638.83,1
+P101170,63,F,Family Medicine,North Care,Medicaid,2,0,2,2,89.2,3,6377.1,0
+P101171,63,F,Family Medicine,Unity Physicians,Medicaid,5,0,2,7,30.5,0,7702.81,0
+P101172,46,F,Cardiology,Metro Clinics,Medicare,5,1,1,1,42.2,1,5745.28,0
+P101173,30,F,Family Medicine,North Care,Medicaid,4,0,1,2,15.8,1,4004.39,0
+P101174,18,F,Endocrinology,North Care,Medicare,3,1,1,5,34.8,2,7137.88,0
+P101175,42,M,Orthopedics,Prime Health,Medicare,3,0,3,3,32.1,0,6202.96,0
+P101176,40,F,Internal Medicine,Metro Clinics,Commercial,1,0,3,4,37.9,1,6287.35,0
+P101177,31,F,Orthopedics,Prime Health,Medicaid,7,0,4,4,55.4,2,9286.87,0
+P101178,36,F,Cardiology,Unity Physicians,Medicaid,4,0,3,2,59.7,2,7046.53,0
+P101179,19,M,Orthopedics,Metro Clinics,Medicare,6,0,2,1,31.9,2,5352.24,0
+P101180,61,F,Family Medicine,Prime Health,Commercial,4,3,3,3,35.8,2,8388.8,1
+P101181,84,F,Family Medicine,North Care,Commercial,6,1,0,2,69.5,0,5555.36,0
+P101182,67,M,Family Medicine,Metro Clinics,Commercial,3,0,2,1,80.7,1,5055.87,0
+P101183,50,M,Orthopedics,Prime Health,Medicaid,3,1,0,5,72.6,3,8287.87,0
+P101184,48,M,Cardiology,Unity Physicians,Commercial,1,0,1,2,20.4,1,4748.69,0
+P101185,40,M,Internal Medicine,Metro Clinics,Medicare,3,1,2,5,71.4,2,7640.06,0
+P101186,28,M,Orthopedics,Metro Clinics,Commercial,8,0,3,3,83.4,0,8187.73,1
+P101187,61,M,Cardiology,Metro Clinics,Medicare,2,1,1,2,19.5,0,5599.82,0
+P101188,58,M,Family Medicine,Prime Health,Medicare,7,1,2,0,69.5,1,5584.71,0
+P101189,18,M,Family Medicine,Unity Physicians,Medicaid,3,2,2,6,54.1,2,7850.53,0
+P101190,47,F,Orthopedics,Prime Health,Medicare,3,1,3,2,44.1,1,7026.74,0
+P101191,38,F,Orthopedics,Unity Physicians,Commercial,5,0,1,0,51.9,2,5112.56,0
+P101192,30,F,Internal Medicine,Prime Health,Commercial,9,1,1,4,58.0,0,6306.51,0
+P101193,68,M,Endocrinology,Metro Clinics,Medicaid,5,0,2,2,70.8,4,6889.47,1
+P101194,55,M,Family Medicine,Metro Clinics,Medicaid,7,4,3,1,69.9,2,8214.35,1
+P101195,63,M,Family Medicine,Metro Clinics,Commercial,1,2,4,4,22.9,2,7718.5,0
+P101196,69,M,Internal Medicine,Prime Health,Commercial,5,1,3,0,38.3,1,5345.41,0
+P101197,88,M,Internal Medicine,Metro Clinics,Medicare,4,3,3,1,51.7,1,8802.93,0
+P101198,75,F,Family Medicine,North Care,Medicare,3,1,1,2,78.3,0,5725.88,0
+P101199,62,F,Cardiology,Unity Physicians,Medicare,3,0,0,4,0.9,2,5986.21,0
+P101200,81,M,Endocrinology,North Care,Commercial,7,3,2,6,39.0,2,10985.18,1
+P101201,52,F,Cardiology,Unity Physicians,Medicaid,5,1,6,2,22.5,0,7499.34,1
+P101202,88,F,Orthopedics,Metro Clinics,Medicare,4,0,4,3,25.4,3,8852.52,1
+P101203,72,F,Orthopedics,Metro Clinics,Medicare,5,1,1,7,67.7,2,10294.1,0
+P101204,64,M,Family Medicine,Prime Health,Commercial,4,0,0,2,40.4,1,3703.29,0
+P101205,83,F,Orthopedics,Metro Clinics,Commercial,2,1,0,3,8.0,1,6567.8,0
+P101206,55,F,Orthopedics,North Care,Commercial,3,1,1,0,47.1,1,5127.14,0
+P101207,69,F,Endocrinology,Unity Physicians,Commercial,1,0,4,6,86.6,1,8983.66,1
+P101208,38,F,Family Medicine,Prime Health,Medicaid,3,2,2,1,17.5,1,4716.56,1
+P101209,87,F,Family Medicine,North Care,Medicare,4,0,2,3,59.6,0,5689.72,1
+P101210,62,F,Orthopedics,Metro Clinics,Medicaid,7,2,0,3,78.2,0,8351.28,0
+P101211,74,F,Endocrinology,Metro Clinics,Medicare,8,0,1,2,49.1,0,5738.77,0
+P101212,51,M,Family Medicine,North Care,Commercial,2,0,1,2,84.7,1,5238.06,0
+P101213,80,F,Family Medicine,Prime Health,Medicare,5,0,1,3,38.1,1,6003.14,0
+P101214,23,F,Internal Medicine,Unity Physicians,Medicare,1,0,5,5,76.0,0,7590.55,1
+P101215,26,F,Endocrinology,North Care,Medicaid,1,0,2,6,71.8,3,7759.46,0
+P101216,54,F,Orthopedics,Prime Health,Medicare,5,0,0,2,49.4,0,5051.79,0
+P101217,70,M,Cardiology,North Care,Commercial,6,1,1,1,23.2,0,6086.82,0
+P101218,76,M,Cardiology,North Care,Medicare,2,2,1,1,32.0,2,6846.28,1
+P101219,49,M,Orthopedics,North Care,Medicare,4,3,1,7,7.8,1,10707.23,0
+P101220,64,M,Cardiology,Unity Physicians,Medicare,3,0,3,3,60.7,1,7077.91,1
+P101221,57,F,Endocrinology,Unity Physicians,Commercial,5,1,3,4,58.5,2,8018.99,0
+P101222,87,M,Family Medicine,Prime Health,Commercial,7,0,2,4,51.4,0,6656.29,0
+P101223,65,F,Family Medicine,North Care,Medicaid,2,0,0,6,47.8,0,6797.43,0
+P101224,48,F,Cardiology,Metro Clinics,Commercial,3,2,4,2,74.4,1,8419.97,1
+P101225,87,F,Cardiology,Unity Physicians,Medicare,5,2,5,0,55.4,2,7802.42,1
+P101226,25,M,Family Medicine,Metro Clinics,Commercial,1,1,2,6,40.0,1,7197.75,0
+P101227,88,M,Internal Medicine,Metro Clinics,Commercial,1,3,1,4,52.7,0,8301.08,1
+P101228,29,M,Endocrinology,Unity Physicians,Commercial,6,0,3,3,86.9,1,7088.63,0
+P101229,38,M,Orthopedics,North Care,Commercial,4,3,5,5,61.2,0,11243.9,0
+P101230,77,M,Orthopedics,Metro Clinics,Commercial,6,0,2,3,43.0,2,8168.18,1
+P101231,70,F,Internal Medicine,North Care,Medicare,2,0,2,5,49.2,1,7615.94,1
+P101232,87,F,Family Medicine,Unity Physicians,Commercial,4,0,1,3,58.3,2,6350.55,0
+P101233,71,F,Cardiology,North Care,Commercial,1,3,2,4,42.4,1,9650.59,1
+P101234,63,M,Endocrinology,Metro Clinics,Medicare,5,0,4,3,40.8,1,7329.62,0
+P101235,42,F,Family Medicine,Metro Clinics,Medicare,6,0,2,2,49.8,1,4636.06,1
+P101236,18,F,Orthopedics,Metro Clinics,Commercial,1,3,1,2,77.3,0,6964.17,0
+P101237,26,F,Family Medicine,Prime Health,Medicare,8,1,3,2,64.2,0,5566.3,1
+P101238,39,F,Cardiology,Unity Physicians,Commercial,3,0,4,3,42.6,1,7205.48,1
+P101239,20,F,Internal Medicine,North Care,Medicare,3,0,1,1,65.6,2,3277.84,0
+P101240,54,M,Family Medicine,Metro Clinics,Commercial,3,0,2,3,50.2,1,5408.24,0
+P101241,73,M,Orthopedics,North Care,Commercial,1,1,4,3,56.2,2,8662.05,1
+P101242,87,F,Internal Medicine,Metro Clinics,Commercial,1,2,1,3,54.6,1,7890.74,1
+P101243,53,F,Family Medicine,North Care,Medicaid,5,1,3,3,12.0,0,5991.12,1
+P101244,81,M,Cardiology,Prime Health,Commercial,5,1,4,1,0.0,1,6790.59,0
+P101245,88,F,Orthopedics,Unity Physicians,Medicare,1,2,1,2,54.1,1,8389.61,1
+P101246,79,F,Family Medicine,Metro Clinics,Medicare,6,0,1,0,34.6,0,3720.44,0
+P101247,51,M,Endocrinology,Unity Physicians,Commercial,6,2,3,2,20.5,0,6842.63,1
+P101248,41,F,Internal Medicine,Prime Health,Commercial,2,1,1,1,35.2,1,4434.71,0
+P101249,88,M,Orthopedics,Prime Health,Commercial,4,1,4,2,66.6,2,8997.46,1
+P101250,35,M,Endocrinology,Unity Physicians,Commercial,6,1,1,1,56.4,3,5424.21,0
+P101251,47,F,Cardiology,Prime Health,Medicaid,2,1,3,0,63.9,1,5761.65,0
+P101252,23,M,Family Medicine,North Care,Commercial,5,3,3,6,58.2,0,9682.49,0
+P101253,75,M,Internal Medicine,Unity Physicians,Medicare,3,1,1,2,33.5,1,5881.56,1
+P101254,64,M,Orthopedics,Prime Health,Commercial,3,1,1,5,64.0,1,8500.71,0
+P101255,24,F,Endocrinology,Metro Clinics,Medicare,6,2,2,1,60.5,0,5609.96,0
+P101256,33,M,Family Medicine,North Care,Commercial,3,2,0,5,47.9,1,6828.21,0
+P101257,57,F,Internal Medicine,Unity Physicians,Commercial,2,4,5,0,51.1,2,8115.3,1
+P101258,56,F,Orthopedics,Metro Clinics,Commercial,3,0,2,3,64.3,0,6812.27,0
+P101259,75,F,Orthopedics,Metro Clinics,Medicaid,4,0,2,0,36.5,1,5227.39,0
+P101260,37,M,Family Medicine,Unity Physicians,Medicare,5,1,2,7,69.6,0,8339.96,1
+P101261,84,F,Endocrinology,Metro Clinics,Commercial,6,1,4,2,60.2,1,7333.07,0
+P101262,50,F,Internal Medicine,Prime Health,Medicare,1,0,1,4,50.0,2,6154.59,0
+P101263,77,F,Internal Medicine,Prime Health,Medicare,6,1,2,3,77.6,0,7248.61,0
+P101264,35,F,Orthopedics,Metro Clinics,Medicare,2,0,1,2,26.7,0,5397.06,0
+P101265,20,M,Endocrinology,North Care,Medicaid,4,0,1,3,41.7,0,5044.51,0
+P101266,21,M,Cardiology,Metro Clinics,Commercial,7,0,2,5,37.7,1,7272.0,0
+P101267,44,M,Family Medicine,Unity Physicians,Medicaid,6,1,1,4,56.4,0,6627.26,0
+P101268,86,M,Internal Medicine,Unity Physicians,Medicaid,2,2,2,3,71.3,1,8676.38,1
+P101269,21,F,Internal Medicine,North Care,Medicare,2,2,1,3,32.3,1,6543.0,1
+P101270,44,M,Orthopedics,Unity Physicians,Medicare,4,1,2,6,100.0,2,9407.65,1
+P101271,25,F,Cardiology,Prime Health,Commercial,2,1,3,2,38.1,1,6045.05,1
+P101272,85,M,Internal Medicine,North Care,Commercial,4,4,4,0,56.5,1,8354.82,1
+P101273,66,F,Orthopedics,Unity Physicians,Commercial,6,1,1,0,50.0,1,6323.44,0
+P101274,72,F,Cardiology,Metro Clinics,Medicaid,2,0,3,0,50.8,2,5436.71,0
+P101275,69,F,Internal Medicine,Unity Physicians,Commercial,0,0,2,1,35.7,1,4415.81,0
+P101276,65,F,Family Medicine,North Care,Medicare,6,2,3,1,69.2,0,6336.73,0
+P101277,73,M,Internal Medicine,Prime Health,Commercial,5,2,3,2,34.6,0,7438.76,1
+P101278,18,M,Internal Medicine,Unity Physicians,Commercial,3,1,4,3,18.2,3,6916.27,1
+P101279,80,F,Family Medicine,Unity Physicians,Commercial,6,1,2,3,29.8,2,6282.96,0
+P101280,71,F,Orthopedics,Unity Physicians,Medicaid,0,1,2,1,76.0,1,6654.3,1
+P101281,71,M,Orthopedics,North Care,Commercial,3,1,2,4,72.5,0,7819.99,0
+P101282,46,F,Cardiology,Metro Clinics,Commercial,3,0,3,3,13.9,1,5358.13,0
+P101283,75,M,Family Medicine,North Care,Commercial,5,0,1,5,64.6,4,7539.07,1
+P101284,45,M,Family Medicine,Metro Clinics,Medicare,7,1,3,4,14.3,1,6937.77,0
+P101285,21,M,Internal Medicine,Prime Health,Medicare,10,1,4,2,49.5,2,7080.96,0
+P101286,83,M,Internal Medicine,Metro Clinics,Commercial,7,1,3,5,28.3,2,9508.39,1
+P101287,34,F,Family Medicine,North Care,Commercial,6,1,2,3,66.0,0,5383.71,1
+P101288,25,M,Internal Medicine,Unity Physicians,Commercial,2,1,1,4,60.0,0,5297.96,0
+P101289,62,F,Orthopedics,Metro Clinics,Commercial,4,1,4,4,67.6,1,8917.86,1
+P101290,34,M,Cardiology,Metro Clinics,Medicaid,4,2,0,2,44.7,1,5420.54,0
+P101291,79,F,Cardiology,Prime Health,Medicare,4,6,3,2,46.6,0,10635.86,1
+P101292,49,F,Orthopedics,Prime Health,Commercial,5,3,3,2,23.0,2,9001.14,1
+P101293,18,M,Orthopedics,Metro Clinics,Medicare,4,0,1,1,31.5,0,4610.62,0
+P101294,86,M,Internal Medicine,Unity Physicians,Commercial,2,2,2,0,67.1,3,7084.21,0
+P101295,55,M,Endocrinology,Metro Clinics,Commercial,5,1,1,1,56.6,3,5977.51,1
+P101296,36,F,Orthopedics,North Care,Medicare,6,1,2,3,51.9,1,7419.18,0
+P101297,66,M,Internal Medicine,Prime Health,Medicare,6,1,3,4,72.7,2,8250.02,1
+P101298,56,F,Family Medicine,Prime Health,Commercial,9,0,2,4,26.6,3,6752.18,0
+P101299,20,F,Endocrinology,Prime Health,Commercial,5,0,3,2,63.0,1,4953.94,1
+P101300,72,M,Internal Medicine,Metro Clinics,Commercial,3,3,0,1,28.8,0,4790.52,1
+P101301,46,F,Orthopedics,Metro Clinics,Commercial,3,0,2,2,76.6,1,6693.29,0
+P101302,68,F,Orthopedics,Unity Physicians,Medicare,4,0,5,1,59.8,0,7345.32,0
+P101303,82,M,Family Medicine,North Care,Medicare,3,2,1,0,67.4,1,6122.52,0
+P101304,61,M,Cardiology,Prime Health,Commercial,5,1,3,0,37.4,1,6375.37,1
+P101305,66,F,Orthopedics,Prime Health,Medicare,1,0,1,5,89.3,1,8263.27,1
+P101306,36,F,Family Medicine,Unity Physicians,Medicaid,6,0,3,6,86.0,1,7695.15,0
+P101307,35,M,Cardiology,Prime Health,Commercial,3,1,4,4,57.7,1,7947.95,0
+P101308,47,M,Endocrinology,Unity Physicians,Medicare,3,1,5,2,71.2,0,7158.3,0
+P101309,79,M,Endocrinology,Metro Clinics,Commercial,4,2,0,0,44.6,1,5859.25,0
+P101310,55,M,Cardiology,Unity Physicians,Medicare,3,1,1,2,27.2,1,6211.87,0
+P101311,43,F,Internal Medicine,Metro Clinics,Medicaid,8,2,2,3,64.3,1,8109.29,0
+P101312,74,F,Orthopedics,Prime Health,Medicaid,7,1,1,4,33.5,1,8346.69,0
+P101313,79,M,Orthopedics,Unity Physicians,Commercial,1,2,1,4,73.6,2,8835.38,1
+P101314,82,M,Internal Medicine,Prime Health,Medicare,4,0,0,4,68.9,0,6827.03,0
+P101315,39,F,Cardiology,Prime Health,Medicare,1,2,1,6,54.2,1,9210.43,0
+P101316,69,M,Internal Medicine,Prime Health,Medicare,4,0,2,2,53.2,1,5834.61,0
+P101317,60,M,Family Medicine,Unity Physicians,Medicaid,1,1,3,7,67.8,2,9215.99,1
+P101318,50,F,Internal Medicine,Unity Physicians,Medicare,5,1,1,0,54.9,2,5109.18,0
+P101319,46,M,Family Medicine,Unity Physicians,Commercial,4,1,1,1,42.7,0,4143.04,0
+P101320,26,F,Cardiology,Metro Clinics,Commercial,7,3,0,3,22.7,1,7276.36,0
+P101321,37,F,Orthopedics,Unity Physicians,Medicare,4,0,3,3,67.3,0,6759.73,0
+P101322,57,M,Orthopedics,Unity Physicians,Commercial,3,0,2,2,56.6,1,6389.68,0
+P101323,81,M,Endocrinology,Metro Clinics,Medicare,5,0,2,1,99.6,2,6745.54,1
+P101324,80,F,Internal Medicine,North Care,Medicare,2,0,3,6,48.3,2,8796.02,1
+P101325,31,F,Family Medicine,North Care,Medicaid,3,1,5,1,55.4,1,6026.19,0
+P101326,66,M,Internal Medicine,North Care,Medicaid,7,1,1,0,55.9,1,5612.47,0
+P101327,24,F,Internal Medicine,North Care,Commercial,3,1,2,5,61.7,1,7166.27,1
+P101328,66,M,Endocrinology,North Care,Medicare,3,0,3,4,32.6,0,6319.87,0
+P101329,42,F,Orthopedics,North Care,Medicare,5,1,2,4,48.6,0,7886.45,0
+P101330,50,M,Orthopedics,Unity Physicians,Commercial,5,3,1,3,64.9,0,8727.72,1
+P101331,69,F,Internal Medicine,Unity Physicians,Medicare,2,1,2,0,44.0,1,5340.29,0
+P101332,48,M,Family Medicine,Unity Physicians,Medicare,3,0,3,2,64.2,0,5348.98,1
+P101333,76,F,Internal Medicine,Metro Clinics,Commercial,7,1,1,0,51.7,4,6242.63,1
+P101334,56,M,Family Medicine,Metro Clinics,Commercial,4,1,1,3,57.2,1,5138.44,0
+P101335,89,M,Internal Medicine,Prime Health,Commercial,4,1,6,3,70.7,2,8941.19,1
+P101336,63,F,Endocrinology,North Care,Medicare,3,2,3,4,45.9,0,8258.26,1
+P101337,39,F,Orthopedics,Prime Health,Commercial,1,0,2,2,23.9,3,6110.54,0
+P101338,73,M,Internal Medicine,Metro Clinics,Commercial,2,0,1,4,45.2,1,7114.15,0
+P101339,47,M,Orthopedics,Metro Clinics,Medicare,5,1,6,1,35.1,1,7516.28,1
+P101340,56,M,Endocrinology,North Care,Commercial,2,1,2,4,11.7,1,6464.47,1
+P101341,27,F,Family Medicine,North Care,Commercial,3,3,6,4,48.1,2,9063.87,1
+P101342,26,F,Family Medicine,Unity Physicians,Commercial,4,1,2,1,53.6,0,4182.97,0
+P101343,59,M,Internal Medicine,Metro Clinics,Commercial,3,1,2,3,68.4,3,6887.51,1
+P101344,31,M,Internal Medicine,Metro Clinics,Commercial,7,0,3,4,29.5,1,6560.37,1
+P101345,89,M,Cardiology,Metro Clinics,Medicare,5,3,0,2,51.6,1,8524.66,0
+P101346,79,F,Endocrinology,Prime Health,Commercial,5,1,1,1,70.3,0,5993.34,1
+P101347,68,M,Internal Medicine,Metro Clinics,Commercial,7,0,0,3,39.7,1,5296.51,0
+P101348,70,M,Family Medicine,Unity Physicians,Commercial,2,0,3,3,59.7,1,6027.91,1
+P101349,60,M,Orthopedics,Prime Health,Commercial,3,0,3,1,78.8,2,6390.16,0
+P101350,22,M,Family Medicine,North Care,Commercial,3,0,1,0,16.5,0,2637.21,0
+P101351,46,M,Cardiology,Unity Physicians,Commercial,3,1,0,3,54.9,0,6795.26,0
+P101352,53,M,Endocrinology,Prime Health,Commercial,5,2,1,4,70.9,3,7676.74,1
+P101353,83,M,Internal Medicine,Prime Health,Medicare,6,1,1,6,43.7,1,8690.01,1
+P101354,33,M,Endocrinology,North Care,Medicaid,4,2,3,3,75.0,0,7332.72,1
+P101355,53,M,Cardiology,North Care,Commercial,4,0,1,0,61.4,1,4715.95,0
+P101356,42,F,Cardiology,North Care,Medicare,4,1,2,6,81.8,1,9083.38,1
+P101357,27,F,Orthopedics,North Care,Commercial,2,1,1,4,60.5,1,6795.58,0
+P101358,25,M,Internal Medicine,Metro Clinics,Commercial,1,1,1,0,83.3,0,4603.13,0
+P101359,44,F,Cardiology,North Care,Commercial,11,0,2,0,55.4,0,5246.12,0
+P101360,23,M,Internal Medicine,Prime Health,Commercial,8,0,2,1,25.4,1,4220.8,0
+P101361,22,M,Internal Medicine,Metro Clinics,Medicare,3,0,3,4,38.6,1,6175.72,0
+P101362,43,F,Orthopedics,North Care,Commercial,4,2,0,0,68.3,1,5665.36,0
+P101363,32,M,Cardiology,Unity Physicians,Medicaid,10,1,3,2,68.0,1,7418.54,1
+P101364,57,M,Cardiology,Prime Health,Medicare,5,4,4,4,44.4,3,10373.87,1
+P101365,19,M,Orthopedics,Prime Health,Medicare,4,0,1,0,82.5,5,4429.15,0
+P101366,39,M,Internal Medicine,Prime Health,Commercial,7,1,1,4,43.6,0,6247.17,0
+P101367,50,M,Cardiology,Unity Physicians,Commercial,0,0,0,4,58.3,2,6006.65,0
+P101368,87,M,Cardiology,Metro Clinics,Medicare,3,0,0,1,57.8,1,4636.8,0
+P101369,63,M,Orthopedics,Unity Physicians,Medicare,6,3,1,0,26.1,0,6768.21,1
+P101370,81,M,Family Medicine,North Care,Medicare,10,0,2,1,48.0,1,5190.51,0
+P101371,42,F,Family Medicine,North Care,Commercial,5,1,7,0,92.8,1,6814.97,1
+P101372,50,F,Family Medicine,Unity Physicians,Medicare,3,0,2,2,33.4,2,4996.46,0
+P101373,48,F,Family Medicine,Prime Health,Medicare,4,3,3,3,61.3,0,8534.44,1
+P101374,81,F,Endocrinology,North Care,Commercial,4,1,1,0,29.2,1,5179.7,0
+P101375,87,F,Orthopedics,Unity Physicians,Medicaid,5,0,2,4,33.2,2,7800.75,1
+P101376,87,F,Family Medicine,Prime Health,Medicare,4,3,1,2,24.5,2,7386.6,1
+P101377,72,F,Orthopedics,Metro Clinics,Commercial,2,4,1,3,66.9,2,10489.04,1
+P101378,54,M,Cardiology,Metro Clinics,Commercial,1,1,2,2,34.3,1,5845.49,0
+P101379,56,F,Family Medicine,North Care,Medicare,3,0,2,4,72.8,2,6005.75,0
+P101380,88,F,Family Medicine,Metro Clinics,Medicare,4,1,1,5,40.4,2,7010.38,1
+P101381,38,M,Internal Medicine,Metro Clinics,Medicaid,3,0,0,2,52.3,3,4435.8,0
+P101382,42,F,Cardiology,Unity Physicians,Medicare,5,0,6,4,57.4,0,8624.09,0
+P101383,82,M,Cardiology,Unity Physicians,Commercial,5,3,1,4,20.9,2,9870.08,1
+P101384,45,M,Internal Medicine,Prime Health,Commercial,5,1,2,3,53.7,1,7031.07,1
+P101385,34,M,Orthopedics,Prime Health,Medicare,6,0,1,5,56.3,0,7611.81,0
+P101386,58,M,Cardiology,North Care,Medicare,6,1,2,1,70.5,0,6558.3,0
+P101387,41,M,Family Medicine,North Care,Medicaid,3,1,4,2,32.7,0,5877.01,0
+P101388,82,M,Cardiology,Unity Physicians,Medicare,4,0,1,1,35.3,1,5629.78,0
+P101389,83,F,Family Medicine,Unity Physicians,Medicaid,2,1,0,4,61.9,0,6838.08,0
+P101390,40,F,Internal Medicine,North Care,Medicare,7,0,5,2,75.4,2,7066.45,1
+P101391,56,M,Cardiology,Prime Health,Medicare,3,0,0,1,39.3,0,4504.3,0
+P101392,88,M,Family Medicine,Unity Physicians,Medicare,3,0,2,5,27.8,2,6854.2,0
+P101393,71,M,Internal Medicine,North Care,Medicare,7,1,1,6,44.3,0,8364.96,0
+P101394,33,M,Internal Medicine,North Care,Medicare,4,1,2,2,31.8,4,5933.08,0
+P101395,60,M,Family Medicine,Metro Clinics,Medicaid,4,1,4,0,57.2,0,4870.57,1
+P101396,62,M,Orthopedics,Prime Health,Commercial,7,2,1,6,30.6,2,10362.51,1
+P101397,65,F,Family Medicine,Prime Health,Medicaid,5,1,2,3,67.5,0,7135.3,1
+P101398,19,F,Family Medicine,North Care,Medicare,2,1,2,3,53.8,0,5262.63,0
+P101399,39,M,Family Medicine,North Care,Commercial,4,0,1,2,68.1,4,5132.02,0
+P101400,79,F,Family Medicine,Unity Physicians,Commercial,7,0,0,1,6.4,1,4183.46,0
+P101401,35,F,Family Medicine,Prime Health,Commercial,1,0,2,2,18.4,0,3743.47,1
+P101402,39,M,Family Medicine,Prime Health,Medicare,6,0,1,4,73.3,4,6417.44,0
+P101403,41,F,Family Medicine,North Care,Commercial,4,1,1,1,37.0,0,4085.21,0
+P101404,30,F,Endocrinology,Metro Clinics,Commercial,5,2,3,3,23.6,0,6843.4,0
+P101405,29,M,Internal Medicine,Metro Clinics,Commercial,5,0,2,2,46.4,1,5257.43,0
+P101406,42,F,Cardiology,Prime Health,Commercial,5,1,4,0,54.4,1,6543.81,1
+P101407,80,M,Family Medicine,North Care,Medicaid,1,1,2,5,47.2,2,7995.42,1
+P101408,18,F,Endocrinology,Metro Clinics,Medicare,2,2,0,3,58.4,1,6013.44,1
+P101409,38,F,Endocrinology,Unity Physicians,Commercial,4,3,4,3,56.0,2,8426.07,0
+P101410,22,M,Internal Medicine,Metro Clinics,Medicaid,5,1,1,3,55.0,2,6499.06,0
+P101411,58,F,Family Medicine,Unity Physicians,Commercial,8,1,1,0,74.3,3,4921.78,1
+P101412,36,M,Orthopedics,Metro Clinics,Medicaid,4,4,0,1,49.7,1,7313.68,1
+P101413,75,M,Cardiology,North Care,Medicaid,6,0,4,0,49.2,0,5887.62,1
+P101414,60,F,Family Medicine,Unity Physicians,Medicare,2,1,3,3,64.5,2,6146.56,1
+P101415,74,M,Internal Medicine,Prime Health,Medicare,6,0,1,3,59.9,3,6513.75,1
+P101416,63,M,Endocrinology,Metro Clinics,Medicaid,0,1,2,3,33.7,1,6656.14,0
+P101417,49,F,Internal Medicine,Unity Physicians,Commercial,4,0,0,4,48.3,0,5348.15,1
+P101418,79,M,Endocrinology,Unity Physicians,Commercial,4,2,0,0,57.9,0,6012.08,0
+P101419,52,M,Cardiology,Metro Clinics,Commercial,4,0,4,1,39.4,1,6609.28,1
+P101420,86,M,Cardiology,Unity Physicians,Commercial,3,2,2,3,40.3,0,8567.32,0
+P101421,89,M,Cardiology,Unity Physicians,Commercial,5,2,1,3,25.0,0,7108.02,1
+P101422,60,M,Internal Medicine,Unity Physicians,Medicaid,1,0,3,0,0.0,0,4383.48,0
+P101423,66,F,Orthopedics,North Care,Commercial,4,1,1,4,43.3,1,7912.73,1
+P101424,36,M,Cardiology,Unity Physicians,Commercial,6,0,3,5,52.3,0,8476.96,1
+P101425,76,M,Cardiology,Prime Health,Commercial,4,0,1,3,30.3,5,6779.97,1
+P101426,66,M,Orthopedics,North Care,Commercial,4,1,0,0,74.8,0,5589.68,0
+P101427,82,F,Internal Medicine,Prime Health,Medicaid,4,2,0,3,31.2,0,6796.25,1
+P101428,37,M,Family Medicine,Prime Health,Medicaid,1,2,0,3,66.4,3,5709.86,0
+P101429,74,M,Cardiology,Prime Health,Medicare,7,3,1,2,57.5,0,7683.81,0
+P101430,51,F,Orthopedics,Prime Health,Medicare,4,2,2,5,89.2,0,8799.35,1
+P101431,31,F,Family Medicine,Metro Clinics,Medicaid,5,0,2,2,59.7,1,5925.53,0
+P101432,30,F,Cardiology,Metro Clinics,Commercial,3,1,1,6,24.0,3,7390.56,0
+P101433,58,M,Family Medicine,North Care,Medicare,6,0,2,4,69.0,0,5710.07,1
+P101434,41,F,Internal Medicine,Prime Health,Commercial,3,0,2,3,80.6,1,6274.0,0
+P101435,25,M,Internal Medicine,Prime Health,Commercial,4,2,1,4,18.1,2,6257.67,0
+P101436,48,M,Internal Medicine,Metro Clinics,Medicaid,5,0,1,5,61.5,0,6038.16,0
+P101437,65,F,Family Medicine,Prime Health,Medicare,6,0,5,4,65.5,1,6606.25,1
+P101438,40,M,Family Medicine,Unity Physicians,Medicare,9,0,1,2,46.2,1,4841.49,0
+P101439,86,M,Cardiology,North Care,Commercial,2,1,1,1,6.4,0,5106.78,0
+P101440,74,F,Endocrinology,Unity Physicians,Medicare,5,1,3,0,44.7,1,6175.76,1
+P101441,54,F,Cardiology,Prime Health,Medicaid,7,0,1,0,39.5,0,4525.68,0
+P101442,85,M,Endocrinology,Metro Clinics,Medicaid,1,1,3,3,77.5,2,7994.21,0
+P101443,49,F,Cardiology,North Care,Medicare,2,0,2,2,48.4,0,5421.43,0
+P101444,28,F,Family Medicine,Prime Health,Medicare,7,0,3,2,42.6,0,4774.88,0
+P101445,20,M,Family Medicine,Metro Clinics,Commercial,3,1,1,4,39.4,0,5024.88,0
+P101446,85,M,Family Medicine,North Care,Commercial,5,3,1,2,55.9,2,7230.77,0
+P101447,87,M,Endocrinology,Prime Health,Commercial,3,2,2,6,51.0,0,9070.0,0
+P101448,71,F,Family Medicine,Prime Health,Medicare,10,2,1,1,35.8,2,6863.19,1
+P101449,25,M,Orthopedics,Unity Physicians,Medicaid,5,1,2,1,54.8,1,6069.15,0
+P101450,39,M,Orthopedics,North Care,Medicaid,1,1,3,0,40.0,0,4706.07,0
+P101451,20,M,Orthopedics,Unity Physicians,Commercial,5,0,3,4,3.3,2,7113.1,1
+P101452,21,F,Internal Medicine,Metro Clinics,Commercial,6,0,4,4,62.0,2,6880.5,0
+P101453,35,F,Cardiology,Prime Health,Commercial,7,0,3,1,60.3,3,6235.81,0
+P101454,59,F,Endocrinology,North Care,Medicare,3,0,0,0,53.6,0,3467.38,0
+P101455,22,M,Internal Medicine,Prime Health,Medicaid,0,0,4,5,42.0,1,7426.07,1
+P101456,88,M,Endocrinology,Unity Physicians,Medicare,4,1,2,0,48.7,2,5754.95,1
+P101457,50,M,Cardiology,Unity Physicians,Medicaid,5,2,0,4,64.7,3,8632.83,1
+P101458,36,M,Endocrinology,Unity Physicians,Medicare,5,1,1,1,38.6,1,5235.4,0
+P101459,55,M,Cardiology,Metro Clinics,Medicare,3,0,2,3,65.5,0,6009.38,1
+P101460,74,M,Orthopedics,Metro Clinics,Medicaid,7,1,1,4,23.5,2,8419.1,0
+P101461,40,F,Family Medicine,Prime Health,Medicare,2,1,3,3,53.0,3,6202.67,0
+P101462,21,M,Cardiology,Metro Clinics,Commercial,3,1,5,2,50.5,0,6570.54,0
+P101463,21,F,Family Medicine,Prime Health,Commercial,3,2,1,5,68.0,2,6832.11,0
+P101464,79,M,Family Medicine,North Care,Commercial,0,2,4,3,33.5,1,7882.52,1
+P101465,26,M,Orthopedics,Unity Physicians,Commercial,6,0,0,9,35.4,5,10740.01,0
+P101466,63,F,Family Medicine,Metro Clinics,Medicare,6,1,2,0,24.9,1,4270.68,0
+P101467,45,F,Family Medicine,Prime Health,Medicare,5,0,0,0,39.8,1,2983.9,1
+P101468,73,M,Internal Medicine,Unity Physicians,Commercial,5,1,1,4,54.6,1,7483.37,1
+P101469,22,M,Endocrinology,Unity Physicians,Commercial,8,0,2,2,17.6,2,4895.2,1
+P101470,82,F,Cardiology,Metro Clinics,Commercial,3,1,1,4,42.0,2,8513.04,1
+P101471,68,F,Orthopedics,North Care,Medicaid,2,1,3,0,61.0,0,7354.78,1
+P101472,50,F,Family Medicine,North Care,Commercial,4,0,5,2,48.1,2,5918.12,0
+P101473,32,M,Orthopedics,Prime Health,Commercial,2,2,3,3,51.4,0,8756.56,0
+P101474,88,F,Endocrinology,North Care,Medicare,4,3,4,1,22.9,0,7770.12,1
+P101475,39,F,Internal Medicine,Metro Clinics,Medicare,4,1,1,3,48.2,1,5642.3,0
+P101476,53,M,Internal Medicine,Unity Physicians,Commercial,4,2,1,0,50.5,0,5144.27,1
+P101477,46,M,Internal Medicine,Unity Physicians,Medicare,3,1,4,3,47.1,1,7540.81,1
+P101478,34,M,Internal Medicine,Unity Physicians,Commercial,3,0,3,5,52.8,1,7023.91,0
+P101479,47,M,Cardiology,Prime Health,Medicare,6,1,1,0,44.4,1,5553.92,0
+P101480,28,F,Orthopedics,North Care,Medicare,3,1,2,0,41.8,1,5486.23,0
+P101481,18,M,Family Medicine,Metro Clinics,Commercial,6,2,1,4,31.3,1,6920.74,1
+P101482,38,F,Family Medicine,Prime Health,Commercial,3,2,4,0,67.5,1,6056.26,1
+P101483,26,M,Family Medicine,Prime Health,Medicare,2,2,3,4,27.9,2,7655.02,0
+P101484,47,F,Cardiology,Prime Health,Commercial,2,2,3,2,52.8,1,7216.56,1
+P101485,80,F,Internal Medicine,Prime Health,Commercial,4,0,1,2,82.6,2,6009.82,0
+P101486,29,M,Internal Medicine,Metro Clinics,Commercial,5,2,0,5,69.8,1,7618.99,1
+P101487,18,F,Orthopedics,North Care,Commercial,2,0,1,4,59.2,2,6272.85,0
+P101488,25,F,Endocrinology,North Care,Medicaid,4,0,0,3,54.5,0,4311.16,1
+P101489,54,M,Cardiology,North Care,Medicare,5,1,3,0,47.7,0,6087.24,1
+P101490,37,F,Endocrinology,Unity Physicians,Medicaid,3,1,0,4,33.8,0,6107.7,0
+P101491,53,F,Family Medicine,North Care,Medicare,3,1,2,0,45.4,1,4433.85,0
+P101492,20,M,Cardiology,Metro Clinics,Medicare,6,1,4,2,60.3,0,7467.21,1
+P101493,41,F,Cardiology,Unity Physicians,Commercial,4,1,0,2,57.0,0,5240.67,0
+P101494,47,M,Cardiology,Unity Physicians,Commercial,2,1,1,6,64.2,0,8119.98,0
+P101495,49,M,Orthopedics,Prime Health,Commercial,1,0,4,2,72.0,1,6644.06,0
+P101496,57,F,Orthopedics,Prime Health,Commercial,2,1,2,0,47.1,0,5786.95,0
+P101497,74,F,Family Medicine,Metro Clinics,Medicare,2,1,2,5,53.5,0,7559.15,1
+P101498,51,M,Cardiology,Metro Clinics,Commercial,2,0,1,4,15.8,3,6984.34,1
+P101499,78,M,Internal Medicine,North Care,Commercial,3,1,2,4,90.6,1,7610.3,1
+P101500,56,F,Internal Medicine,Prime Health,Medicare,1,0,0,5,42.6,0,6008.17,0
+P101501,36,F,Internal Medicine,North Care,Commercial,1,1,2,5,61.7,1,7922.85,0
+P101502,34,M,Family Medicine,Prime Health,Medicaid,4,1,1,1,42.5,0,3711.32,1
+P101503,41,F,Cardiology,Unity Physicians,Medicaid,1,2,1,0,42.1,2,5038.7,0
+P101504,61,M,Cardiology,North Care,Commercial,2,1,0,4,45.7,1,6396.61,0
+P101505,35,F,Family Medicine,North Care,Commercial,8,1,3,2,27.6,2,6190.99,0
+P101506,83,M,Internal Medicine,Prime Health,Medicaid,3,5,2,2,5.4,0,8398.61,0
+P101507,52,F,Endocrinology,Unity Physicians,Medicaid,4,2,3,0,70.9,0,6478.02,0
+P101508,80,F,Endocrinology,Unity Physicians,Medicaid,2,0,2,3,59.8,1,6421.14,1
+P101509,67,M,Family Medicine,North Care,Commercial,5,1,1,3,33.5,2,6828.36,0
+P101510,42,M,Orthopedics,Unity Physicians,Medicare,7,2,1,2,58.1,1,7938.34,0
+P101511,34,F,Family Medicine,North Care,Commercial,2,0,2,0,64.8,0,3008.08,0
+P101512,71,F,Endocrinology,Prime Health,Commercial,3,1,1,4,37.5,4,7397.16,1
+P101513,41,M,Family Medicine,Unity Physicians,Commercial,6,2,1,3,57.4,3,7191.95,1
+P101514,35,M,Orthopedics,North Care,Medicare,1,0,3,4,68.1,2,7269.74,0
+P101515,84,F,Internal Medicine,Unity Physicians,Medicare,8,1,5,0,24.1,1,7254.07,0
+P101516,52,M,Internal Medicine,North Care,Medicare,4,3,3,2,59.6,0,7751.11,0
+P101517,21,F,Internal Medicine,North Care,Commercial,7,0,0,1,56.6,0,4060.76,0
+P101518,53,F,Family Medicine,Unity Physicians,Medicaid,5,2,2,2,83.8,1,6751.15,0
+P101519,51,M,Internal Medicine,Prime Health,Commercial,3,1,3,4,60.0,2,7558.46,0
+P101520,80,M,Orthopedics,Prime Health,Medicaid,3,0,3,3,42.6,1,7396.21,0
+P101521,69,F,Family Medicine,Prime Health,Medicare,13,3,1,2,44.7,2,8541.35,1
+P101522,31,M,Internal Medicine,Unity Physicians,Commercial,7,2,1,2,86.4,1,6646.75,1
+P101523,28,M,Family Medicine,North Care,Medicare,3,1,2,0,43.6,0,4989.44,0
+P101524,61,M,Endocrinology,North Care,Medicare,2,0,2,1,60.6,1,5135.93,1
+P101525,21,M,Orthopedics,Metro Clinics,Commercial,4,2,1,4,45.7,1,7586.08,0
+P101526,40,F,Family Medicine,Prime Health,Commercial,2,0,2,1,69.5,2,3729.89,0
+P101527,27,F,Cardiology,Unity Physicians,Medicaid,7,1,2,4,70.4,0,8213.91,0
+P101528,19,F,Orthopedics,North Care,Medicaid,3,0,2,4,49.6,3,7069.71,1
+P101529,84,M,Orthopedics,North Care,Medicare,4,0,2,4,42.7,1,8333.47,1
+P101530,24,M,Orthopedics,Metro Clinics,Commercial,3,1,4,3,42.2,1,8667.31,0
+P101531,18,M,Family Medicine,Prime Health,Commercial,2,1,3,2,18.9,2,5258.33,0
+P101532,85,F,Cardiology,Prime Health,Commercial,4,1,1,2,51.8,1,7086.52,0
+P101533,31,F,Orthopedics,North Care,Medicare,1,2,1,3,51.4,0,7685.32,0
+P101534,76,M,Cardiology,Prime Health,Commercial,4,1,1,0,35.3,3,6133.25,0
+P101535,20,M,Cardiology,North Care,Commercial,3,1,0,5,17.0,0,5878.9,0
+P101536,29,F,Family Medicine,Metro Clinics,Medicaid,2,1,3,1,53.7,1,5429.46,0
+P101537,25,F,Family Medicine,Metro Clinics,Medicaid,2,1,0,2,56.0,3,4563.62,0
+P101538,68,M,Endocrinology,North Care,Commercial,5,2,0,2,57.1,2,7395.74,1
+P101539,62,M,Family Medicine,North Care,Commercial,3,1,1,2,32.2,1,5315.22,0
+P101540,52,M,Cardiology,Unity Physicians,Medicare,5,5,1,0,57.1,1,8687.82,1
+P101541,35,F,Family Medicine,Metro Clinics,Commercial,4,1,3,3,46.8,1,6111.75,0
+P101542,24,M,Orthopedics,Prime Health,Commercial,4,2,0,3,65.6,4,7162.28,1
+P101543,58,F,Orthopedics,Metro Clinics,Commercial,6,3,2,0,32.5,0,7559.49,1
+P101544,34,F,Cardiology,North Care,Commercial,6,2,1,0,70.7,3,6751.14,0
+P101545,60,F,Internal Medicine,Unity Physicians,Medicare,5,2,2,4,77.2,0,8093.63,0
+P101546,67,M,Cardiology,Metro Clinics,Commercial,1,1,1,4,52.1,0,7219.88,0
+P101547,79,M,Endocrinology,Prime Health,Medicare,3,2,3,3,57.3,1,7443.86,1
+P101548,53,F,Family Medicine,Unity Physicians,Commercial,4,1,1,1,64.1,1,4811.08,0
+P101549,18,F,Family Medicine,Prime Health,Medicare,3,0,2,4,31.5,0,4431.82,0
+P101550,38,F,Internal Medicine,Metro Clinics,Medicare,6,1,2,0,41.2,1,5045.29,0
+P101551,79,M,Endocrinology,Metro Clinics,Medicaid,0,1,3,2,53.3,0,6735.57,1
+P101552,56,M,Endocrinology,Metro Clinics,Commercial,5,2,3,0,86.5,0,6642.08,1
+P101553,62,F,Family Medicine,Metro Clinics,Medicare,4,0,3,2,28.5,0,5587.06,1
+P101554,50,M,Cardiology,North Care,Medicaid,3,0,3,0,79.5,1,5620.39,0
+P101555,29,M,Family Medicine,Unity Physicians,Commercial,2,0,1,4,46.5,2,5237.38,0
+P101556,82,F,Orthopedics,Unity Physicians,Commercial,9,1,1,3,49.4,2,8557.45,0
+P101557,73,M,Family Medicine,North Care,Commercial,2,1,1,1,71.9,1,4913.68,0
+P101558,89,F,Endocrinology,Metro Clinics,Medicaid,3,2,3,4,86.4,1,9805.35,0
+P101559,79,M,Internal Medicine,North Care,Commercial,8,0,1,1,57.6,2,5216.65,1
+P101560,38,M,Internal Medicine,Prime Health,Commercial,1,1,2,2,71.0,1,6015.1,0
+P101561,36,M,Cardiology,North Care,Medicaid,4,3,2,1,33.4,1,7566.27,1
+P101562,35,F,Internal Medicine,Metro Clinics,Commercial,7,0,1,4,40.5,2,5735.41,0
+P101563,84,M,Cardiology,North Care,Commercial,10,2,0,3,25.7,1,7493.45,1
+P101564,58,M,Family Medicine,Unity Physicians,Medicare,3,1,1,5,40.7,0,6214.75,0
+P101565,50,M,Internal Medicine,Unity Physicians,Commercial,6,3,2,2,60.2,1,8509.22,1
+P101566,87,M,Orthopedics,North Care,Commercial,1,2,1,0,53.8,0,6337.88,0
+P101567,61,F,Internal Medicine,Metro Clinics,Commercial,3,1,4,2,81.1,2,7001.02,1
+P101568,83,F,Internal Medicine,North Care,Medicare,4,0,4,5,87.0,0,8814.54,1
+P101569,88,M,Cardiology,Unity Physicians,Medicare,7,1,0,2,47.5,1,5754.48,0
+P101570,23,F,Internal Medicine,North Care,Commercial,7,0,0,0,37.8,1,2775.76,0
+P101571,44,M,Endocrinology,Unity Physicians,Medicare,4,1,0,3,70.9,3,6998.43,0
+P101572,70,F,Family Medicine,North Care,Medicaid,6,1,1,3,72.8,1,6181.45,1
+P101573,76,M,Family Medicine,Unity Physicians,Commercial,3,2,3,1,57.9,4,6958.48,0
+P101574,28,F,Orthopedics,Unity Physicians,Medicaid,1,1,1,2,62.7,1,6304.05,1
+P101575,40,F,Internal Medicine,Unity Physicians,Medicaid,3,0,4,1,59.9,4,6036.67,0
+P101576,57,M,Family Medicine,Metro Clinics,Commercial,4,0,3,3,32.2,2,5669.39,0
+P101577,75,M,Cardiology,Prime Health,Medicare,4,0,3,2,28.1,0,6605.75,0
+P101578,26,F,Internal Medicine,Metro Clinics,Medicaid,7,0,0,0,49.1,1,3925.69,0
+P101579,61,F,Internal Medicine,Metro Clinics,Medicare,6,4,5,2,46.4,3,9550.14,1
+P101580,39,M,Endocrinology,Prime Health,Medicare,5,0,2,1,55.0,1,4688.23,0
+P101581,33,F,Orthopedics,Prime Health,Commercial,8,0,3,5,47.6,1,8393.14,0
+P101582,55,F,Internal Medicine,Unity Physicians,Medicaid,4,2,1,4,19.3,2,7661.54,1
+P101583,47,F,Internal Medicine,Metro Clinics,Commercial,1,0,4,2,12.0,5,6013.25,1
+P101584,63,F,Orthopedics,North Care,Medicare,3,2,0,2,63.3,1,7272.73,0
+P101585,40,M,Endocrinology,North Care,Medicaid,4,1,1,4,38.1,0,5797.45,0
+P101586,77,M,Endocrinology,North Care,Commercial,4,1,2,2,45.8,1,6162.38,0
+P101587,23,F,Internal Medicine,Unity Physicians,Medicare,6,2,1,4,40.0,1,7151.07,0
+P101588,80,F,Internal Medicine,Prime Health,Medicare,2,0,0,5,33.6,0,6067.66,0
+P101589,20,M,Endocrinology,Unity Physicians,Medicaid,6,0,1,1,33.1,0,3690.36,0
+P101590,70,M,Cardiology,Prime Health,Commercial,2,0,3,5,68.4,1,8386.05,0
+P101591,42,M,Family Medicine,Prime Health,Medicare,2,0,1,5,45.7,1,6711.07,1
+P101592,45,M,Cardiology,Metro Clinics,Commercial,6,0,2,3,61.4,2,6717.81,0
+P101593,19,M,Family Medicine,Prime Health,Commercial,2,3,2,2,63.8,0,6802.38,0
+P101594,68,M,Family Medicine,Prime Health,Commercial,9,2,1,3,55.7,1,7817.93,0
+P101595,29,M,Cardiology,North Care,Medicare,3,0,1,2,64.4,1,5626.3,1
+P101596,65,M,Internal Medicine,Prime Health,Medicare,3,0,1,1,50.3,0,4134.62,0
+P101597,70,F,Cardiology,Metro Clinics,Commercial,3,1,2,3,74.5,0,7688.87,0
+P101598,78,F,Endocrinology,North Care,Commercial,6,0,2,0,64.8,0,4925.4,0
+P101599,68,M,Orthopedics,Prime Health,Commercial,1,1,2,2,67.2,0,7986.17,0
+P101600,39,M,Internal Medicine,Prime Health,Medicaid,0,2,3,2,33.1,0,6403.46,1
+P101601,71,F,Cardiology,Prime Health,Commercial,7,1,3,0,54.7,3,6899.13,0
+P101602,77,M,Orthopedics,Metro Clinics,Medicare,5,2,1,3,17.0,0,8683.97,1
+P101603,40,F,Orthopedics,Metro Clinics,Medicare,3,4,1,2,75.2,1,8691.4,1
+P101604,26,M,Endocrinology,Prime Health,Medicaid,3,0,3,5,38.8,2,7234.24,0
+P101605,82,F,Internal Medicine,Unity Physicians,Medicare,5,0,4,2,41.3,3,7302.57,1
+P101606,28,F,Cardiology,Metro Clinics,Commercial,4,5,3,2,25.4,0,9147.75,1
+P101607,60,F,Orthopedics,Metro Clinics,Commercial,7,0,1,1,49.3,1,5849.04,0
+P101608,35,F,Family Medicine,Unity Physicians,Commercial,5,1,3,2,45.2,1,6057.41,0
+P101609,27,F,Internal Medicine,North Care,Medicare,8,0,0,2,82.8,0,4547.62,0
+P101610,73,F,Endocrinology,Prime Health,Commercial,4,2,1,4,65.5,2,8805.48,1
+P101611,28,F,Family Medicine,Prime Health,Commercial,2,3,3,2,40.7,0,6399.83,0
+P101612,66,F,Cardiology,Unity Physicians,Commercial,6,1,2,6,20.0,1,9523.12,0
+P101613,67,M,Orthopedics,North Care,Commercial,3,3,3,3,8.9,0,9391.31,1
+P101614,22,M,Family Medicine,North Care,Commercial,4,0,2,1,31.5,1,3823.73,0
+P101615,30,F,Cardiology,Metro Clinics,Commercial,4,1,2,0,26.0,0,4735.92,0
+P101616,75,F,Cardiology,North Care,Commercial,4,0,2,3,56.3,1,7496.67,0
+P101617,54,M,Family Medicine,Metro Clinics,Medicare,5,4,0,0,47.4,2,6339.24,0
+P101618,26,F,Family Medicine,Metro Clinics,Commercial,3,0,4,3,50.3,0,4224.99,0
+P101619,89,M,Cardiology,Metro Clinics,Medicare,5,0,3,4,32.9,3,8039.72,0
+P101620,37,M,Family Medicine,Prime Health,Medicare,3,1,4,4,52.7,1,7215.9,1
+P101621,18,M,Internal Medicine,Unity Physicians,Medicare,2,0,4,1,24.4,2,4798.69,0
+P101622,84,F,Internal Medicine,Unity Physicians,Commercial,3,1,1,4,48.4,3,7905.66,0
+P101623,19,M,Orthopedics,North Care,Medicare,6,1,5,3,64.9,0,9030.34,1
+P101624,57,M,Internal Medicine,Prime Health,Commercial,1,0,1,1,43.4,2,4621.46,1
+P101625,89,M,Orthopedics,Prime Health,Commercial,0,2,1,2,58.0,3,7324.26,0
+P101626,59,M,Internal Medicine,Prime Health,Commercial,6,0,2,3,14.4,1,5923.86,1
+P101627,60,F,Cardiology,Unity Physicians,Medicaid,1,2,2,1,13.0,1,6782.32,0
+P101628,45,F,Cardiology,Prime Health,Commercial,6,1,4,3,55.9,2,8355.44,0
+P101629,27,F,Orthopedics,North Care,Medicare,2,0,1,5,68.8,1,7362.98,0
+P101630,59,F,Cardiology,North Care,Commercial,6,0,4,4,45.7,1,7932.7,0
+P101631,82,F,Internal Medicine,Unity Physicians,Medicare,6,2,1,2,88.6,0,7838.89,1
+P101632,24,M,Internal Medicine,Unity Physicians,Commercial,3,2,2,3,24.0,1,6318.73,1
+P101633,81,F,Family Medicine,Metro Clinics,Medicare,3,0,2,1,37.8,3,5208.74,0
+P101634,47,F,Internal Medicine,North Care,Commercial,6,0,4,1,52.5,0,5757.42,1
+P101635,56,F,Cardiology,Prime Health,Commercial,6,0,2,0,58.4,0,5130.49,0
+P101636,29,M,Family Medicine,Prime Health,Medicare,9,3,2,3,39.5,0,7509.64,0
+P101637,62,F,Orthopedics,Unity Physicians,Commercial,4,2,3,4,30.9,2,9487.47,0
+P101638,31,M,Orthopedics,Prime Health,Commercial,6,0,2,2,61.2,1,6863.32,0
+P101639,37,M,Orthopedics,Prime Health,Medicare,2,1,1,1,52.4,1,6035.49,0
+P101640,69,F,Internal Medicine,Metro Clinics,Medicaid,4,0,1,2,43.8,0,5523.49,1
+P101641,21,F,Cardiology,North Care,Commercial,5,1,1,5,59.0,0,7160.43,0
+P101642,50,M,Cardiology,Metro Clinics,Medicare,6,0,3,4,47.5,1,7279.35,0
+P101643,60,M,Orthopedics,Prime Health,Commercial,6,1,2,2,47.5,1,7435.09,0
+P101644,27,M,Endocrinology,North Care,Medicare,4,2,0,6,46.8,0,8007.38,0
+P101645,39,F,Family Medicine,Unity Physicians,Medicare,4,0,3,7,35.2,2,8006.99,1
+P101646,42,F,Family Medicine,North Care,Medicare,4,1,2,1,33.4,1,4386.29,0
+P101647,65,M,Family Medicine,Unity Physicians,Commercial,3,0,0,2,40.5,1,4498.22,0
+P101648,88,F,Family Medicine,Metro Clinics,Commercial,3,2,3,4,50.6,1,8110.06,0
+P101649,78,F,Internal Medicine,Prime Health,Medicare,2,0,4,1,16.3,2,5939.14,1
+P101650,31,F,Family Medicine,Metro Clinics,Medicare,3,1,0,4,67.0,1,5806.62,0
+P101651,19,M,Internal Medicine,North Care,Medicare,8,1,2,2,50.3,1,5795.55,0
+P101652,21,F,Cardiology,Prime Health,Commercial,8,0,2,3,30.8,3,6243.21,0
+P101653,60,M,Internal Medicine,North Care,Commercial,1,2,2,1,79.1,1,6542.47,1
+P101654,29,M,Orthopedics,Unity Physicians,Medicare,3,1,1,1,50.8,0,5564.82,0
+P101655,34,F,Orthopedics,Unity Physicians,Commercial,5,0,2,0,26.0,3,4695.37,0
+P101656,79,M,Endocrinology,Metro Clinics,Medicaid,2,1,1,5,78.3,0,8212.43,0
+P101657,80,M,Orthopedics,Prime Health,Medicare,4,1,0,4,74.4,0,8555.47,0
+P101658,78,F,Cardiology,Metro Clinics,Medicare,4,1,0,4,33.6,1,7671.43,0
+P101659,36,F,Cardiology,Unity Physicians,Commercial,2,2,1,3,44.2,0,7014.41,0
+P101660,62,M,Cardiology,Unity Physicians,Commercial,3,2,1,0,41.8,0,5587.63,1
+P101661,61,M,Cardiology,North Care,Medicaid,2,3,1,1,16.0,1,6811.58,1
+P101662,31,M,Endocrinology,Metro Clinics,Medicare,7,0,2,2,55.8,2,5585.02,1
+P101663,57,F,Cardiology,Metro Clinics,Commercial,5,0,3,0,65.2,3,6028.12,0
+P101664,55,M,Orthopedics,Metro Clinics,Medicaid,5,0,0,0,61.8,0,5056.18,0
+P101665,46,F,Family Medicine,Prime Health,Commercial,3,0,1,1,50.6,0,3591.99,0
+P101666,72,M,Cardiology,Unity Physicians,Medicare,1,1,1,2,67.0,3,6215.07,1
+P101667,66,F,Orthopedics,North Care,Commercial,5,0,2,2,29.6,2,6993.02,0
+P101668,56,M,Orthopedics,Unity Physicians,Medicaid,3,0,1,4,82.7,0,7509.28,0
+P101669,70,M,Family Medicine,Unity Physicians,Medicaid,2,1,2,6,36.1,1,7853.17,1
+P101670,72,F,Cardiology,Metro Clinics,Commercial,4,0,2,4,38.1,1,6863.45,0
+P101671,58,M,Internal Medicine,Unity Physicians,Commercial,2,2,2,2,39.6,1,6286.27,1
+P101672,37,M,Family Medicine,Metro Clinics,Medicare,2,1,0,6,38.3,3,6499.45,0
+P101673,72,M,Endocrinology,Metro Clinics,Commercial,2,2,1,0,46.5,2,5500.52,1
+P101674,69,M,Internal Medicine,North Care,Commercial,6,1,1,0,45.8,1,4875.55,1
+P101675,88,F,Orthopedics,Metro Clinics,Medicare,5,0,2,1,52.3,1,6158.91,0
+P101676,28,F,Internal Medicine,North Care,Commercial,4,1,2,4,35.3,2,7628.26,0
+P101677,48,F,Orthopedics,Prime Health,Medicaid,3,0,3,3,53.0,0,7660.84,0
+P101678,84,F,Cardiology,Metro Clinics,Medicare,8,2,0,0,30.4,0,6207.67,1
+P101679,55,F,Orthopedics,Unity Physicians,Commercial,2,2,4,1,63.2,0,7884.94,0
+P101680,85,F,Cardiology,Metro Clinics,Commercial,3,3,0,0,63.0,0,7486.61,1
+P101681,18,F,Endocrinology,Unity Physicians,Medicaid,8,3,1,0,49.9,1,6532.31,1
+P101682,20,F,Orthopedics,Unity Physicians,Medicare,5,2,1,5,38.3,3,8483.63,1
+P101683,75,F,Internal Medicine,Unity Physicians,Medicaid,5,1,2,2,55.6,1,6786.27,1
+P101684,43,F,Cardiology,Metro Clinics,Commercial,4,2,2,5,34.0,0,8479.04,0
+P101685,55,F,Orthopedics,North Care,Commercial,5,1,4,1,50.6,0,7209.46,0
+P101686,48,M,Orthopedics,Prime Health,Medicare,4,1,2,3,47.3,0,7335.41,0
+P101687,47,M,Endocrinology,Unity Physicians,Commercial,6,0,1,3,97.3,3,6629.33,1
+P101688,85,F,Internal Medicine,Prime Health,Commercial,10,2,0,4,27.9,4,8589.09,0
+P101689,24,M,Cardiology,Metro Clinics,Medicare,5,0,2,3,2.0,1,5662.56,0
+P101690,73,M,Internal Medicine,Unity Physicians,Commercial,3,2,0,4,38.5,0,7721.27,0
+P101691,82,F,Endocrinology,North Care,Commercial,3,1,2,3,19.1,3,6842.44,0
+P101692,65,F,Cardiology,Unity Physicians,Commercial,3,1,2,0,36.9,0,5829.57,0
+P101693,46,M,Cardiology,Prime Health,Commercial,4,0,5,4,26.6,0,7277.2,0
+P101694,29,F,Orthopedics,Prime Health,Commercial,1,1,0,2,33.7,4,6051.14,1
+P101695,67,M,Endocrinology,North Care,Commercial,3,1,2,1,30.8,1,6032.94,0
+P101696,51,F,Endocrinology,Metro Clinics,Medicaid,6,0,3,4,67.3,0,7433.21,1
+P101697,28,M,Orthopedics,Prime Health,Commercial,2,2,5,4,49.1,1,9306.65,0
+P101698,43,M,Family Medicine,Metro Clinics,Commercial,2,1,0,1,69.4,2,4470.72,1
+P101699,87,M,Internal Medicine,Prime Health,Medicaid,1,1,0,2,50.7,2,6545.32,0
+P101700,37,M,Orthopedics,Metro Clinics,Medicare,6,1,3,0,66.7,2,6429.72,0
+P101701,30,M,Orthopedics,Prime Health,Commercial,4,3,2,0,44.6,0,7021.82,0
+P101702,67,F,Cardiology,North Care,Medicaid,2,0,1,2,78.7,0,6296.43,1
+P101703,32,M,Internal Medicine,Prime Health,Medicaid,1,0,2,4,58.5,0,5672.79,0
+P101704,84,F,Internal Medicine,North Care,Medicare,4,1,3,1,36.0,1,7048.15,1
+P101705,79,F,Cardiology,Metro Clinics,Medicare,7,1,0,5,61.1,2,9484.49,0
+P101706,88,F,Internal Medicine,Metro Clinics,Medicare,3,2,0,2,50.5,1,7057.61,0
+P101707,83,F,Cardiology,North Care,Medicaid,4,4,1,2,46.4,1,9389.26,1
+P101708,35,F,Endocrinology,North Care,Medicare,2,1,4,2,51.7,0,5658.92,0
+P101709,33,M,Cardiology,Metro Clinics,Medicaid,4,2,5,4,63.5,4,9427.63,1
+P101710,42,F,Orthopedics,Unity Physicians,Commercial,3,0,2,1,11.9,0,4945.02,0
+P101711,51,M,Family Medicine,Metro Clinics,Medicare,5,1,1,2,43.7,3,5289.3,0
+P101712,81,F,Internal Medicine,Unity Physicians,Medicaid,6,2,1,1,62.3,1,6985.95,1
+P101713,70,F,Orthopedics,Unity Physicians,Commercial,4,0,3,1,54.5,1,5485.07,0
+P101714,64,M,Family Medicine,Prime Health,Commercial,3,1,5,2,29.7,1,6886.16,0
+P101715,81,M,Endocrinology,Prime Health,Medicare,1,3,3,2,7.4,2,7826.5,1
+P101716,64,M,Orthopedics,Unity Physicians,Medicare,1,1,2,4,80.6,1,8312.48,0
+P101717,45,M,Orthopedics,Metro Clinics,Medicare,1,1,3,2,46.6,0,7661.84,1
+P101718,47,M,Endocrinology,Prime Health,Medicaid,2,1,0,3,77.3,3,6260.37,0
+P101719,55,F,Endocrinology,Prime Health,Commercial,5,0,1,3,64.3,1,5354.89,0
+P101720,24,M,Internal Medicine,Unity Physicians,Medicare,5,1,0,5,35.7,1,6603.18,1
+P101721,71,M,Family Medicine,North Care,Medicare,2,0,2,2,5.0,2,4850.87,0
+P101722,64,M,Family Medicine,Unity Physicians,Commercial,0,1,1,2,41.7,2,5082.83,0
+P101723,70,M,Orthopedics,North Care,Commercial,7,0,0,4,49.3,2,8442.12,0
+P101724,56,F,Family Medicine,Unity Physicians,Medicare,6,0,3,2,58.1,2,5889.24,0
+P101725,74,M,Internal Medicine,Metro Clinics,Medicare,2,0,3,3,30.0,0,6567.92,0
+P101726,86,F,Family Medicine,Metro Clinics,Medicare,5,2,1,7,53.2,2,9715.63,1
+P101727,59,M,Internal Medicine,North Care,Medicare,3,1,4,1,53.2,2,7068.63,0
+P101728,49,F,Family Medicine,Unity Physicians,Medicare,3,1,2,5,67.7,0,7042.05,1
+P101729,25,F,Family Medicine,Prime Health,Commercial,3,1,3,1,44.5,1,4378.63,0
+P101730,74,F,Orthopedics,Prime Health,Commercial,1,0,1,5,58.0,1,8214.3,0
+P101731,83,M,Internal Medicine,Unity Physicians,Medicare,4,2,1,4,55.2,0,8116.11,1
+P101732,68,F,Orthopedics,Metro Clinics,Medicare,3,4,1,3,65.8,1,10091.69,1
+P101733,80,F,Endocrinology,Unity Physicians,Medicaid,1,1,2,2,35.2,2,6185.72,0
+P101734,80,F,Cardiology,Unity Physicians,Commercial,3,1,4,2,0.0,0,7322.08,0
+P101735,75,M,Internal Medicine,Unity Physicians,Medicare,4,1,5,1,45.7,0,6270.69,0
+P101736,54,F,Orthopedics,Unity Physicians,Medicaid,4,1,1,2,45.8,1,6529.69,0
+P101737,25,M,Orthopedics,Prime Health,Commercial,3,0,2,2,29.2,0,5148.54,0
+P101738,18,F,Cardiology,Metro Clinics,Medicare,4,0,3,3,22.9,0,6047.18,0
+P101739,32,M,Family Medicine,Unity Physicians,Medicaid,2,0,1,0,39.7,1,2578.71,0
+P101740,49,M,Internal Medicine,Unity Physicians,Commercial,8,1,1,2,47.9,1,5467.67,1
+P101741,71,M,Family Medicine,North Care,Medicare,7,1,4,5,51.7,2,8591.1,0
+P101742,50,F,Cardiology,Prime Health,Medicare,3,2,2,4,8.9,1,8136.2,0
+P101743,19,M,Internal Medicine,Prime Health,Commercial,4,3,3,2,18.4,2,7135.23,1
+P101744,33,F,Internal Medicine,Unity Physicians,Medicaid,4,0,2,7,70.3,2,7929.57,1
+P101745,88,F,Family Medicine,North Care,Commercial,3,2,2,1,46.6,1,6618.89,0
+P101746,89,M,Internal Medicine,Prime Health,Commercial,4,0,2,2,50.0,0,6548.16,0
+P101747,45,M,Endocrinology,Prime Health,Commercial,3,0,2,0,26.0,1,4275.53,0
+P101748,75,F,Orthopedics,Unity Physicians,Medicaid,6,1,2,2,49.9,2,6945.8,1
+P101749,69,M,Family Medicine,North Care,Commercial,1,2,1,6,43.2,2,8345.26,1
+P101750,85,M,Orthopedics,Unity Physicians,Medicare,4,0,0,2,38.9,2,6220.07,0
+P101751,81,F,Endocrinology,Unity Physicians,Commercial,6,0,3,0,23.7,2,4528.1,0
+P101752,63,F,Cardiology,Unity Physicians,Medicare,4,0,2,4,34.4,2,6770.63,0
+P101753,46,F,Cardiology,North Care,Medicare,1,4,1,3,85.5,2,9513.63,1
+P101754,63,F,Family Medicine,Unity Physicians,Commercial,0,1,1,4,43.7,1,6172.67,1
+P101755,40,F,Endocrinology,Prime Health,Commercial,4,1,1,2,64.2,0,5662.65,0
+P101756,43,F,Orthopedics,Prime Health,Commercial,4,0,2,0,46.5,1,4851.96,0
+P101757,61,M,Cardiology,North Care,Commercial,3,2,0,2,44.4,4,7573.71,1
+P101758,59,M,Internal Medicine,Prime Health,Commercial,1,0,2,3,38.6,1,5193.28,0
+P101759,59,M,Orthopedics,Prime Health,Medicare,8,2,0,2,74.2,0,7317.23,1
+P101760,45,M,Orthopedics,North Care,Commercial,2,0,2,3,56.7,0,6453.3,0
+P101761,47,M,Family Medicine,Metro Clinics,Commercial,3,0,2,1,35.8,2,3565.31,1
+P101762,18,M,Family Medicine,Unity Physicians,Medicare,5,2,3,3,42.9,3,6606.14,0
+P101763,61,F,Orthopedics,Prime Health,Medicaid,4,1,0,2,69.4,1,7175.43,1
+P101764,59,F,Family Medicine,North Care,Medicare,3,1,3,1,0.0,2,4704.29,1
+P101765,85,M,Endocrinology,Unity Physicians,Medicaid,2,2,1,3,55.6,1,7879.55,1
+P101766,54,M,Orthopedics,North Care,Medicare,4,0,2,2,59.7,1,6822.38,0
+P101767,51,M,Internal Medicine,Prime Health,Medicaid,4,0,3,3,36.5,3,6418.63,0
+P101768,22,F,Internal Medicine,North Care,Commercial,7,0,1,4,52.8,3,5652.03,1
+P101769,32,F,Orthopedics,North Care,Medicare,6,2,2,3,59.0,0,8159.37,0
+P101770,42,F,Internal Medicine,Metro Clinics,Commercial,6,1,2,0,27.8,0,3745.28,0
+P101771,45,F,Cardiology,Prime Health,Medicare,2,2,3,1,65.2,0,6750.84,1
+P101772,44,M,Family Medicine,North Care,Medicaid,1,1,3,1,55.4,1,5194.1,0
+P101773,46,M,Family Medicine,Prime Health,Medicare,3,0,3,1,47.2,2,5022.22,1
+P101774,73,F,Internal Medicine,North Care,Commercial,6,1,3,1,51.9,0,6306.1,1
+P101775,27,M,Endocrinology,Unity Physicians,Medicare,5,0,1,4,62.7,1,5785.21,0
+P101776,41,M,Internal Medicine,Prime Health,Medicare,5,2,1,4,91.7,1,7653.19,0
+P101777,29,F,Cardiology,North Care,Commercial,5,0,1,2,61.0,0,5096.68,1
+P101778,40,F,Internal Medicine,Prime Health,Commercial,6,0,1,3,64.6,0,5814.85,1
+P101779,67,M,Family Medicine,Metro Clinics,Medicare,3,0,0,3,53.5,3,5388.04,0
+P101780,21,F,Orthopedics,Unity Physicians,Commercial,3,1,1,2,84.2,0,6329.59,1
+P101781,42,M,Family Medicine,Unity Physicians,Commercial,6,2,3,4,23.6,1,7731.21,0
+P101782,19,M,Orthopedics,Metro Clinics,Medicaid,5,0,0,1,18.7,1,4226.61,0
+P101783,86,F,Cardiology,Prime Health,Medicaid,4,4,3,2,52.8,1,9307.66,0
+P101784,70,M,Internal Medicine,Prime Health,Commercial,5,0,1,0,61.9,1,4048.67,0
+P101785,35,M,Internal Medicine,Metro Clinics,Medicaid,2,3,1,0,3.7,0,5075.07,0
+P101786,32,M,Orthopedics,Unity Physicians,Medicaid,2,0,1,0,49.9,0,3685.21,0
+P101787,25,M,Family Medicine,North Care,Medicare,4,2,1,1,46.8,0,4549.21,0
+P101788,52,M,Endocrinology,Metro Clinics,Medicare,6,2,2,2,63.4,3,7531.14,1
+P101789,72,F,Internal Medicine,Metro Clinics,Medicaid,1,0,3,2,57.7,2,5725.06,0
+P101790,60,M,Orthopedics,Prime Health,Medicare,4,2,3,2,17.5,0,7122.9,1
+P101791,81,M,Orthopedics,Prime Health,Commercial,0,0,2,2,30.6,1,5875.29,0
+P101792,42,M,Orthopedics,Unity Physicians,Commercial,2,0,2,5,35.5,0,6648.11,0
+P101793,38,F,Internal Medicine,Unity Physicians,Commercial,3,1,0,0,63.3,1,4318.25,1
+P101794,52,M,Cardiology,North Care,Commercial,4,0,3,0,56.7,1,5535.39,1
+P101795,32,F,Family Medicine,North Care,Commercial,4,1,2,1,38.8,2,4427.75,0
+P101796,88,F,Family Medicine,Metro Clinics,Medicare,5,3,2,2,52.6,0,7078.26,1
+P101797,31,F,Endocrinology,Metro Clinics,Commercial,4,0,0,3,31.0,2,5326.52,0
+P101798,52,F,Cardiology,Metro Clinics,Commercial,3,1,2,3,86.9,1,7794.94,1
+P101799,55,M,Family Medicine,Prime Health,Medicaid,4,0,3,4,60.3,0,6165.18,1
+P101800,22,F,Cardiology,Unity Physicians,Commercial,1,1,2,2,64.2,1,6551.25,0
+P101801,51,F,Family Medicine,Unity Physicians,Medicare,3,0,0,2,74.8,2,4560.64,0
+P101802,50,F,Cardiology,Prime Health,Medicare,3,1,1,5,68.3,0,8046.81,1
+P101803,36,F,Orthopedics,Metro Clinics,Medicaid,0,0,1,0,50.6,2,4038.41,0
+P101804,27,M,Cardiology,Prime Health,Commercial,6,0,4,2,46.7,0,5699.9,0
+P101805,21,F,Family Medicine,North Care,Commercial,5,0,1,3,73.2,2,4428.37,0
+P101806,18,M,Cardiology,North Care,Medicare,2,1,0,6,50.5,1,8203.21,0
+P101807,52,F,Cardiology,Metro Clinics,Medicare,1,0,3,0,36.5,0,4372.97,0
+P101808,24,M,Family Medicine,North Care,Medicaid,4,2,2,2,85.4,0,6102.87,0
+P101809,87,M,Cardiology,Unity Physicians,Commercial,4,1,5,0,33.2,1,7368.25,1
+P101810,35,F,Family Medicine,Prime Health,Commercial,5,2,2,0,18.8,1,4617.27,0
+P101811,64,F,Cardiology,Metro Clinics,Commercial,4,0,1,2,67.9,2,6165.1,0
+P101812,66,M,Endocrinology,Metro Clinics,Medicare,4,0,0,4,36.8,0,5718.98,0
+P101813,53,F,Orthopedics,Prime Health,Commercial,2,1,3,4,57.8,0,8559.58,0
+P101814,81,F,Endocrinology,Unity Physicians,Commercial,4,1,1,1,82.7,1,5784.48,0
+P101815,25,F,Cardiology,Metro Clinics,Medicare,1,1,2,3,25.3,1,6037.39,0
+P101816,34,F,Family Medicine,Metro Clinics,Commercial,8,1,1,2,49.3,2,4502.11,0
+P101817,36,M,Cardiology,Metro Clinics,Commercial,5,2,2,3,76.7,1,7343.18,1
+P101818,27,F,Internal Medicine,Unity Physicians,Commercial,3,4,1,4,62.3,1,8024.38,1
+P101819,39,F,Orthopedics,Prime Health,Medicaid,6,3,5,2,46.8,4,10385.1,1
+P101820,40,M,Cardiology,Unity Physicians,Medicare,3,0,1,4,93.0,1,6836.92,0
+P101821,73,M,Internal Medicine,Unity Physicians,Medicare,6,0,1,0,48.3,1,4752.56,0
+P101822,39,M,Orthopedics,Prime Health,Medicare,4,2,3,3,57.1,0,8591.15,1
+P101823,81,M,Internal Medicine,Metro Clinics,Medicaid,3,2,4,4,79.7,0,9408.44,0
+P101824,73,M,Internal Medicine,Prime Health,Commercial,6,1,1,4,67.7,2,7388.77,0
+P101825,82,F,Orthopedics,Metro Clinics,Commercial,5,2,1,0,73.8,0,7121.57,0
+P101826,25,F,Cardiology,Unity Physicians,Medicaid,2,2,3,2,33.8,1,7037.39,0
+P101827,88,F,Endocrinology,Metro Clinics,Medicare,8,2,1,3,72.1,0,9079.47,0
+P101828,62,M,Cardiology,Unity Physicians,Medicaid,4,0,3,3,53.1,3,7344.8,1
+P101829,88,F,Orthopedics,Unity Physicians,Medicare,0,0,2,3,36.6,3,7706.09,0
+P101830,43,F,Endocrinology,Metro Clinics,Medicare,2,1,2,5,54.0,0,7362.45,1
+P101831,86,M,Internal Medicine,Prime Health,Medicare,4,0,5,0,53.4,1,5827.9,0
+P101832,60,M,Orthopedics,Prime Health,Commercial,6,4,2,2,83.6,0,10131.01,1
+P101833,23,F,Cardiology,Metro Clinics,Medicaid,1,0,2,0,56.9,0,4803.43,0
+P101834,47,F,Orthopedics,Prime Health,Medicare,7,1,1,3,35.9,1,7401.6,1
+P101835,27,M,Endocrinology,Unity Physicians,Commercial,7,0,5,3,31.8,1,6534.39,1
+P101836,85,F,Cardiology,Unity Physicians,Commercial,5,1,1,8,49.1,4,10976.2,0
+P101837,39,M,Family Medicine,North Care,Commercial,5,1,2,4,25.8,0,6233.37,0
+P101838,34,F,Cardiology,Prime Health,Commercial,1,1,1,3,37.1,0,6863.8,0
+P101839,57,F,Family Medicine,North Care,Commercial,5,0,2,3,45.6,1,5890.07,0
+P101840,48,M,Family Medicine,North Care,Commercial,0,3,1,2,42.4,2,5899.37,0
+P101841,24,F,Internal Medicine,Prime Health,Medicaid,2,1,1,3,63.1,3,6589.08,1
+P101842,76,M,Orthopedics,Prime Health,Medicare,5,0,4,3,36.7,0,8238.54,0
+P101843,78,M,Orthopedics,Unity Physicians,Commercial,6,0,2,0,5.5,1,5804.16,0
+P101844,71,F,Family Medicine,Prime Health,Commercial,3,0,1,3,19.7,2,5312.36,1
+P101845,62,M,Family Medicine,Metro Clinics,Medicare,4,0,0,2,49.7,0,4575.72,0
+P101846,46,M,Cardiology,North Care,Medicare,4,0,1,5,39.4,0,7067.05,0
+P101847,57,F,Orthopedics,Metro Clinics,Commercial,1,2,6,2,27.7,1,8786.65,0
+P101848,55,M,Orthopedics,Unity Physicians,Medicaid,4,0,3,1,85.3,0,6617.29,0
+P101849,29,M,Orthopedics,North Care,Commercial,1,1,2,3,64.9,1,7114.42,1
+P101850,23,F,Endocrinology,North Care,Commercial,3,0,2,2,48.9,1,5027.35,0
+P101851,36,M,Internal Medicine,North Care,Commercial,3,2,2,2,54.2,1,6520.18,0
+P101852,50,M,Internal Medicine,Prime Health,Medicaid,3,1,3,0,45.2,1,5086.57,0
+P101853,29,F,Family Medicine,Prime Health,Medicaid,5,0,3,2,27.4,2,4788.16,0
+P101854,25,M,Cardiology,North Care,Medicare,7,1,1,1,68.6,2,5951.76,0
+P101855,79,M,Family Medicine,Unity Physicians,Medicare,2,0,4,2,65.3,0,5293.17,1
+P101856,44,M,Internal Medicine,Metro Clinics,Commercial,1,0,3,4,14.4,2,6624.57,0
+P101857,60,M,Endocrinology,Metro Clinics,Commercial,6,1,2,1,54.1,0,6018.37,0
+P101858,55,M,Family Medicine,North Care,Commercial,5,0,2,2,56.1,0,4728.6,0
+P101859,70,M,Internal Medicine,Metro Clinics,Medicaid,4,3,3,3,44.2,1,8936.88,1
+P101860,71,M,Endocrinology,Prime Health,Medicare,3,0,3,2,87.8,3,6718.36,1
+P101861,39,M,Internal Medicine,North Care,Commercial,3,1,3,7,85.8,1,9148.34,1
+P101862,79,F,Internal Medicine,North Care,Medicaid,5,1,1,3,43.2,0,6770.25,1
+P101863,44,M,Internal Medicine,Metro Clinics,Commercial,4,1,1,0,46.0,1,5016.25,1
+P101864,78,M,Cardiology,Prime Health,Commercial,3,0,2,1,43.9,0,5722.75,0
+P101865,47,M,Internal Medicine,Unity Physicians,Commercial,8,0,1,1,39.0,3,4633.65,0
+P101866,25,M,Internal Medicine,Unity Physicians,Medicaid,2,1,0,1,33.4,2,3960.07,0
+P101867,72,F,Cardiology,Metro Clinics,Commercial,4,1,2,3,59.1,1,8074.82,1
+P101868,20,M,Internal Medicine,Unity Physicians,Commercial,0,2,1,0,85.3,2,5145.31,1
+P101869,73,M,Family Medicine,Metro Clinics,Commercial,6,2,2,2,77.9,1,7592.59,1
+P101870,21,F,Orthopedics,Prime Health,Medicaid,5,1,3,4,64.2,4,8935.78,1
+P101871,32,F,Cardiology,Unity Physicians,Commercial,1,1,2,1,6.7,0,5164.73,0
+P101872,61,M,Internal Medicine,North Care,Medicare,5,0,0,4,16.4,2,6570.0,0
+P101873,85,M,Cardiology,Metro Clinics,Medicaid,2,2,1,0,69.2,1,6039.47,1
+P101874,47,F,Cardiology,Metro Clinics,Medicare,5,1,0,2,79.1,0,7108.06,0
+P101875,26,M,Internal Medicine,Prime Health,Commercial,5,2,3,1,60.0,3,7082.6,0
+P101876,34,M,Family Medicine,North Care,Commercial,6,2,0,3,44.5,1,6945.99,0
+P101877,82,M,Endocrinology,Metro Clinics,Commercial,4,1,3,0,74.3,1,5934.3,0
+P101878,70,F,Endocrinology,Metro Clinics,Medicare,3,2,1,6,63.6,1,9286.18,1
+P101879,25,M,Orthopedics,Metro Clinics,Medicaid,5,0,1,0,70.5,0,4689.75,0
+P101880,45,F,Orthopedics,North Care,Commercial,6,2,1,4,16.6,1,8542.62,0
+P101881,37,F,Cardiology,Metro Clinics,Commercial,5,1,5,4,56.2,1,9038.3,1
+P101882,30,M,Cardiology,Prime Health,Commercial,6,2,3,3,81.9,1,8655.89,1
+P101883,78,M,Family Medicine,North Care,Medicare,3,1,5,2,59.5,2,7719.57,0
+P101884,62,F,Family Medicine,Unity Physicians,Commercial,5,1,2,6,67.1,3,8568.48,1
+P101885,30,F,Family Medicine,Metro Clinics,Medicaid,4,1,4,7,50.7,3,8852.07,1
+P101886,64,F,Family Medicine,Metro Clinics,Commercial,4,1,1,2,51.9,0,5496.1,0
+P101887,47,F,Orthopedics,North Care,Commercial,6,1,0,3,75.2,2,7251.28,1
+P101888,22,M,Family Medicine,Metro Clinics,Medicare,6,1,2,1,37.9,2,4670.59,1
+P101889,50,F,Orthopedics,Metro Clinics,Medicaid,6,1,1,0,36.2,1,5037.96,0
+P101890,31,M,Orthopedics,Metro Clinics,Commercial,5,1,1,3,41.4,2,7077.17,0
+P101891,35,F,Family Medicine,Metro Clinics,Medicaid,5,1,1,3,50.4,1,5203.34,0
+P101892,81,M,Cardiology,Unity Physicians,Commercial,8,2,8,0,21.0,1,9116.81,1
+P101893,69,M,Internal Medicine,North Care,Medicare,4,0,1,3,63.2,0,5455.99,0
+P101894,27,M,Internal Medicine,North Care,Medicare,5,2,6,3,47.0,1,8482.27,1
+P101895,79,M,Orthopedics,Unity Physicians,Medicaid,4,0,1,1,65.4,0,6356.68,0
+P101896,59,F,Orthopedics,North Care,Medicare,2,0,0,1,11.9,1,4356.46,0
+P101897,80,F,Cardiology,Unity Physicians,Commercial,2,2,1,3,65.4,0,7561.48,1
+P101898,71,M,Cardiology,North Care,Medicare,7,3,3,5,74.1,1,11359.86,1
+P101899,42,F,Orthopedics,Metro Clinics,Commercial,9,0,4,3,57.9,1,8456.11,0
+P101900,56,M,Family Medicine,Prime Health,Commercial,4,0,3,4,50.5,1,6643.57,1
+P101901,56,F,Endocrinology,North Care,Commercial,5,1,2,1,65.6,1,5829.02,1
+P101902,69,F,Internal Medicine,Prime Health,Medicare,4,0,1,2,72.9,0,5204.93,1
+P101903,35,F,Cardiology,Metro Clinics,Medicaid,8,2,4,3,59.4,1,8760.21,0
+P101904,41,F,Internal Medicine,Unity Physicians,Medicare,4,1,1,0,60.8,3,4863.93,0
+P101905,35,M,Cardiology,Metro Clinics,Medicare,3,0,2,3,79.8,1,5837.43,0
+P101906,39,F,Internal Medicine,Prime Health,Commercial,8,1,2,3,63.7,2,6723.14,0
+P101907,29,F,Cardiology,Unity Physicians,Medicaid,5,0,1,2,35.6,2,5799.55,1
+P101908,20,M,Family Medicine,North Care,Commercial,4,2,4,3,72.8,2,7566.57,1
+P101909,85,M,Endocrinology,Prime Health,Commercial,6,1,2,2,47.8,0,7294.39,0
+P101910,23,F,Cardiology,Prime Health,Medicaid,3,3,5,1,50.6,0,8347.47,0
+P101911,81,F,Orthopedics,Unity Physicians,Medicaid,7,1,4,0,51.9,2,7625.82,0
+P101912,18,F,Cardiology,Unity Physicians,Commercial,4,1,1,2,67.4,2,5973.86,1
+P101913,73,M,Family Medicine,North Care,Medicare,3,1,4,5,81.5,1,9078.63,0
+P101914,41,F,Internal Medicine,Unity Physicians,Medicare,3,0,1,4,50.4,0,5996.26,0
+P101915,55,M,Orthopedics,Metro Clinics,Commercial,6,2,3,2,81.2,0,9039.37,0
+P101916,38,M,Cardiology,Prime Health,Medicaid,5,2,3,2,53.0,2,7824.59,1
+P101917,53,F,Internal Medicine,North Care,Commercial,1,1,2,2,75.2,1,6223.43,1
+P101918,50,M,Orthopedics,Prime Health,Medicare,6,0,2,2,53.6,0,6340.98,0
+P101919,56,M,Cardiology,Prime Health,Commercial,4,2,2,3,41.1,3,8229.81,1
+P101920,46,F,Endocrinology,Metro Clinics,Commercial,3,0,1,4,84.6,0,6018.94,0
+P101921,56,M,Endocrinology,North Care,Commercial,3,2,3,6,39.4,1,9320.89,0
+P101922,77,F,Internal Medicine,Prime Health,Commercial,4,1,0,1,38.2,0,4890.4,0
+P101923,49,F,Cardiology,Unity Physicians,Medicaid,3,1,2,3,27.4,2,6827.3,0
+P101924,44,F,Orthopedics,Metro Clinics,Medicare,3,0,1,3,72.8,1,6942.06,0
+P101925,27,F,Orthopedics,Unity Physicians,Commercial,5,2,0,2,77.1,1,6457.11,0
+P101926,43,F,Cardiology,North Care,Medicare,2,0,2,0,56.7,3,5109.37,1
+P101927,27,M,Orthopedics,Unity Physicians,Commercial,3,1,2,3,32.3,2,6704.92,0
+P101928,31,F,Orthopedics,North Care,Medicare,4,1,1,6,49.9,0,8057.66,1
+P101929,86,M,Family Medicine,North Care,Medicare,5,0,2,3,44.6,2,5958.34,1
+P101930,24,F,Endocrinology,Unity Physicians,Commercial,3,0,2,1,31.5,2,4498.34,1
+P101931,52,M,Cardiology,Prime Health,Medicare,7,0,2,2,41.2,2,5437.35,0
+P101932,78,F,Family Medicine,North Care,Commercial,4,0,0,0,59.1,2,3860.68,1
+P101933,86,F,Orthopedics,Prime Health,Medicaid,2,2,1,2,39.1,1,7755.38,0
+P101934,28,F,Endocrinology,Prime Health,Medicare,3,1,3,4,55.3,2,7009.54,0
+P101935,29,M,Internal Medicine,Unity Physicians,Commercial,4,0,4,1,18.0,0,4740.88,0
+P101936,44,M,Family Medicine,Metro Clinics,Commercial,4,1,0,0,80.2,1,3489.1,1
+P101937,57,M,Internal Medicine,North Care,Commercial,8,1,0,3,43.0,4,6734.49,1
+P101938,87,F,Internal Medicine,Unity Physicians,Medicaid,6,2,2,1,65.7,2,6924.0,1
+P101939,32,M,Cardiology,Unity Physicians,Medicaid,1,1,5,1,53.4,0,7376.93,1
+P101940,29,M,Cardiology,Metro Clinics,Medicaid,1,0,2,1,57.2,0,5052.96,0
+P101941,36,F,Family Medicine,Prime Health,Medicare,3,0,0,3,29.6,4,4661.79,0
+P101942,80,M,Internal Medicine,North Care,Medicaid,2,4,2,2,36.3,2,8153.53,1
+P101943,20,M,Endocrinology,Metro Clinics,Commercial,11,4,2,4,36.7,1,9200.19,1
+P101944,45,M,Orthopedics,North Care,Medicare,5,0,1,4,50.5,0,6852.32,0
+P101945,26,M,Family Medicine,Prime Health,Commercial,7,3,1,2,73.9,0,6661.56,0
+P101946,29,M,Cardiology,Unity Physicians,Medicaid,4,0,0,1,57.8,0,4385.02,0
+P101947,84,M,Orthopedics,North Care,Medicaid,10,4,2,3,33.8,3,11097.55,1
+P101948,18,F,Cardiology,Prime Health,Medicare,10,1,2,2,51.6,1,6800.12,0
+P101949,41,F,Family Medicine,North Care,Medicare,4,0,2,0,48.5,1,3532.06,0
+P101950,83,F,Internal Medicine,Metro Clinics,Medicaid,8,1,2,6,43.7,4,9775.39,1
+P101951,61,F,Orthopedics,Prime Health,Commercial,3,1,0,4,49.7,1,7269.23,0
+P101952,23,M,Internal Medicine,Unity Physicians,Medicare,3,0,3,1,63.7,1,4373.0,0
+P101953,51,F,Orthopedics,North Care,Medicare,3,1,4,0,37.0,4,7731.15,0
+P101954,87,F,Orthopedics,Unity Physicians,Medicare,6,1,0,2,43.8,0,7098.0,0
+P101955,46,M,Orthopedics,Metro Clinics,Medicare,7,2,3,1,67.7,1,8742.83,0
+P101956,56,F,Endocrinology,North Care,Commercial,6,0,2,2,58.4,2,5918.9,0
+P101957,56,M,Endocrinology,Unity Physicians,Commercial,8,0,3,0,73.0,0,6308.29,0
+P101958,65,F,Orthopedics,Unity Physicians,Medicaid,6,0,5,1,75.8,0,7601.44,1
+P101959,31,M,Internal Medicine,North Care,Medicare,1,0,5,2,25.5,1,6072.38,0
+P101960,78,M,Orthopedics,Prime Health,Medicare,7,0,1,2,55.2,1,6849.54,1
+P101961,89,F,Cardiology,Metro Clinics,Commercial,8,1,2,2,40.9,2,7858.77,0
+P101962,28,M,Internal Medicine,Prime Health,Commercial,6,0,1,2,28.4,1,4478.72,0
+P101963,76,M,Internal Medicine,North Care,Commercial,5,0,2,5,35.8,0,7060.48,1
+P101964,76,M,Orthopedics,Unity Physicians,Commercial,3,1,1,1,44.6,1,6855.3,0
+P101965,71,M,Internal Medicine,Metro Clinics,Commercial,3,2,4,1,44.7,3,7530.86,1
+P101966,44,M,Family Medicine,Prime Health,Commercial,6,1,0,0,39.1,2,4153.37,0
+P101967,51,F,Family Medicine,North Care,Commercial,4,1,1,1,49.8,4,5507.12,1
+P101968,78,M,Family Medicine,North Care,Commercial,5,2,5,0,94.0,3,8327.74,1
+P101969,29,F,Cardiology,Prime Health,Medicare,8,2,2,4,18.9,1,8257.27,1
+P101970,77,M,Family Medicine,Prime Health,Medicare,2,2,3,2,70.5,0,6447.61,0
+P101971,84,M,Family Medicine,Metro Clinics,Medicare,3,1,0,4,49.7,3,6630.32,0
+P101972,67,F,Orthopedics,Unity Physicians,Medicaid,4,0,0,5,42.1,2,7631.12,0
+P101973,42,M,Orthopedics,Prime Health,Medicare,5,1,1,1,13.7,3,5985.37,0
+P101974,58,M,Internal Medicine,Unity Physicians,Medicaid,3,0,2,2,63.7,0,5965.76,0
+P101975,21,F,Internal Medicine,North Care,Commercial,4,0,2,5,24.1,1,6651.69,0
+P101976,85,M,Endocrinology,North Care,Commercial,4,2,3,3,64.9,2,8720.83,1
+P101977,42,M,Family Medicine,Metro Clinics,Commercial,4,1,1,3,81.3,0,6793.64,1
+P101978,22,F,Endocrinology,Metro Clinics,Medicaid,3,2,1,4,26.9,2,6749.27,0
+P101979,75,F,Orthopedics,Unity Physicians,Medicaid,7,2,5,4,71.0,3,11204.92,1
+P101980,65,F,Cardiology,Prime Health,Commercial,2,0,3,3,50.5,1,6569.04,0
+P101981,62,M,Orthopedics,Metro Clinics,Medicaid,2,1,1,5,12.3,2,7469.93,1
+P101982,21,M,Internal Medicine,Prime Health,Commercial,1,1,1,2,28.3,1,4175.57,0
+P101983,72,M,Orthopedics,Unity Physicians,Medicare,2,3,1,3,53.2,1,9309.82,1
+P101984,63,F,Internal Medicine,Unity Physicians,Commercial,3,2,2,2,57.2,1,7307.0,1
+P101985,75,F,Orthopedics,North Care,Medicare,4,1,3,4,21.5,2,8474.58,1
+P101986,77,F,Cardiology,Metro Clinics,Commercial,5,1,2,1,50.6,1,6753.15,0
+P101987,33,F,Family Medicine,Unity Physicians,Medicare,7,0,1,0,64.8,0,3704.19,0
+P101988,33,F,Cardiology,North Care,Commercial,6,1,2,3,68.0,0,6346.65,1
+P101989,84,M,Endocrinology,Metro Clinics,Medicare,3,1,0,0,42.6,0,5302.08,0
+P101990,56,F,Orthopedics,Prime Health,Commercial,4,0,2,0,57.9,2,6063.81,0
+P101991,49,M,Orthopedics,North Care,Medicare,4,1,1,5,69.3,1,8887.81,0
+P101992,38,M,Endocrinology,Unity Physicians,Commercial,0,3,2,4,65.3,3,9088.43,1
+P101993,64,F,Cardiology,North Care,Commercial,2,0,1,2,66.0,1,5047.38,0
+P101994,72,M,Orthopedics,Unity Physicians,Medicare,3,1,2,0,52.0,1,6222.57,0
+P101995,18,F,Internal Medicine,Unity Physicians,Commercial,2,2,0,3,48.3,2,6456.95,0
+P101996,57,M,Family Medicine,North Care,Commercial,5,1,2,3,54.9,2,6561.99,0
+P101997,89,M,Internal Medicine,Metro Clinics,Commercial,1,1,1,3,36.3,0,6654.67,0
+P101998,38,M,Orthopedics,Prime Health,Medicare,3,1,1,3,70.0,1,7763.27,0
+P101999,38,M,Internal Medicine,Prime Health,Medicare,3,2,2,2,22.5,1,6425.45,1
+P102000,81,F,Internal Medicine,North Care,Commercial,2,3,3,2,40.9,0,7865.72,1
+P102001,22,M,Cardiology,Unity Physicians,Commercial,4,1,1,0,49.3,2,5077.88,0
+P102002,46,M,Family Medicine,North Care,Medicare,5,1,0,1,58.5,0,3561.6,0
+P102003,50,F,Internal Medicine,North Care,Medicaid,4,1,0,3,61.8,0,6047.74,0
+P102004,75,M,Orthopedics,Prime Health,Commercial,5,0,1,3,76.8,0,7551.45,0
+P102005,27,F,Endocrinology,Prime Health,Commercial,4,1,2,4,51.4,0,6783.18,1
+P102006,49,M,Orthopedics,Metro Clinics,Medicare,2,0,2,0,37.1,2,5551.81,0
+P102007,28,F,Internal Medicine,Unity Physicians,Commercial,3,1,2,0,47.4,0,4414.25,1
+P102008,74,M,Family Medicine,Unity Physicians,Commercial,4,2,2,2,44.3,0,6542.38,0
+P102009,63,F,Family Medicine,North Care,Commercial,3,0,5,0,59.4,1,5909.73,0
+P102010,53,M,Orthopedics,Unity Physicians,Medicaid,3,1,3,3,30.8,1,7360.46,0
+P102011,46,F,Internal Medicine,Prime Health,Medicare,1,0,1,0,46.8,1,4076.45,0
+P102012,29,F,Internal Medicine,Prime Health,Commercial,2,2,1,4,79.2,1,7817.59,1
+P102013,84,M,Internal Medicine,Unity Physicians,Commercial,2,1,2,1,53.2,1,6338.52,0
+P102014,64,F,Family Medicine,North Care,Commercial,4,1,2,5,31.0,2,7252.19,0
+P102015,40,M,Orthopedics,Prime Health,Commercial,6,1,1,3,43.9,2,7473.88,1
+P102016,47,F,Internal Medicine,Prime Health,Medicaid,12,0,3,0,9.8,2,4681.88,0
+P102017,70,F,Family Medicine,Metro Clinics,Commercial,2,0,1,6,48.9,1,6641.95,0
+P102018,69,M,Internal Medicine,Metro Clinics,Medicare,4,0,2,3,79.7,2,6840.98,0
+P102019,51,M,Cardiology,Metro Clinics,Medicaid,2,1,4,3,28.6,1,7217.75,0
+P102020,39,M,Orthopedics,Unity Physicians,Commercial,0,2,2,2,23.8,3,7134.27,1
+P102021,65,M,Endocrinology,Unity Physicians,Commercial,4,1,1,3,38.2,2,6197.6,1
+P102022,65,F,Orthopedics,Unity Physicians,Commercial,4,1,2,3,66.6,3,8680.37,0
+P102023,61,M,Internal Medicine,Metro Clinics,Medicare,6,1,2,1,80.7,1,6930.34,1
+P102024,23,M,Endocrinology,Unity Physicians,Commercial,1,0,1,2,58.1,2,5479.97,0
+P102025,52,M,Family Medicine,Metro Clinics,Medicare,4,0,2,3,26.9,0,4615.39,1
+P102026,62,M,Family Medicine,Prime Health,Commercial,4,1,1,3,49.6,0,5458.07,0
+P102027,86,F,Cardiology,Unity Physicians,Commercial,3,1,3,3,82.2,0,8374.41,0
+P102028,55,F,Cardiology,Unity Physicians,Commercial,1,0,1,3,44.4,1,6231.74,0
+P102029,42,M,Cardiology,Metro Clinics,Commercial,2,2,3,1,52.5,0,6719.2,0
+P102030,58,M,Endocrinology,Metro Clinics,Medicare,3,1,0,1,54.3,1,5406.62,0
+P102031,30,F,Endocrinology,North Care,Medicaid,6,0,4,0,22.2,1,4884.85,1
+P102032,24,F,Family Medicine,Metro Clinics,Medicaid,5,1,2,3,68.0,1,5306.47,1
+P102033,66,M,Cardiology,Metro Clinics,Medicare,2,1,3,1,65.4,3,7190.57,1
+P102034,89,M,Endocrinology,Metro Clinics,Commercial,5,3,2,2,14.1,0,7331.17,1
+P102035,78,F,Cardiology,Prime Health,Medicare,4,1,1,3,26.0,3,7205.45,1
+P102036,60,F,Orthopedics,Unity Physicians,Commercial,3,1,2,2,32.5,4,7320.69,0
+P102037,20,M,Internal Medicine,North Care,Medicaid,7,0,3,2,63.5,0,5833.9,0
+P102038,89,F,Endocrinology,North Care,Medicare,4,1,2,1,36.5,2,6363.54,1
+P102039,50,F,Cardiology,Unity Physicians,Commercial,5,1,5,3,57.2,0,8245.25,1
+P102040,38,M,Internal Medicine,Metro Clinics,Medicare,1,1,2,2,46.7,1,6437.99,0
+P102041,82,F,Family Medicine,North Care,Commercial,9,2,0,2,51.3,2,6409.26,0
+P102042,71,F,Family Medicine,Metro Clinics,Medicare,2,1,1,4,58.9,1,6764.95,0
+P102043,71,F,Cardiology,North Care,Commercial,3,1,3,3,54.9,2,8428.62,1
+P102044,37,M,Family Medicine,North Care,Medicaid,2,0,0,1,49.7,0,3104.37,0
+P102045,89,M,Cardiology,Unity Physicians,Medicaid,5,1,3,2,55.9,1,7608.14,0
+P102046,50,M,Orthopedics,Prime Health,Commercial,4,2,0,5,53.9,1,8381.72,0
+P102047,56,F,Internal Medicine,North Care,Medicare,1,1,0,2,46.2,0,5245.15,1
+P102048,72,M,Internal Medicine,Metro Clinics,Commercial,2,1,1,2,42.2,0,6124.96,0
+P102049,65,F,Family Medicine,Metro Clinics,Medicaid,5,1,2,3,83.8,2,7079.09,1
+P102050,30,M,Endocrinology,North Care,Medicare,1,2,1,3,42.0,1,5841.41,0
+P102051,39,F,Cardiology,Metro Clinics,Medicaid,1,1,2,2,74.6,3,6875.67,1
+P102052,44,F,Endocrinology,North Care,Medicaid,1,0,2,1,37.7,2,5214.7,0
+P102053,86,F,Orthopedics,Unity Physicians,Commercial,6,1,1,2,64.6,1,7345.11,0
+P102054,69,M,Internal Medicine,Metro Clinics,Commercial,5,1,1,3,82.1,0,6824.49,1
+P102055,44,F,Cardiology,Prime Health,Medicare,1,0,0,5,43.9,2,6646.32,0
+P102056,70,F,Internal Medicine,North Care,Commercial,1,1,0,0,38.0,2,4805.61,0
+P102057,71,M,Orthopedics,Unity Physicians,Commercial,7,2,1,5,42.3,3,9758.07,0
+P102058,46,M,Cardiology,Metro Clinics,Medicare,5,3,2,2,49.7,1,8332.36,1
+P102059,47,F,Cardiology,North Care,Medicare,1,2,1,4,55.8,1,8446.3,1
+P102060,82,M,Orthopedics,Metro Clinics,Medicare,3,0,0,1,49.3,1,4999.19,0
+P102061,58,M,Orthopedics,Unity Physicians,Commercial,6,0,2,0,42.4,1,5032.65,0
+P102062,28,M,Family Medicine,Metro Clinics,Commercial,3,4,6,0,85.2,0,7883.18,1
+P102063,69,M,Cardiology,Prime Health,Commercial,5,1,2,2,46.4,1,7505.2,0
+P102064,60,M,Family Medicine,Unity Physicians,Medicare,4,0,0,3,38.8,1,4892.99,0
+P102065,54,F,Orthopedics,Prime Health,Medicare,2,0,1,2,64.9,5,7182.94,0
+P102066,70,F,Internal Medicine,Unity Physicians,Medicare,1,1,0,2,65.2,0,4795.77,0
+P102067,83,M,Cardiology,North Care,Medicaid,5,1,2,4,75.4,2,9111.38,1
+P102068,41,M,Orthopedics,Prime Health,Medicaid,2,0,2,2,84.7,2,5519.91,0
+P102069,48,F,Endocrinology,Metro Clinics,Commercial,3,1,3,3,56.2,2,7793.41,0
+P102070,31,F,Family Medicine,Metro Clinics,Medicare,4,1,2,8,44.8,1,8995.38,0
+P102071,64,M,Orthopedics,North Care,Commercial,6,3,1,2,15.8,2,8194.44,1
+P102072,46,M,Family Medicine,North Care,Medicare,4,0,4,1,33.1,2,4095.57,1
+P102073,42,F,Orthopedics,Prime Health,Commercial,7,2,3,3,53.8,0,8682.26,0
+P102074,68,M,Cardiology,North Care,Commercial,2,0,2,4,28.7,1,7459.18,0
+P102075,47,F,Internal Medicine,Prime Health,Medicaid,7,2,3,3,21.5,0,7633.74,1
+P102076,51,M,Family Medicine,North Care,Medicare,3,1,3,3,51.2,3,7556.16,1
+P102077,49,M,Internal Medicine,Unity Physicians,Commercial,5,1,4,5,64.0,0,8495.59,1
+P102078,36,F,Internal Medicine,North Care,Medicaid,5,1,1,5,45.6,2,8151.4,0
+P102079,27,F,Endocrinology,Metro Clinics,Commercial,4,1,0,2,66.1,0,4274.31,0
+P102080,77,F,Family Medicine,North Care,Commercial,4,2,3,1,61.1,1,6469.46,1
+P102081,24,M,Internal Medicine,North Care,Commercial,2,3,1,3,70.7,1,6776.12,0
+P102082,41,M,Family Medicine,Unity Physicians,Medicare,3,2,2,1,89.1,3,6605.51,1
+P102083,66,F,Endocrinology,North Care,Medicare,3,1,5,4,97.1,1,8742.41,1
+P102084,27,F,Family Medicine,Unity Physicians,Medicare,2,1,1,3,63.2,0,5600.87,0
+P102085,65,F,Family Medicine,North Care,Medicare,4,0,3,7,41.7,2,8658.65,1
+P102086,70,F,Internal Medicine,Metro Clinics,Medicare,4,4,1,5,51.1,0,9779.02,1
+P102087,65,F,Cardiology,Unity Physicians,Commercial,5,1,1,0,78.3,1,5897.84,0
+P102088,39,M,Orthopedics,Prime Health,Commercial,4,2,2,1,33.9,2,6620.94,0
+P102089,19,F,Orthopedics,Unity Physicians,Commercial,7,1,3,0,76.1,3,6988.79,1
+P102090,81,F,Family Medicine,Unity Physicians,Medicare,4,1,3,0,46.9,2,5379.82,1
+P102091,41,M,Family Medicine,Metro Clinics,Medicaid,5,1,3,3,54.1,0,6675.4,1
+P102092,75,M,Cardiology,Unity Physicians,Commercial,4,1,1,0,35.5,0,5956.09,0
+P102093,32,F,Family Medicine,Metro Clinics,Commercial,4,2,2,5,26.2,1,7237.63,1
+P102094,29,M,Family Medicine,Metro Clinics,Medicare,7,0,3,4,45.0,1,6760.98,0
+P102095,74,F,Family Medicine,North Care,Commercial,3,0,0,2,73.5,2,5020.75,0
+P102096,85,M,Internal Medicine,Metro Clinics,Medicare,4,2,0,2,37.4,2,6938.26,1
+P102097,79,F,Cardiology,Metro Clinics,Medicare,7,1,2,5,79.0,1,8981.92,1
+P102098,72,F,Orthopedics,North Care,Commercial,4,3,0,5,39.7,1,9408.44,1
+P102099,35,M,Family Medicine,Metro Clinics,Commercial,6,2,1,1,30.8,4,5271.3,0
+P102100,83,F,Orthopedics,Unity Physicians,Medicaid,4,3,3,0,54.6,3,9308.31,1
+P102101,66,F,Family Medicine,Unity Physicians,Commercial,2,2,2,2,62.2,0,6274.73,1
+P102102,30,F,Orthopedics,Unity Physicians,Commercial,3,2,0,3,53.4,4,7932.85,1
+P102103,27,F,Internal Medicine,Prime Health,Commercial,4,2,3,1,52.7,1,6238.69,0
+P102104,80,M,Cardiology,Metro Clinics,Medicare,5,0,1,3,78.9,0,6864.72,0
+P102105,37,M,Family Medicine,Unity Physicians,Medicare,1,2,1,6,51.7,1,7068.24,0
+P102106,73,M,Family Medicine,Prime Health,Medicare,2,6,1,0,41.5,1,7009.02,1
+P102107,27,M,Cardiology,Unity Physicians,Medicare,5,4,2,1,29.6,3,7886.36,1
+P102108,38,F,Family Medicine,Metro Clinics,Medicare,9,0,2,0,72.9,3,4537.26,0
+P102109,38,M,Cardiology,Prime Health,Commercial,3,0,1,1,42.3,1,4340.75,1
+P102110,38,F,Cardiology,Metro Clinics,Commercial,4,0,2,2,44.1,0,5631.9,0
+P102111,66,F,Orthopedics,North Care,Commercial,6,2,1,1,68.9,0,8210.93,0
+P102112,83,M,Family Medicine,Metro Clinics,Medicare,2,0,3,3,87.0,1,7305.83,0
+P102113,83,F,Internal Medicine,Unity Physicians,Medicare,2,1,4,3,54.5,1,7891.93,0
+P102114,71,F,Cardiology,Unity Physicians,Medicaid,2,0,2,3,47.5,1,6745.82,0
+P102115,32,F,Orthopedics,Unity Physicians,Medicare,3,0,1,2,49.9,4,6345.52,1
+P102116,87,F,Orthopedics,Prime Health,Medicare,2,2,1,2,41.8,0,7750.54,1
+P102117,57,M,Internal Medicine,North Care,Medicaid,0,0,4,2,43.6,2,6270.62,0
+P102118,57,M,Internal Medicine,North Care,Commercial,3,0,3,2,43.7,0,5694.7,0
+P102119,68,F,Family Medicine,Metro Clinics,Medicare,4,2,1,3,66.4,2,7192.42,1
+P102120,73,F,Cardiology,Prime Health,Medicare,5,3,4,0,48.4,3,8307.97,1
+P102121,86,F,Family Medicine,North Care,Medicare,5,0,2,3,74.5,1,6625.77,1
+P102122,59,M,Internal Medicine,North Care,Medicaid,3,0,2,1,47.9,1,3990.8,0
+P102123,61,M,Internal Medicine,Prime Health,Medicare,6,2,2,2,43.4,0,7043.54,1
+P102124,71,F,Family Medicine,Unity Physicians,Medicaid,9,0,1,0,73.0,0,3535.99,0
+P102125,36,F,Internal Medicine,Prime Health,Commercial,6,0,4,2,50.4,1,6197.87,0
+P102126,40,M,Family Medicine,Prime Health,Medicaid,3,2,0,3,47.7,0,5239.76,0
+P102127,63,F,Internal Medicine,Unity Physicians,Commercial,2,1,3,3,50.6,1,7601.21,1
+P102128,22,F,Family Medicine,Unity Physicians,Commercial,6,2,4,0,76.4,0,5827.38,1
+P102129,41,M,Orthopedics,North Care,Commercial,8,3,5,3,55.5,3,10773.54,1
+P102130,69,F,Family Medicine,Prime Health,Medicare,1,0,3,4,72.5,1,6883.21,1
+P102131,88,M,Family Medicine,Unity Physicians,Commercial,4,2,1,1,45.8,3,5976.86,1
+P102132,55,M,Family Medicine,Unity Physicians,Commercial,8,1,2,2,69.6,0,6572.87,0
+P102133,46,M,Orthopedics,Prime Health,Medicare,4,2,0,0,54.3,2,6355.93,0
+P102134,49,M,Endocrinology,North Care,Medicare,2,1,2,1,65.9,1,5421.43,1
+P102135,67,F,Cardiology,North Care,Commercial,0,2,0,3,67.4,1,6920.33,1
+P102136,57,F,Cardiology,North Care,Medicare,3,2,1,4,33.1,0,7623.78,0
+P102137,19,F,Family Medicine,North Care,Medicaid,2,1,0,1,51.3,1,3504.53,0
+P102138,56,M,Endocrinology,Metro Clinics,Medicare,6,0,4,7,67.2,1,9050.51,0
+P102139,46,F,Cardiology,Prime Health,Medicare,1,1,4,3,70.1,2,7866.46,1
+P102140,68,M,Family Medicine,Prime Health,Medicaid,4,2,1,0,72.6,1,5158.58,0
+P102141,81,M,Family Medicine,Prime Health,Medicaid,2,1,3,5,51.9,1,7929.9,0
+P102142,87,M,Internal Medicine,Unity Physicians,Commercial,3,0,2,0,77.7,1,5110.7,0
+P102143,61,M,Endocrinology,North Care,Commercial,4,0,2,3,38.2,0,6121.64,0
+P102144,44,M,Internal Medicine,Metro Clinics,Commercial,10,0,1,1,23.1,1,4571.7,0
+P102145,49,F,Family Medicine,Prime Health,Medicare,7,2,3,0,45.0,3,6232.83,1
+P102146,30,M,Endocrinology,Unity Physicians,Medicaid,6,1,2,4,71.5,2,7617.54,0
+P102147,85,F,Orthopedics,Unity Physicians,Commercial,9,1,0,2,30.4,1,7086.84,0
+P102148,79,F,Family Medicine,Metro Clinics,Medicare,3,2,0,5,23.5,1,7557.49,1
+P102149,79,F,Internal Medicine,Metro Clinics,Commercial,5,2,2,0,19.0,4,5302.4,1
+P102150,41,M,Endocrinology,North Care,Medicare,6,2,3,0,63.2,1,6192.89,0
+P102151,41,M,Orthopedics,Unity Physicians,Medicaid,3,1,1,1,23.9,1,5356.54,0
+P102152,79,F,Internal Medicine,North Care,Medicare,3,1,4,8,59.9,2,10898.55,1
+P102153,57,F,Internal Medicine,North Care,Medicaid,5,1,4,4,44.1,1,7831.47,0
+P102154,68,M,Cardiology,Unity Physicians,Medicare,2,4,2,3,36.1,1,9526.76,0
+P102155,53,M,Family Medicine,Prime Health,Medicare,4,1,0,3,32.0,3,5818.13,0
+P102156,49,F,Family Medicine,Prime Health,Medicaid,2,0,0,1,53.7,0,2702.8,0
+P102157,63,M,Cardiology,North Care,Medicare,2,2,2,7,36.4,1,10110.2,0
+P102158,76,F,Family Medicine,Unity Physicians,Medicaid,6,2,1,3,49.9,0,6424.44,0
+P102159,42,F,Orthopedics,Unity Physicians,Commercial,3,1,1,3,57.2,2,7454.27,1
+P102160,76,F,Cardiology,North Care,Commercial,3,0,3,4,61.0,3,8103.38,1
+P102161,35,M,Family Medicine,Prime Health,Commercial,3,0,2,0,66.8,3,3619.91,0
+P102162,47,M,Orthopedics,North Care,Medicaid,4,2,4,1,53.0,2,7447.82,0
+P102163,83,M,Orthopedics,Metro Clinics,Commercial,3,1,2,2,31.1,2,7480.33,0
+P102164,86,M,Internal Medicine,Unity Physicians,Medicaid,5,0,4,4,58.4,0,7455.6,0
+P102165,84,M,Cardiology,Prime Health,Medicare,1,1,1,0,61.8,0,4930.18,0
+P102166,40,F,Internal Medicine,North Care,Medicare,6,1,3,2,46.7,1,6494.79,0
+P102167,78,F,Internal Medicine,Metro Clinics,Medicare,5,1,5,2,44.8,1,8139.3,1
+P102168,85,M,Family Medicine,Prime Health,Commercial,3,4,1,0,94.6,0,7272.99,0
+P102169,88,F,Family Medicine,Unity Physicians,Commercial,3,0,0,1,26.7,2,3472.01,0
+P102170,19,M,Endocrinology,Unity Physicians,Medicare,6,0,2,3,58.9,0,5544.09,0
+P102171,71,F,Family Medicine,Prime Health,Medicaid,4,0,0,0,68.8,0,3735.83,1
+P102172,89,M,Orthopedics,Metro Clinics,Commercial,4,0,6,5,43.9,1,10124.24,1
+P102173,73,F,Endocrinology,North Care,Commercial,4,1,4,3,47.0,2,8158.21,1
+P102174,34,F,Family Medicine,Prime Health,Medicaid,4,1,1,3,42.8,1,5200.7,0
+P102175,72,F,Cardiology,North Care,Commercial,1,1,6,2,50.0,0,8012.12,0
+P102176,25,M,Orthopedics,Prime Health,Commercial,5,1,0,0,66.2,1,4790.55,0
+P102177,52,M,Endocrinology,Metro Clinics,Medicaid,7,0,4,1,46.4,1,6197.61,0
+P102178,63,F,Internal Medicine,Prime Health,Medicare,3,0,4,3,100.0,1,7704.03,1
+P102179,50,F,Internal Medicine,Metro Clinics,Commercial,4,2,2,1,41.9,3,6230.73,1
+P102180,68,M,Family Medicine,Metro Clinics,Medicaid,3,0,0,3,74.8,2,5663.55,0
+P102181,35,F,Cardiology,Prime Health,Medicare,6,0,0,1,59.8,2,4286.81,0
+P102182,61,F,Endocrinology,Metro Clinics,Commercial,1,0,3,3,52.0,2,6453.55,0
+P102183,64,M,Internal Medicine,Prime Health,Medicare,4,1,0,3,76.5,2,6058.53,0
+P102184,63,M,Family Medicine,Prime Health,Medicaid,3,0,1,0,21.2,2,2905.66,0
+P102185,38,M,Internal Medicine,Prime Health,Medicare,4,2,6,2,57.7,0,7470.13,1
+P102186,39,F,Family Medicine,North Care,Medicare,4,1,0,0,37.1,2,3264.91,0
+P102187,36,F,Orthopedics,Prime Health,Commercial,5,1,2,0,42.2,1,5972.3,0
+P102188,51,M,Internal Medicine,Unity Physicians,Commercial,8,1,2,1,41.3,1,5772.26,0
+P102189,60,M,Cardiology,Metro Clinics,Medicare,2,4,3,7,32.7,1,11468.84,1
+P102190,44,M,Cardiology,Prime Health,Commercial,3,0,3,4,20.3,2,6996.2,0
+P102191,47,F,Cardiology,North Care,Medicaid,6,0,1,5,57.0,1,6637.48,0
+P102192,38,M,Family Medicine,Prime Health,Commercial,2,0,5,3,48.8,2,6548.33,1
+P102193,33,M,Cardiology,Prime Health,Commercial,3,1,0,3,44.6,1,5110.15,1
+P102194,65,F,Internal Medicine,Metro Clinics,Commercial,3,3,4,4,63.7,0,9241.5,1
+P102195,76,F,Endocrinology,Unity Physicians,Medicaid,6,4,0,1,58.1,2,7843.65,0
+P102196,38,F,Orthopedics,Metro Clinics,Medicare,4,0,1,3,45.2,1,6454.62,0
+P102197,79,M,Internal Medicine,Prime Health,Commercial,5,4,0,4,100.0,0,9667.59,1
+P102198,59,F,Orthopedics,Prime Health,Medicare,2,3,2,4,68.3,2,9921.8,1
+P102199,30,M,Orthopedics,North Care,Medicare,2,0,2,5,94.0,5,9241.0,1
+P102200,44,F,Family Medicine,North Care,Medicaid,2,0,2,3,42.5,2,6017.94,0
+P102201,18,M,Endocrinology,Prime Health,Commercial,3,2,3,5,54.5,0,8140.82,1
+P102202,20,F,Family Medicine,Prime Health,Commercial,7,1,0,2,27.7,0,4082.37,0
+P102203,42,F,Cardiology,Unity Physicians,Medicaid,3,2,2,6,44.1,2,9371.31,1
+P102204,50,M,Orthopedics,North Care,Medicare,4,0,2,3,39.5,2,6719.65,0
+P102205,75,M,Orthopedics,Metro Clinics,Medicare,7,0,5,2,100.0,1,8990.34,1
+P102206,27,M,Internal Medicine,Metro Clinics,Commercial,1,1,0,0,37.5,0,3734.62,0
+P102207,78,M,Cardiology,Metro Clinics,Medicaid,6,2,1,1,45.8,2,6247.53,1
+P102208,34,M,Cardiology,Prime Health,Medicaid,7,0,3,1,23.8,1,5409.74,0
+P102209,27,M,Family Medicine,Unity Physicians,Commercial,7,1,2,2,59.6,3,6466.64,0
+P102210,68,M,Orthopedics,Unity Physicians,Commercial,1,1,0,0,33.8,1,5236.87,0
+P102211,73,F,Cardiology,Metro Clinics,Commercial,2,0,0,5,66.5,1,7467.52,0
+P102212,61,M,Family Medicine,Metro Clinics,Commercial,2,1,4,2,17.8,1,5331.24,0
+P102213,26,M,Orthopedics,Unity Physicians,Medicare,5,1,3,2,47.8,0,7212.45,0
+P102214,26,M,Internal Medicine,Metro Clinics,Commercial,3,0,2,0,16.8,3,4083.25,0
+P102215,46,M,Family Medicine,Prime Health,Medicare,1,0,2,1,41.2,1,3962.37,0
+P102216,50,M,Family Medicine,Prime Health,Commercial,3,0,3,0,44.8,1,3745.38,0
+P102217,89,M,Cardiology,North Care,Commercial,6,0,4,5,39.2,1,9319.53,1
+P102218,38,M,Family Medicine,Prime Health,Medicaid,5,2,7,0,41.0,1,6430.86,1
+P102219,31,F,Cardiology,Prime Health,Commercial,6,0,2,0,67.5,2,4619.92,0
+P102220,86,M,Endocrinology,North Care,Medicaid,4,0,3,5,89.1,1,8948.05,0
+P102221,29,M,Internal Medicine,Prime Health,Medicare,2,1,1,3,56.1,2,6363.53,0
+P102222,19,F,Orthopedics,Prime Health,Commercial,6,0,2,3,34.5,2,6228.95,1
+P102223,48,F,Family Medicine,Metro Clinics,Medicare,4,3,0,3,51.2,1,6282.27,1
+P102224,46,M,Orthopedics,Prime Health,Medicaid,7,1,1,4,43.6,0,7410.06,0
+P102225,62,F,Endocrinology,Unity Physicians,Medicaid,2,2,1,2,66.0,0,6647.06,1
+P102226,81,F,Endocrinology,Metro Clinics,Commercial,2,2,3,0,55.2,2,6294.72,0
+P102227,85,F,Internal Medicine,Metro Clinics,Commercial,4,0,1,4,21.6,0,6742.73,1
+P102228,38,M,Family Medicine,Unity Physicians,Medicare,2,0,1,3,69.8,2,4865.64,0
+P102229,88,F,Endocrinology,Prime Health,Commercial,4,0,1,4,67.4,4,7719.32,1
+P102230,63,F,Endocrinology,Unity Physicians,Commercial,5,1,2,0,76.9,0,5269.52,0
+P102231,23,F,Endocrinology,North Care,Medicaid,4,0,2,1,40.7,1,4566.01,0
+P102232,85,F,Cardiology,Prime Health,Medicare,5,3,1,3,55.4,0,9141.15,1
+P102233,27,M,Cardiology,Metro Clinics,Medicare,4,2,0,1,28.7,1,4729.28,0
+P102234,60,M,Cardiology,North Care,Medicare,6,0,1,0,49.1,1,4577.33,0
+P102235,74,M,Cardiology,Prime Health,Commercial,3,1,0,3,57.1,2,6994.55,0
+P102236,35,M,Endocrinology,North Care,Commercial,2,1,2,4,38.6,1,6483.13,1
+P102237,37,F,Family Medicine,Unity Physicians,Medicare,6,0,3,2,56.2,3,5949.03,0
+P102238,52,M,Family Medicine,Metro Clinics,Commercial,4,2,2,3,53.0,0,6503.12,1
+P102239,81,M,Cardiology,North Care,Medicare,4,1,3,3,41.9,0,8196.74,1
+P102240,34,M,Endocrinology,North Care,Commercial,2,0,3,2,75.2,1,5888.27,0
+P102241,65,F,Cardiology,Metro Clinics,Commercial,3,0,2,3,45.8,2,6776.42,0
+P102242,50,F,Internal Medicine,Prime Health,Commercial,6,1,1,5,52.4,0,7701.34,1
+P102243,26,M,Orthopedics,North Care,Commercial,9,1,0,1,23.6,1,4856.03,0
+P102244,69,F,Endocrinology,North Care,Medicaid,3,1,2,4,59.3,1,7618.92,1
+P102245,77,M,Cardiology,Metro Clinics,Medicare,1,0,1,0,41.4,1,4303.11,0
+P102246,59,F,Cardiology,Metro Clinics,Medicaid,1,3,0,1,67.2,1,6825.63,0
+P102247,30,M,Internal Medicine,North Care,Medicaid,6,1,1,4,26.4,2,6309.04,0
+P102248,29,M,Family Medicine,Prime Health,Medicare,4,1,0,0,57.8,2,3619.59,0
+P102249,48,M,Internal Medicine,North Care,Commercial,5,1,2,2,10.7,3,5986.19,1
+P102250,54,F,Family Medicine,Prime Health,Medicare,5,1,3,7,61.1,1,9060.7,0
+P102251,57,M,Internal Medicine,Metro Clinics,Commercial,6,1,0,4,46.9,0,6600.15,1
+P102252,35,M,Family Medicine,Metro Clinics,Medicaid,4,1,0,1,57.2,1,4315.74,0
+P102253,54,F,Endocrinology,Prime Health,Medicaid,1,0,6,1,39.2,0,5458.91,1
+P102254,39,M,Orthopedics,Unity Physicians,Medicare,4,0,1,2,32.9,1,5800.55,1
+P102255,67,M,Cardiology,Prime Health,Commercial,3,1,4,5,42.2,2,8767.35,1
+P102256,75,M,Cardiology,Metro Clinics,Commercial,2,0,2,0,53.5,1,4074.25,1
+P102257,64,M,Cardiology,Unity Physicians,Commercial,6,0,1,0,60.4,2,6005.79,0
+P102258,18,M,Cardiology,Metro Clinics,Commercial,6,0,3,4,55.5,0,6594.46,0
+P102259,89,F,Internal Medicine,Prime Health,Medicaid,0,1,0,0,33.1,2,4339.98,0
+P102260,19,M,Cardiology,Metro Clinics,Commercial,6,1,3,1,83.1,0,5623.71,0
+P102261,89,F,Orthopedics,Prime Health,Medicaid,3,2,0,2,56.0,1,7522.22,0
+P102262,20,M,Orthopedics,Unity Physicians,Medicare,3,2,2,2,38.8,3,7418.32,1
+P102263,55,M,Endocrinology,North Care,Commercial,4,1,1,0,57.6,0,4818.31,0
+P102264,25,M,Internal Medicine,North Care,Commercial,4,2,0,3,54.6,2,5852.49,1
+P102265,24,F,Endocrinology,Unity Physicians,Commercial,2,0,0,3,46.8,1,4406.14,0
+P102266,67,F,Family Medicine,Unity Physicians,Medicare,4,1,2,1,44.7,3,5739.9,1
+P102267,70,M,Family Medicine,North Care,Medicare,3,1,2,5,67.7,2,7967.82,1
+P102268,26,M,Cardiology,North Care,Commercial,3,0,3,3,81.1,1,6812.5,1
+P102269,88,F,Orthopedics,Metro Clinics,Commercial,4,2,1,0,13.4,1,6848.97,1
+P102270,41,F,Internal Medicine,North Care,Commercial,5,1,3,5,72.1,0,8099.6,0
+P102271,40,F,Internal Medicine,Metro Clinics,Commercial,5,1,1,1,50.4,1,5621.7,0
+P102272,39,M,Internal Medicine,North Care,Medicare,6,0,2,3,54.3,0,5686.34,0
+P102273,51,F,Internal Medicine,Prime Health,Medicare,2,0,3,1,74.3,1,5617.41,1
+P102274,30,F,Orthopedics,North Care,Commercial,3,1,1,3,2.2,1,6518.45,0
+P102275,48,M,Family Medicine,Unity Physicians,Medicare,4,0,1,1,64.7,3,3754.74,0
+P102276,33,M,Orthopedics,Unity Physicians,Commercial,7,1,1,2,73.1,1,7117.56,0
+P102277,21,M,Orthopedics,Unity Physicians,Medicare,4,1,2,2,37.6,0,5993.14,0
+P102278,44,M,Family Medicine,Unity Physicians,Medicare,4,0,1,1,24.9,1,3137.26,0
+P102279,66,M,Orthopedics,Unity Physicians,Medicare,2,3,2,4,79.5,1,9872.23,0
+P102280,72,F,Orthopedics,North Care,Commercial,9,0,1,0,18.4,2,5591.48,0
+P102281,43,F,Cardiology,Prime Health,Medicare,5,1,1,2,57.5,1,5728.04,0
+P102282,41,M,Internal Medicine,North Care,Medicare,6,1,5,2,68.4,0,7309.55,0
+P102283,74,M,Internal Medicine,Unity Physicians,Commercial,2,0,1,2,57.1,4,5730.17,1
+P102284,67,F,Family Medicine,Prime Health,Commercial,8,0,2,4,60.2,2,7343.67,0
+P102285,77,F,Endocrinology,North Care,Medicare,5,1,2,0,45.2,1,5344.98,1
+P102286,83,F,Internal Medicine,Metro Clinics,Commercial,4,1,3,3,58.3,1,8179.53,0
+P102287,77,F,Orthopedics,Prime Health,Medicare,1,1,1,0,37.2,1,5817.12,0
+P102288,85,F,Family Medicine,North Care,Commercial,6,2,5,1,39.6,4,8021.8,1
+P102289,47,F,Internal Medicine,North Care,Commercial,3,0,3,0,50.6,3,5352.66,1
+P102290,46,F,Endocrinology,Prime Health,Medicare,2,1,5,2,22.3,2,7664.61,0
+P102291,41,F,Orthopedics,Metro Clinics,Commercial,3,2,6,1,60.4,0,8378.58,1
+P102292,34,M,Internal Medicine,North Care,Commercial,4,2,1,5,5.3,2,7089.57,1
+P102293,71,M,Internal Medicine,Prime Health,Commercial,5,0,2,3,56.5,3,6967.59,1
+P102294,69,M,Endocrinology,Prime Health,Medicaid,3,1,1,3,58.2,0,5971.19,1
+P102295,75,M,Internal Medicine,Unity Physicians,Commercial,4,1,2,0,35.7,1,4737.99,0
+P102296,30,F,Cardiology,Unity Physicians,Medicare,1,0,1,4,27.8,2,6486.35,0
+P102297,53,F,Orthopedics,Prime Health,Medicare,5,0,5,5,42.7,2,9615.14,1
+P102298,33,F,Internal Medicine,Metro Clinics,Commercial,1,0,1,4,61.5,0,5158.73,0
+P102299,82,M,Internal Medicine,North Care,Commercial,3,0,3,0,56.2,2,6634.42,0
+P102300,37,M,Orthopedics,Prime Health,Commercial,5,0,3,1,30.0,0,5113.15,0
+P102301,28,F,Family Medicine,North Care,Commercial,9,0,2,2,51.9,1,5204.69,0
+P102302,59,M,Internal Medicine,Prime Health,Medicaid,3,1,3,1,54.7,0,5559.8,0
+P102303,81,F,Internal Medicine,Prime Health,Medicare,4,0,2,7,54.0,1,9448.43,1
+P102304,83,F,Cardiology,Metro Clinics,Medicaid,3,1,1,1,32.2,2,5988.03,1
+P102305,24,M,Cardiology,Unity Physicians,Medicaid,3,2,1,2,52.8,1,6361.75,1
+P102306,41,M,Orthopedics,North Care,Commercial,2,0,6,1,66.5,0,6322.5,0
+P102307,29,M,Cardiology,Unity Physicians,Medicare,6,0,2,3,59.7,1,7281.46,0
+P102308,40,M,Cardiology,Metro Clinics,Medicare,6,1,1,5,57.4,2,7951.62,0
+P102309,56,M,Endocrinology,North Care,Medicare,4,2,2,3,79.6,2,8245.28,1
+P102310,38,F,Orthopedics,Unity Physicians,Medicaid,4,1,3,2,53.0,1,7281.89,1
+P102311,22,F,Endocrinology,Prime Health,Commercial,4,3,1,0,34.8,4,5673.02,1
+P102312,54,F,Internal Medicine,Metro Clinics,Medicare,5,0,2,4,34.9,1,5569.72,1
+P102313,21,F,Internal Medicine,Prime Health,Commercial,5,0,3,2,53.2,1,5275.08,0
+P102314,34,F,Orthopedics,Unity Physicians,Medicaid,3,1,3,2,24.1,0,6502.53,0
+P102315,18,M,Endocrinology,Unity Physicians,Commercial,3,0,2,0,44.4,1,3774.31,0
+P102316,24,F,Orthopedics,Prime Health,Commercial,2,1,5,2,58.4,1,8530.99,0
+P102317,49,F,Family Medicine,Prime Health,Medicaid,0,2,2,2,71.1,2,6573.0,1
+P102318,79,F,Endocrinology,Metro Clinics,Commercial,4,0,1,0,22.2,2,4692.34,0
+P102319,73,M,Orthopedics,Metro Clinics,Medicare,6,0,0,4,51.8,1,7213.53,0
+P102320,25,M,Internal Medicine,Prime Health,Medicare,3,1,3,1,48.8,0,4670.29,0
+P102321,20,F,Internal Medicine,Prime Health,Medicare,3,2,3,6,50.7,0,8466.69,1
+P102322,42,F,Cardiology,North Care,Commercial,5,2,2,5,52.5,1,8712.21,0
+P102323,64,F,Endocrinology,Prime Health,Commercial,7,1,3,1,49.4,2,6664.77,1
+P102324,71,F,Internal Medicine,Metro Clinics,Commercial,1,0,2,5,75.1,1,7241.53,0
+P102325,77,M,Internal Medicine,Unity Physicians,Medicare,4,0,2,5,72.4,2,7273.72,1
+P102326,42,M,Family Medicine,Prime Health,Medicaid,3,1,3,1,88.6,2,6305.99,1
+P102327,30,M,Endocrinology,Metro Clinics,Medicare,6,1,0,0,49.8,1,4081.29,1
+P102328,19,M,Internal Medicine,Unity Physicians,Medicare,2,2,2,0,42.6,2,4881.19,0
+P102329,28,M,Orthopedics,Prime Health,Commercial,2,1,2,3,32.6,0,6243.29,1
+P102330,22,F,Cardiology,North Care,Medicaid,7,0,0,1,40.7,2,4294.24,1
+P102331,79,M,Family Medicine,North Care,Commercial,4,1,0,3,62.9,0,5541.48,1
+P102332,37,F,Family Medicine,Unity Physicians,Medicaid,4,2,0,1,65.6,1,4445.6,0
+P102333,77,M,Family Medicine,North Care,Medicaid,3,1,1,1,62.2,0,5097.49,0
+P102334,57,M,Family Medicine,North Care,Medicaid,5,1,3,1,38.0,2,5454.47,0
+P102335,56,M,Family Medicine,Prime Health,Commercial,4,1,1,0,38.1,1,4364.64,0
+P102336,50,F,Endocrinology,Unity Physicians,Commercial,2,3,2,1,85.2,0,6968.26,0
+P102337,76,F,Orthopedics,Unity Physicians,Medicare,2,2,2,1,35.0,0,7223.92,1
+P102338,21,F,Orthopedics,Metro Clinics,Commercial,4,2,1,2,75.5,2,7378.51,0
+P102339,24,M,Orthopedics,Unity Physicians,Commercial,4,0,2,2,57.3,1,6153.52,0
+P102340,48,M,Family Medicine,Metro Clinics,Medicare,6,1,1,0,36.8,0,3589.14,0
+P102341,46,M,Endocrinology,Prime Health,Medicare,3,0,3,4,28.7,0,6742.05,1
+P102342,57,F,Internal Medicine,Unity Physicians,Commercial,4,1,4,2,37.6,2,6505.2,1
+P102343,71,M,Family Medicine,North Care,Commercial,7,0,0,5,57.5,0,6364.97,0
+P102344,60,M,Cardiology,North Care,Medicare,1,2,3,3,33.6,2,7701.23,1
+P102345,36,F,Internal Medicine,Unity Physicians,Commercial,3,1,3,2,78.0,3,6725.71,1
+P102346,41,F,Orthopedics,Prime Health,Medicare,7,1,0,1,46.3,0,6029.94,0
+P102347,72,F,Family Medicine,Unity Physicians,Medicare,3,0,4,3,62.6,1,6869.39,0
+P102348,32,M,Cardiology,Metro Clinics,Medicaid,1,5,5,2,61.2,1,10583.82,1
+P102349,54,M,Family Medicine,Metro Clinics,Medicare,6,0,4,4,79.2,3,7541.11,1
+P102350,56,F,Internal Medicine,Prime Health,Medicare,5,2,5,5,42.1,1,10036.77,1
+P102351,72,M,Orthopedics,Unity Physicians,Medicaid,5,1,2,1,51.9,0,6601.91,0
+P102352,69,F,Cardiology,Metro Clinics,Medicare,3,1,2,3,24.8,1,6996.22,1
+P102353,51,F,Family Medicine,North Care,Medicare,4,1,0,3,51.9,1,5462.81,0
+P102354,40,F,Endocrinology,Unity Physicians,Commercial,7,0,3,3,70.5,1,7086.0,1
+P102355,44,F,Family Medicine,Unity Physicians,Medicare,3,1,2,2,54.0,2,5371.06,0
+P102356,47,M,Internal Medicine,Unity Physicians,Commercial,2,1,3,2,91.6,1,7003.26,0
+P102357,33,M,Endocrinology,Prime Health,Commercial,3,2,2,1,59.4,2,6299.27,0
+P102358,63,F,Endocrinology,Prime Health,Medicare,4,0,0,1,40.3,1,4422.35,0
+P102359,33,M,Internal Medicine,Unity Physicians,Commercial,3,3,5,1,58.2,3,7750.55,1
+P102360,64,M,Internal Medicine,Prime Health,Commercial,3,1,2,2,23.7,2,5932.52,0
+P102361,72,M,Family Medicine,Prime Health,Medicare,3,1,2,1,35.6,1,5125.75,0
+P102362,87,F,Internal Medicine,Metro Clinics,Medicare,4,1,3,3,28.1,0,7388.2,0
+P102363,26,M,Internal Medicine,Metro Clinics,Medicare,7,1,2,2,50.3,0,5438.64,1
+P102364,72,F,Family Medicine,Unity Physicians,Medicare,7,1,4,3,48.9,2,7186.01,0
+P102365,24,M,Family Medicine,North Care,Medicare,3,0,3,2,71.7,0,3949.29,0
+P102366,42,M,Orthopedics,Unity Physicians,Medicaid,5,1,0,2,48.2,1,6542.72,0
+P102367,30,M,Orthopedics,North Care,Commercial,1,1,1,2,32.0,1,6231.64,0
+P102368,29,F,Endocrinology,North Care,Commercial,3,1,2,4,78.1,1,6345.33,0
+P102369,30,M,Cardiology,North Care,Commercial,0,2,3,2,0.0,1,6470.27,0
+P102370,21,F,Internal Medicine,North Care,Medicare,2,0,4,3,50.7,2,6005.55,0
+P102371,77,F,Cardiology,Metro Clinics,Commercial,0,2,1,0,53.9,0,6399.61,1
+P102372,22,M,Family Medicine,Unity Physicians,Medicare,6,2,2,4,49.8,1,6969.49,1
+P102373,46,F,Family Medicine,Unity Physicians,Medicare,7,0,2,1,59.0,2,5014.2,0
+P102374,68,M,Orthopedics,Metro Clinics,Medicaid,2,2,4,1,52.0,1,7987.91,1
+P102375,89,F,Family Medicine,Prime Health,Medicaid,3,2,3,0,59.0,1,6005.16,0
+P102376,79,F,Cardiology,North Care,Commercial,7,1,1,0,39.2,0,6009.29,0
+P102377,27,M,Family Medicine,North Care,Commercial,0,3,5,1,23.7,0,6751.74,0
+P102378,89,M,Internal Medicine,North Care,Medicare,4,1,3,5,49.2,1,8294.83,1
+P102379,65,F,Cardiology,North Care,Medicaid,3,1,2,1,31.5,1,6544.98,0
+P102380,30,M,Internal Medicine,Unity Physicians,Commercial,7,1,3,0,36.9,1,4722.88,0
+P102381,50,M,Internal Medicine,Unity Physicians,Medicare,4,0,0,3,70.9,0,4327.98,0
+P102382,84,F,Cardiology,Prime Health,Commercial,7,0,1,0,78.0,0,5562.33,0
+P102383,46,F,Family Medicine,Unity Physicians,Commercial,1,1,5,4,70.6,1,7928.07,1
+P102384,31,M,Orthopedics,North Care,Commercial,2,2,0,2,67.2,1,6098.11,1
+P102385,81,M,Orthopedics,Unity Physicians,Medicare,3,1,2,2,51.1,2,6928.09,0
+P102386,86,F,Internal Medicine,Unity Physicians,Medicare,5,0,1,4,68.3,1,6859.68,0
+P102387,88,F,Family Medicine,Unity Physicians,Medicare,1,0,3,3,56.4,1,6049.37,0
+P102388,86,F,Orthopedics,Unity Physicians,Medicare,1,2,0,0,85.1,1,7267.05,1
+P102389,80,F,Orthopedics,Metro Clinics,Commercial,6,3,1,0,33.5,0,7366.84,0
+P102390,50,M,Orthopedics,North Care,Commercial,6,2,0,0,62.1,0,6379.02,0
+P102391,31,F,Family Medicine,Prime Health,Medicaid,4,1,1,7,27.2,0,7258.28,0
+P102392,62,F,Orthopedics,North Care,Commercial,2,2,0,1,62.2,1,7279.88,1
+P102393,33,M,Endocrinology,Metro Clinics,Medicaid,4,0,3,4,19.1,0,5766.52,1
+P102394,52,F,Cardiology,North Care,Medicare,3,3,3,1,28.2,1,7559.22,0
+P102395,65,F,Cardiology,Prime Health,Medicare,4,0,2,0,26.9,0,4085.17,0
+P102396,86,M,Orthopedics,North Care,Medicare,8,0,0,2,54.5,0,6846.56,0
+P102397,38,F,Orthopedics,Unity Physicians,Medicaid,1,1,2,2,56.4,2,7276.41,0
+P102398,36,M,Family Medicine,Prime Health,Commercial,4,1,1,4,94.1,0,6766.31,0
+P102399,70,M,Family Medicine,Unity Physicians,Medicare,4,0,1,4,48.4,1,5890.93,1
+P102400,18,F,Internal Medicine,Metro Clinics,Commercial,3,1,3,1,63.9,2,4975.03,0
+P102401,58,M,Endocrinology,Metro Clinics,Medicare,5,1,3,0,52.9,3,6014.24,0
+P102402,71,F,Family Medicine,Prime Health,Medicare,2,2,0,0,62.4,1,4495.71,1
+P102403,57,M,Internal Medicine,Prime Health,Commercial,2,1,3,0,52.6,0,5546.26,0
+P102404,45,F,Family Medicine,Prime Health,Commercial,2,2,4,2,69.8,1,6836.91,1
+P102405,77,M,Family Medicine,Unity Physicians,Medicare,4,1,2,2,31.1,0,5499.98,0
+P102406,44,F,Orthopedics,Metro Clinics,Medicaid,2,1,1,0,5.9,0,5492.39,0
+P102407,69,M,Orthopedics,Unity Physicians,Medicare,2,0,0,0,57.5,3,5411.73,0
+P102408,51,F,Cardiology,Unity Physicians,Medicare,4,1,6,2,17.5,0,8098.37,0
+P102409,19,F,Internal Medicine,Metro Clinics,Medicaid,7,2,2,1,73.6,3,6340.36,0
+P102410,56,F,Internal Medicine,North Care,Medicaid,5,0,4,2,40.1,0,5619.06,1
+P102411,21,F,Cardiology,North Care,Medicare,5,0,4,2,31.3,4,6990.32,0
+P102412,85,M,Family Medicine,North Care,Commercial,4,0,0,3,98.6,2,6640.04,1
+P102413,61,F,Family Medicine,Unity Physicians,Medicare,4,0,1,1,49.7,0,3469.8,0
+P102414,44,M,Cardiology,Metro Clinics,Commercial,2,0,1,1,46.2,4,4989.4,0
+P102415,53,F,Orthopedics,North Care,Medicaid,3,0,2,0,63.5,1,5040.3,0
+P102416,62,F,Endocrinology,Unity Physicians,Commercial,5,1,2,2,64.7,0,6694.97,0
+P102417,36,M,Cardiology,Metro Clinics,Medicare,1,0,2,2,70.5,0,5978.54,0
+P102418,38,F,Endocrinology,Metro Clinics,Medicaid,3,0,5,2,26.0,5,6518.68,0
+P102419,48,M,Internal Medicine,Metro Clinics,Medicare,2,0,2,6,59.6,1,7330.72,1
+P102420,36,M,Family Medicine,Prime Health,Commercial,3,0,1,3,44.7,2,4021.7,0
+P102421,72,M,Family Medicine,Unity Physicians,Commercial,4,0,1,2,33.4,0,4155.1,0
+P102422,25,M,Cardiology,Unity Physicians,Medicare,5,0,0,3,50.9,2,6183.73,0
+P102423,77,F,Family Medicine,Prime Health,Commercial,6,1,1,6,17.4,2,8031.86,1
+P102424,43,F,Orthopedics,Unity Physicians,Commercial,0,0,2,3,66.6,1,7013.72,0
+P102425,58,M,Endocrinology,Unity Physicians,Commercial,11,1,1,0,44.8,2,5425.54,0
+P102426,29,M,Family Medicine,Metro Clinics,Medicare,0,0,2,3,41.4,1,4479.58,1
+P102427,45,F,Orthopedics,Unity Physicians,Medicare,3,4,2,1,47.5,3,8747.45,1
+P102428,72,F,Orthopedics,Unity Physicians,Commercial,8,1,1,0,47.0,0,6289.7,0
+P102429,37,F,Orthopedics,Prime Health,Medicare,4,2,2,5,70.5,1,9992.42,1
+P102430,27,M,Cardiology,Prime Health,Commercial,3,0,3,5,30.3,2,7160.5,1
+P102431,55,F,Cardiology,Metro Clinics,Medicare,2,1,1,1,43.1,1,5521.96,1
+P102432,29,M,Endocrinology,Metro Clinics,Medicaid,1,1,3,1,46.1,2,5157.9,0
+P102433,40,M,Orthopedics,Unity Physicians,Commercial,6,1,2,3,30.8,0,6452.33,0
+P102434,50,F,Family Medicine,Unity Physicians,Medicare,4,1,1,1,52.9,0,4892.86,0
+P102435,58,M,Orthopedics,Prime Health,Commercial,3,0,3,2,37.0,1,7356.98,0
+P102436,64,F,Family Medicine,Prime Health,Commercial,2,1,2,1,24.7,3,5424.58,0
+P102437,66,M,Cardiology,Unity Physicians,Medicare,1,0,1,2,59.5,2,5984.12,0
+P102438,78,F,Orthopedics,North Care,Medicare,1,1,1,0,77.9,2,7070.18,0
+P102439,22,M,Orthopedics,North Care,Medicare,11,2,4,4,50.9,0,9800.35,1
+P102440,44,M,Family Medicine,Unity Physicians,Medicaid,2,4,0,4,48.1,3,8350.3,1
+P102441,18,M,Endocrinology,Unity Physicians,Medicare,1,1,3,2,47.8,1,5743.99,0
+P102442,18,F,Internal Medicine,Metro Clinics,Commercial,4,0,2,2,40.7,2,4969.88,0
+P102443,33,F,Family Medicine,Prime Health,Medicare,3,1,2,3,71.1,3,6254.02,1
+P102444,61,M,Internal Medicine,North Care,Medicare,2,1,2,2,51.7,0,6291.43,0
+P102445,82,M,Family Medicine,Unity Physicians,Medicare,7,0,0,5,10.8,1,5709.09,0
+P102446,73,M,Family Medicine,Prime Health,Commercial,1,1,1,0,71.6,0,4510.9,0
+P102447,64,F,Cardiology,North Care,Medicaid,8,0,1,4,67.2,2,7337.18,1
+P102448,74,F,Cardiology,Unity Physicians,Medicare,1,3,4,2,60.8,0,9175.54,1
+P102449,30,F,Cardiology,Unity Physicians,Medicare,4,3,3,0,0.4,0,7202.45,0
+P102450,78,F,Family Medicine,North Care,Medicare,4,0,0,6,49.9,2,7262.74,1
+P102451,82,M,Internal Medicine,Unity Physicians,Medicare,3,1,2,7,66.1,2,10138.77,1
+P102452,24,M,Family Medicine,Unity Physicians,Commercial,4,0,2,2,56.8,0,4694.59,0
+P102453,51,F,Family Medicine,Unity Physicians,Commercial,4,1,1,3,53.7,5,5522.1,1
+P102454,77,F,Cardiology,Unity Physicians,Medicare,6,0,1,1,66.1,2,6016.52,0
+P102455,52,M,Endocrinology,Prime Health,Medicare,6,1,3,2,52.5,1,6985.15,1
+P102456,78,M,Endocrinology,Prime Health,Commercial,5,2,2,0,71.7,1,5798.84,1
+P102457,85,F,Endocrinology,Unity Physicians,Medicare,2,2,3,0,52.9,1,6531.25,0
+P102458,52,M,Cardiology,North Care,Medicaid,5,2,3,6,51.5,1,10072.3,1
+P102459,22,F,Family Medicine,Unity Physicians,Medicaid,3,1,2,2,66.1,0,4526.56,0
+P102460,42,M,Family Medicine,Metro Clinics,Commercial,4,3,1,2,42.8,3,6301.72,1
+P102461,33,F,Endocrinology,North Care,Commercial,3,0,4,1,30.2,2,5751.34,0
+P102462,52,F,Cardiology,North Care,Medicaid,4,2,1,3,50.1,0,5994.87,0
+P102463,60,M,Endocrinology,North Care,Medicaid,3,0,2,0,60.6,0,4545.79,0
+P102464,51,F,Orthopedics,Unity Physicians,Commercial,3,1,0,1,66.7,0,6203.83,0
+P102465,32,F,Orthopedics,Prime Health,Commercial,7,0,0,0,66.8,1,4656.75,0
+P102466,39,F,Orthopedics,Unity Physicians,Commercial,2,0,1,5,48.8,1,7821.05,0
+P102467,66,M,Cardiology,Metro Clinics,Medicare,5,0,1,0,46.9,2,4829.85,0
+P102468,19,M,Family Medicine,Metro Clinics,Medicare,5,1,0,0,39.3,0,2601.57,0
+P102469,33,F,Internal Medicine,Prime Health,Commercial,4,2,3,0,54.5,0,5644.23,1
+P102470,82,M,Family Medicine,North Care,Medicare,2,1,2,1,20.5,1,4919.38,0
+P102471,25,F,Endocrinology,Unity Physicians,Commercial,4,1,3,1,50.4,1,5336.07,0
+P102472,47,F,Endocrinology,North Care,Commercial,4,2,1,4,100.0,0,7913.81,1
+P102473,32,F,Orthopedics,Unity Physicians,Medicare,3,0,1,2,22.9,0,4784.0,0
+P102474,25,F,Orthopedics,Prime Health,Medicare,5,1,7,2,52.8,2,8478.45,1
+P102475,48,M,Internal Medicine,Prime Health,Commercial,2,0,4,3,56.8,0,5946.81,0
+P102476,55,M,Orthopedics,North Care,Commercial,4,2,4,2,59.1,2,9065.81,1
+P102477,30,F,Orthopedics,North Care,Commercial,7,1,1,7,32.6,1,8751.61,0
+P102478,23,F,Endocrinology,North Care,Medicaid,3,1,1,1,59.3,1,4288.78,0
+P102479,27,F,Internal Medicine,Prime Health,Medicaid,5,2,0,3,40.4,0,5541.32,0
+P102480,64,M,Cardiology,Prime Health,Medicare,4,0,1,4,24.3,0,6565.85,1
+P102481,79,F,Internal Medicine,Prime Health,Medicaid,4,0,3,1,67.1,3,6524.95,0
+P102482,30,M,Cardiology,North Care,Medicare,3,4,1,3,62.0,0,8784.41,0
+P102483,41,M,Internal Medicine,North Care,Commercial,3,2,3,1,32.6,1,6234.92,1
+P102484,42,M,Cardiology,Unity Physicians,Medicare,2,1,3,3,40.2,0,7222.62,1
+P102485,43,F,Family Medicine,Metro Clinics,Medicaid,8,1,1,2,39.6,1,5287.28,0
+P102486,35,M,Family Medicine,Unity Physicians,Medicare,7,3,2,2,20.4,4,7287.04,1
+P102487,21,F,Cardiology,Metro Clinics,Medicaid,2,0,4,0,63.7,5,5918.49,0
+P102488,55,F,Orthopedics,Unity Physicians,Medicare,4,1,3,6,64.4,1,9630.94,0
+P102489,43,M,Cardiology,North Care,Medicaid,4,0,5,3,44.0,2,7201.74,1
+P102490,42,M,Internal Medicine,Unity Physicians,Medicare,3,1,1,0,49.5,1,4900.86,0
+P102491,37,M,Family Medicine,North Care,Medicaid,0,2,1,2,52.1,1,5381.34,0
+P102492,84,F,Family Medicine,Metro Clinics,Medicaid,8,2,2,0,54.4,1,6625.52,0
+P102493,61,F,Internal Medicine,Unity Physicians,Commercial,2,0,2,4,25.7,2,5926.4,1
+P102494,48,F,Endocrinology,Metro Clinics,Medicare,5,0,3,2,58.8,2,6017.38,0
+P102495,32,F,Internal Medicine,Metro Clinics,Commercial,5,0,1,2,28.8,0,3800.95,0
+P102496,75,F,Internal Medicine,Unity Physicians,Medicaid,4,2,2,1,62.3,0,6926.13,0
+P102497,81,F,Family Medicine,Metro Clinics,Medicare,0,0,4,2,30.8,3,5681.81,0
+P102498,20,F,Cardiology,Unity Physicians,Commercial,3,1,2,4,26.6,1,6647.49,1
+P102499,84,M,Orthopedics,Metro Clinics,Commercial,3,0,0,4,49.5,1,8018.32,0
